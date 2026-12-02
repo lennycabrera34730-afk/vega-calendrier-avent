@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendrier de l’Avent — VEGA Part</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+:root{--paper:#F5F8FC;--card:#fff;--soft:#F0F5FB;--ink:#0F2342;--muted:#4F617C;--dim:#8191A7;--line:#DCE5F0;--line2:#C7D5E7;--gold:#0B5FB0;--gl:#6DB6F5;--gbg:#E8F2FC;--ok:#1E8A5F;--okbg:#EAF7F1;--okbd:#B7E0CD;--bad:#B03B35;--badbg:#FBEFEE;--ice:#0B5FB0;--icebg:#E8F2FC;--hero:#0A2A5C;--hf:#F2F7FD;--hm:#B4C8E2;--page:#E7EEF7;--fd:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;--fb:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+html[data-theme=dark]{--paper:#0A1424;--card:#0F1D33;--soft:#13253F;--ink:#EAF1FA;--muted:#9FB2CB;--dim:#7589A5;--line:#1C2E49;--line2:#29405F;--gold:#6DB6F5;--gl:#6DB6F5;--gbg:#10294D;--ok:#5FCF9B;--okbg:#12281F;--okbd:#2F6B4F;--bad:#E0766E;--badbg:#2A1514;--ice:#6DB6F5;--icebg:#10294D;--hero:#061428;--page:#050C18}
+body{background:var(--page);font-family:var(--fb);color:var(--ink);padding:24px 12px}
+.shell{box-shadow:0 18px 50px rgba(10,42,92,.14);max-width:700px;margin:0 auto;border:1px solid var(--line2);border-radius:20px;background:var(--paper);overflow:hidden;position:relative}
+.top{border-bottom:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 28px;background:var(--hero);color:var(--hf)}
+.brand{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.mark{width:30px;height:30px;display:grid;place-items:center;border-radius:8px;background:var(--gl);color:#0A2A5C;font-weight:700}
+.pill{font:inherit;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#C9D8EC;border:1px solid rgba(255,255,255,.22);padding:6px 10px;border-radius:99px;background:none;cursor:pointer;text-decoration:none}
+.pill:hover{border-color:var(--gl);color:var(--gl)}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+.cover{background:var(--hero);color:var(--hf)}
+.cmedia{position:relative;display:block;aspect-ratio:16/10;max-height:320px;overflow:hidden;background:radial-gradient(circle at 22% 18%,#1B4B94,#0A2A5C 60%)}
+.cmedia img{width:100%;height:100%;object-fit:cover;display:block}.cmedia img.miss{display:none}
+.cmedia::before{content:"24";position:absolute;right:26px;bottom:0;font:150px/.8 var(--fd);color:rgba(227,185,120,.22)}
+.badge,.go{position:absolute;font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:rgba(10,42,92,.62);border:1px solid rgba(255,255,255,.22);padding:6px 11px;border-radius:99px;color:#DCEBFA}
+.badge{top:14px;left:20px}.go{right:16px;bottom:14px;color:var(--gl)}
+.mini{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:22px;max-width:460px}.mini i{font-style:normal;font-weight:700;font-size:13px;aspect-ratio:1/.7;display:flex;align-items:flex-end;padding:6px 8px;border:1px solid rgba(255,255,255,.28);border-radius:7px;background:rgba(255,255,255,.06);color:#fff}.mini i.t{background:var(--gl);color:#0A2A5C;border-color:var(--gl)}
+.cover{background:linear-gradient(160deg,#0A2A5C,#0B4F9E)!important}
+.cbody h1{font-size:46px;font-weight:800;letter-spacing:-.03em}
+.cbody{padding:22px 28px 28px;border-bottom:4px solid var(--gl)}
+h1{font:600 36px/1.05 var(--fd);letter-spacing:-.02em}h1 em{color:var(--gl);font-style:normal}
+.sub{margin-top:12px;font-size:13.5px;line-height:1.6;color:var(--hm);max-width:460px}
+.cta{font:inherit;font-size:13px;padding:12px 22px;border-radius:8px;border:0;cursor:pointer;background:var(--ink);color:var(--paper);font-weight:600}
+.cbody .cta{background:#fff;color:#0A2A5C;margin-top:20px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.cta.g{background:none;border:1px solid var(--line2);color:var(--ink);font-weight:400}.cta:disabled{opacity:.6}
+.hero{background:linear-gradient(135deg,#0A2A5C,#0B4F9E);color:var(--hf);padding:20px 28px 24px;border-bottom:4px solid var(--gl)}
+.bar{height:4px;border-radius:9px;background:rgba(255,255,255,.14);margin-top:16px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--gl);transition:width .4s}
+.pl{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#9FB6D6;margin-top:7px}
+main{padding:26px 28px 30px}h2{font:600 25px var(--fd);margin-bottom:6px}.hint{font-size:12px;color:var(--dim);line-height:1.6}
+.paths{display:grid;gap:10px;margin-top:18px}
+.path{font:inherit;text-align:left;padding:15px 18px;border-radius:12px;border:1px solid var(--line2);background:var(--card);color:var(--ink);cursor:pointer}
+.path:hover{border-color:var(--gold);background:var(--gbg)}.path b{display:block;font-size:15px}.path span{font-size:12px;color:var(--dim)}
+.mix{margin-top:14px;background:none;border:0;border-bottom:1px solid var(--line2);font:inherit;font-size:12px;color:var(--muted);cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;margin-top:16px}
+.door{aspect-ratio:1/1.06;border-radius:9px;background:var(--card);border:1px solid var(--line2);color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;padding:9px 10px;text-align:left;font:inherit;cursor:pointer}
+.door .n{font:22px/1 var(--fd)}.door .ic{font-size:9px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);line-height:1.2}.door{transition:.15s}.door:hover:not(.locked){border-color:var(--gold);transform:translateY(-2px);box-shadow:0 6px 16px rgba(10,42,92,.12)}
+.door.opened{background:var(--gbg);border-color:var(--gl)}.door.opened .n{color:var(--gold)}
+.door.locked{background:var(--soft);border-style:dashed;color:var(--dim);cursor:not-allowed}
+.door.today{border-color:var(--gold);box-shadow:0 0 0 2px rgba(11,95,176,.35)}
+.legal{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);font-size:11px;line-height:1.6;color:var(--dim)}
+.back{background:none;border:0;color:var(--muted);font:inherit;font-size:12px;cursor:pointer;margin-bottom:16px}
+.ci{box-shadow:0 4px 18px rgba(10,42,92,.07);border:1px solid var(--line2);border-radius:14px;padding:24px;background:var(--card)}
+.ct{display:flex;align-items:center;gap:12px;margin-bottom:14px}.cd{font:40px/.9 var(--fd);color:var(--gold)}
+.chip{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gl);padding:3px 8px;border-radius:99px;background:var(--gbg)}
+.title{font:600 24px/1.2 var(--fd);margin-bottom:10px}.intro{font-size:13.5px;line-height:1.65;color:var(--muted);margin-bottom:18px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{position:relative;overflow:hidden;text-align:left;font:inherit;font-size:13.5px;padding:13px 15px;border-radius:9px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.opt:hover:not(:disabled){border-color:var(--gold);background:var(--gbg)}.opt:disabled{cursor:default}
+.opt .f{position:absolute;inset:0 auto 0 0;background:var(--icebg)}.opt span{position:relative}
+.opt.picked{border-color:var(--ice)}.opt.ok{border-color:var(--okbd);background:var(--okbg)}.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.reveal{margin-top:14px;padding:13px 15px;border-radius:9px;font-size:13px;line-height:1.6;background:var(--okbg);border:1px solid var(--okbd)}
+textarea{width:100%;min-height:92px;font:inherit;font-size:13.5px;padding:12px 14px;border-radius:9px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);margin-bottom:10px}
+.bubble{padding:13px 15px;border-radius:9px;background:var(--soft);border-left:3px solid var(--gold);font-size:13.5px;line-height:1.6;white-space:pre-wrap}
+.final{text-align:center;padding:10px}.final p{font-size:13.5px;line-height:1.7;color:var(--muted);margin:10px 0 16px}
+.nav{display:flex;justify-content:space-between;margin-top:14px}
+.nb{background:none;border:1px solid var(--line);border-radius:7px;color:var(--muted);font:inherit;font-size:12px;padding:9px 14px;cursor:pointer}.nb:disabled{opacity:.35}
+.banner{border:1px solid var(--ice);background:var(--icebg);border-radius:11px;padding:14px 16px;margin-bottom:18px;font-size:12.5px;line-height:1.55;display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.fld{font:inherit;font-size:14px;padding:12px 14px;border-radius:9px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);width:100%}
+footer{border-top:1px solid var(--line);padding:16px 28px;background:var(--card);font-size:11px;color:var(--dim);display:flex;justify-content:space-between;gap:12px}
+footer{flex-wrap:wrap;align-items:center}footer a{color:var(--dim);text-decoration:none}footer a:hover{color:var(--gold)}.soc{display:flex;gap:16px;flex-wrap:wrap}
+.panel{position:absolute;top:62px;right:16px;width:250px;z-index:9;background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:14px;box-shadow:0 18px 40px rgba(0,0,0,.22);display:grid;gap:8px}
+.panel button{font:inherit;font-size:12px;padding:9px;border-radius:8px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);cursor:pointer}
+.panel button.on{border-color:var(--gold);color:var(--gold);font-weight:600}
+.panel input{font:inherit;font-size:13px;padding:9px;border-radius:8px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);width:100%;text-align:center;letter-spacing:.2em}
+.panel h4{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.mail{position:relative;display:block;margin-bottom:20px;border-radius:14px;overflow:hidden;text-decoration:none;color:#fff;min-height:150px;background:radial-gradient(circle at 20% 20%,#1B4B94,#0A2A5C 62%);border:1px solid var(--gold)}
+.mail img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.mail img.miss{display:none}
+.mail::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,26,51,.88),rgba(11,26,51,.2))}
+.mail .mt{position:relative;z-index:1;padding:22px 24px;max-width:430px}
+.mail small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gl)}
+.mail b{display:block;font:600 24px/1.15 var(--fd);margin:8px 0 14px}
+.mail u{display:inline-block;text-decoration:none;background:var(--gl);color:#0A2A5C;font-weight:600;font-size:13px;padding:10px 18px;border-radius:8px}
+.mail:hover u{background:#fff}
+.aib{position:fixed;right:18px;bottom:18px;z-index:30;font:inherit;font-size:13px;font-weight:600;background:var(--gold);color:#fff;border:0;border-radius:99px;padding:12px 18px;cursor:pointer;box-shadow:0 8px 24px rgba(10,42,92,.3)}
+.aib:hover{filter:brightness(1.1)}
+.aibox{position:fixed;right:18px;bottom:70px;z-index:30;width:340px;max-width:calc(100vw - 36px);height:460px;max-height:calc(100vh - 100px);background:var(--card);border:1px solid var(--line2);border-radius:16px;box-shadow:0 18px 50px rgba(10,42,92,.28);display:flex;flex-direction:column;overflow:hidden}
+.aih{background:var(--hero);color:#F2F7FD;padding:12px 16px;font-size:13px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.aih button{background:none;border:0;color:inherit;font-size:18px;cursor:pointer}
+.aim{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:86%;padding:9px 12px;border-radius:12px;font-size:13px;line-height:1.5;white-space:pre-wrap}
+.m.b{background:var(--soft);align-self:flex-start;color:var(--ink)}.m.u{background:var(--gold);color:#fff;align-self:flex-end}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{font:inherit;font-size:11.5px;padding:6px 10px;border-radius:99px;border:1px solid var(--line2);background:var(--card);color:var(--muted);cursor:pointer}.chips button:hover{border-color:var(--gold);color:var(--gold)}
+.aif{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}.aif input{flex:1;font:inherit;font-size:13px;padding:9px 11px;border-radius:8px;border:1px solid var(--line2);background:var(--soft);color:var(--ink)}
+.aif button{font:inherit;font-size:13px;padding:0 14px;border-radius:8px;border:0;background:var(--gold);color:#fff;cursor:pointer}
+.aid{font-size:10.5px;color:var(--dim);padding:0 14px 10px;line-height:1.4}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0}
+.stat{border:1px solid var(--line2);border-radius:12px;padding:14px 16px;background:var(--card)}
+.stat b{display:block;font:700 28px var(--fd);color:var(--gold)}.stat span{font-size:12px;color:var(--muted)}
+.pr{display:grid;grid-template-columns:130px 1fr auto;gap:10px;align-items:center;font-size:13px;margin:8px 0}
+.pr i{height:6px;border-radius:9px;background:var(--line);overflow:hidden}.pr i u{display:block;height:100%;background:var(--gold)}
+.pid{border:1px solid var(--line2);border-radius:12px;padding:14px 16px;background:var(--soft);font-size:13px;line-height:1.7}
+.qrc{max-width:420px;margin:0 auto;text-align:center;border:1px solid var(--line2);border-radius:16px;padding:28px 24px;background:#fff;color:#0A2A5C}
+.qrc h2{color:#0A2A5C}.qrc #qrBox{display:flex;justify-content:center;margin:18px 0}.qrc p{font-size:12px;color:#4F617C;word-break:break-all}
+@media print{body *{visibility:hidden}#vqr,#vqr *{visibility:visible}#vqr{position:absolute;left:0;top:0;width:100%}#vqr .noprint{display:none}body{background:#fff}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--paper);font-size:12px;padding:10px 16px;border-radius:99px;opacity:0;pointer-events:none;transition:.25s}.toast.on{opacity:1}
+@media(max-width:640px){body{padding:0}.shell{border-radius:0;border:0}.grid{grid-template-columns:repeat(4,1fr)}h1{font-size:29px}.cbody h1{font-size:34px}}
+</style>
+</head>
+<body>
+<div class="shell">
+ <div class="top">
+  <div class="brand"><span class="mark">V</span>VEGA Part</div>
+  <div class="acts">
+   <button class="pill" id="themeBtn" aria-label="Thème">◐</button>
+   <button class="pill" id="gear" aria-label="Administration">⚙</button>
+   <button class="pill" id="shareCal" hidden>Partager</button>
+   <button class="pill" id="profBtn" hidden>Profil</button>
+   <button class="pill" id="switch" hidden>Orientation</button>
+   <button class="pill" id="logout" hidden>Déconnexion</button>
+  </div>
+ </div>
+ <div class="panel" id="panel" hidden>
+  <div id="pLogin" style="display:grid;gap:8px"><h4>Accès administrateur</h4><input id="pCode" type="password" inputmode="numeric" autocomplete="off" placeholder="Code"><button id="pOk">Entrer</button></div>
+  <div id="pAdmin" hidden style="display:grid;gap:8px">
+   <h4>Déverrouillage</h4>
+   <button data-unlock="0">Jour par jour (normal)</button><button data-unlock="1">Tout ouvert</button>
+   <input id="pDay" type="number" min="1" max="24" placeholder="Ouvrir jusqu’au jour…">
+   <button id="pDayOk">Appliquer ce jour</button>
+   <h4>Divers</h4>
+   <button id="pQr">Afficher le QR code d’accès</button><button id="pReset">Effacer mes réponses</button><button id="pOut">Quitter l’admin</button>
+  </div>
+ </div>
+
+ <div class="cover" id="cover">
+  <a class="cmedia" href="#" id="coverLink" aria-label="Participer au calendrier">
+   <img src="cover.jpg" alt="Calendrier de l’Avent VEGA Part" onerror="this.classList.add('miss')">
+   <span class="badge">1er → 24 décembre</span><span class="go">Cliquez ici pour participer →</span>
+  </a>
+  <div class="cbody">
+   <p class="sub" style="margin:0 0 10px;color:var(--gl);letter-spacing:.2em;text-transform:uppercase;font-size:11px">Calendrier de l’Avent · VEGA Part</p>
+   <h1>24 jours,<br><em>24 questions cliniques.</em></h1>
+   <p class="sub">Une question par jour : sémiologie, thérapeutique, urgences, déontologie. Un tirage au sort clôt l’opération.</p>
+   <div class="mini" aria-hidden="true"><i class=t>01</i><i>02</i><i>03</i><i>04</i><i>05</i><i>06</i><i>07</i><i>08</i><i>09</i><i>10</i><i>11</i><i class=t>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i class=t>24</i></div>
+   <button class="cta" id="enter">Accéder au calendrier</button>
+  </div>
+ </div>
+
+ <header class="hero" id="hero" hidden>
+  <h1 id="ht">Choisissez votre orientation.</h1>
+  <div class="bar"><i id="bar"></i></div><div class="pl" id="pc">0 case ouverte sur 24</div>
+ </header>
+
+ <main id="main" hidden>
+  <div class="banner" id="vb" hidden><span><b>Vous consultez le calendrier d’un confrère.</b><br>Vous voyez ses réponses. Souhaitez-vous participer ?</span><button class="cta" id="vYes">Participer</button></div>
+  <section id="vqr" hidden>
+   <div class="qrc"><small style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#0B5FB0;font-weight:600">VEGA Part · Calendrier de l’Avent 2026</small>
+    <h2 style="margin-top:8px">Scannez pour participer</h2>
+    <div id="qrBox"></div>
+    <p id="qrUrl"></p>
+    <div class="noprint" style="display:flex;gap:10px;justify-content:center;margin-top:16px"><button class="cta" id="qrPrint">Imprimer</button><button class="cta g" id="qrBack" style="color:#0A2A5C">Retour</button></div>
+   </div>
+  </section>
+  <section id="vp" hidden>
+   <button class="back" id="pfBack">← Retour au calendrier</button>
+   <h2>Mon profil</h2>
+   <div class="pid" id="pfId"></div>
+   <div class="stats" id="pfStats"></div>
+   <h2 style="font-size:16px;margin-top:22px">Réussite par thème</h2>
+   <div id="pfThemes"></div>
+   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:26px">
+    <button class="cta g" id="pfExp">Exporter mes données</button>
+    <button class="cta g" id="pfDel" style="color:var(--bad);border-color:var(--bad)">Supprimer mon profil</button>
+   </div>
+   <p class="hint" style="margin-top:10px">Vos données sont utilisées uniquement pour le fonctionnement du calendrier et du tirage au sort.</p>
+  </section>
+  <section id="vdone" hidden>
+   <div class="ci" style="text-align:center;padding:40px 24px"><h2 id="dTitle">Hum… vous avez déjà ouvert votre question du jour.</h2><p class="intro" id="dText" style="margin:10px 0 22px"></p><button class="cta" id="dGrid">Voir mon calendrier</button></div>
+  </section>
+  <section id="va" hidden>
+   <h2>Connexion</h2><p class="hint">Connectez-vous ou créez votre compte pour retrouver votre calendrier sur tous vos appareils.</p>
+   <div style="display:grid;gap:10px;margin-top:16px;max-width:380px">
+    <input id="aMail" type="email" autocomplete="email" placeholder="Adresse e-mail (votre identifiant)" class="fld">
+    <input id="aPass" type="password" autocomplete="current-password" placeholder="Mot de passe (8 caractères minimum)" class="fld">
+    <label class="hint" style="display:flex;gap:8px;align-items:flex-start"><input id="aCons" type="checkbox" style="margin-top:3px"><span>J’accepte que VEGA traite mon adresse e-mail et mes réponses pour le fonctionnement du calendrier et du tirage au sort. <a href="https://www.vega-logiciel.fr/les-services-vega/politique-de-confidentialite-de-gestion-donnees/" target="_blank" rel="noopener">Politique de confidentialité</a></span></label>
+    <button class="cta" id="aIn">Se connecter</button>
+    <button class="cta g" id="aUp">Créer mon compte</button>
+    <button class="back" id="aForgot" style="text-align:left">Mot de passe oublié</button>
+    <p class="hint" id="aMsg" role="status"></p>
+   </div>
+  </section>
+  <section id="onb">
+   <h2>Votre orientation</h2><p class="hint">Les questions varient selon l’orientation choisie et sont tirées au sort.</p>
+   <div class="paths">
+    <button class="path" data-p="gen"><b>Médecine générale</b><span>Sémiologie, thérapeutique, prévention</span></button>
+    <button class="path" data-p="spec"><b>Spécialités médicales</b><span>Cardio, pneumo, neuro, imagerie</span></button>
+    <button class="path" data-p="chir"><b>Chirurgie &amp; urgences</b><span>Traumatologie, urgences vitales, péri-opératoire</span></button>
+   </div>
+   <button class="mix" data-p="mix">Ou un panachage des trois →</button>
+  </section>
+  <section id="vg" hidden>
+   <h2>Les 24 cases</h2><p class="hint">Une case s’ouvre chaque jour. Cliquez pour consulter.</p>
+   <div class="grid" id="grid"></div>
+   <div class="legal"><b>Données.</b> Vos réponses sont rattachées à votre compte. <b>Contenu.</b> Questions de révision : elles ne remplacent pas les recommandations en vigueur. <b>Tirage au sort.</b> Du 1er au 31 décembre 2026, dix cases minimum.</div>
+  </section>
+  <section id="vc" hidden>
+   <button class="back" id="back">← Retour au calendrier</button>
+   <div class="ci" id="ci"></div>
+   <div class="nav"><button class="nb" id="prev">← Précédente</button><button class="nb" id="copy">Copier le lien</button><button class="nb" id="next">Suivante →</button></div>
+  </section>
+ </main>
+
+ <footer>
+  <span>VEGA Part · Calendrier de l’Avent 2026</span>
+  <nav class="soc" aria-label="Réseaux VEGA">
+   <a href="https://www.youtube.com/@vegatv3537" target="_blank" rel="noopener">YouTube</a>
+   <a href="https://www.linkedin.com/company/epsilog-vega/" target="_blank" rel="noopener">LinkedIn</a>
+   <a href="https://www.instagram.com/logiciel_vega/" target="_blank" rel="noopener">Instagram</a>
+   <a href="https://www.vega-logiciel.fr/?utm_source=calendrier-avent&utm_medium=footer&utm_campaign=avent-2026" target="_blank" rel="noopener">vega-logiciel.fr</a>
+  </nav>
+ </footer>
+ <button class="aib" id="aiBtn" aria-expanded="false">Une question ?</button>
+ <div class="aibox" id="aiBox" role="dialog" aria-label="Assistance" hidden>
+  <div class="aih"><span>Assistance VEGA Part</span><button id="aiX" aria-label="Fermer">×</button></div>
+  <div class="aim" id="aiMsg"></div>
+  <div class="aid">Cet assistant répond sur le calendrier et sur VEGA. Il ne donne pas d’avis médical.</div>
+  <form class="aif" id="aiForm"><input id="aiIn" type="text" placeholder="Votre question…" aria-label="Votre question" autocomplete="off"><button>Envoyer</button></form>
+ </div>
+ <div class="toast" id="toast"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+/* === À REMPLIR : Project URL et clé anon public de Supabase === */
+const SB_URL="",SB_KEY="";
+const sb=(SB_URL&&SB_KEY&&window.supabase)?window.supabase.createClient(SB_URL,SB_KEY):null;
+let user=null,syncT=null;
+const $=id=>document.getElementById(id);
+const LABEL={gen:"Médecine générale",spec:"Spécialités médicales",chir:"Chirurgie & urgences",mix:"Les trois orientations"};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("on"),2200);};
+
+/* Questions : [thème, icône, question, options, index bonne réponse, explication] */
+const Q=(t,i,q,o,a,e)=>({t,i,q,o,a,e});
+const OK=["Vrai","Faux"];
+const POOLS={
+gen:{
+2:[Q("Sémiologie","","Quel élément oriente d’emblée vers une origine coronaire d’une douleur thoracique ?",["Douleur constrictive à l’effort, irradiant au bras gauche","Douleur reproduite à la palpation","Douleur majorée par la mobilisation du rachis","Douleur permanente depuis trois semaines"],0,"<b>Douleur constrictive d’effort irradiante.</b> Une douleur reproduite à la palpation n’élimine rien.")],
+4:[Q("Thérapeutique","","Quel est le risque majeur des AINS chez le patient âgé ?",["Insuffisance rénale aiguë et ulcère digestif","Hypoglycémie sévère","Bradycardie","Hypothyroïdie"],0,"<b>IRA et atteinte digestive.</b> Risque majoré avec IEC, sartan ou diurétique.")],
+6:[Q("Vrai / Faux","","Vrai ou faux : une fièvre isolée chez l’adulte justifie systématiquement une antibiothérapie.",OK,1,"<b>Faux.</b> La majorité sont virales ; l’indication dépend du foyer et de la gravité.")],
+8:[Q("Imagerie","","Suspicion de thrombose veineuse profonde : quel examen confirme le diagnostic ?",["L’écho-Doppler veineux","La radiographie du membre","L’échographie abdominale","L’IRM cérébrale"],0,"<b>L’écho-Doppler veineux</b>, après estimation de la probabilité clinique.")],
+9:[Q("Urgences","","Premier geste devant un choc anaphylactique ?",["Adrénaline en intramusculaire","Corticoïdes intraveineux","Antihistaminique","Remplissage seul"],0,"<b>Adrénaline IM</b> (cuisse). Corticoïdes et antihistaminiques sont des adjuvants.")],
+15:[Q("Pharmacologie","","Quel est le mécanisme d’action des IEC ?",["Inhibition de l’enzyme de conversion","Blocage du récepteur AT1","Inhibition calcique","Blocage bêta-adrénergique"],0,"<b>Inhibition de l’enzyme de conversion.</b> Les sartans bloquent le récepteur AT1.")],
+20:[Q("Diagnostic","","Dyspnée et œdèmes des membres inférieurs à 70 ans : quel dosage étaye l’insuffisance cardiaque ?",["NT-proBNP","D-dimères","Troponine","CRP"],0,"<b>Le NT-proBNP.</b> Un taux bas rend le diagnostic peu probable.")],
+21:[Q("Déontologie","","Qui peut prescrire un médicament hors AMM ?",["Tout médecin, sous sa responsabilité","Seul un médecin hospitalier","Seul le spécialiste de l’organe","Personne sans autorisation de l’ANSM"],0,"<b>Tout médecin, sous sa responsabilité</b>, avec référence publiée et information du patient.")]},
+spec:{
+2:[Q("Sémiologie","","Quel signe oriente vers un syndrome parkinsonien ?",["Akinésie et rigidité plastique","Chorée","Hypotonie majeure","Astérixis isolé"],0,"<b>Akinésie et rigidité plastique</b>, avec le tremblement de repos.")],
+4:[Q("Thérapeutique","","Quel bilan avant d’instaurer un IEC ?",["Créatinine et kaliémie","NFS isolée","TSH","Radiographie thoracique"],0,"<b>Créatinine et kaliémie</b>, à recontrôler après instauration.")],
+6:[Q("Vrai / Faux","","Vrai ou faux : un ECG normal élimine un infarctus du myocarde.",OK,1,"<b>Faux.</b> Il peut être normal au début ; on le répète et on dose la troponine.")],
+8:[Q("Imagerie","","Imagerie de référence d’un AVC ischémique à la phase aiguë ?",["IRM avec séquence de diffusion","Radiographie du crâne","Écho-Doppler isolé","Scintigraphie"],0,"<b>L’IRM de diffusion.</b> Le scanner élimine d’abord une hémorragie.")],
+9:[Q("Urgences","","Premier traitement d’un état de mal épileptique ?",["Une benzodiazépine","Le sulfate de magnésium","La phénytoïne","Le mannitol"],0,"<b>Une benzodiazépine</b>, sans délai.")],
+15:[Q("Pharmacologie","","Antidote du paracétamol en intoxication ?",["La N-acétylcystéine","La naloxone","Le flumazénil","La vitamine K"],0,"<b>La N-acétylcystéine.</b> La naloxone est l’antidote des opioïdes.")],
+20:[Q("Diagnostic","","Quelle anomalie évoque une hémolyse ?",["Haptoglobine basse et LDH élevées","Ferritine basse","CRP élevée","Plaquettes élevées"],0,"<b>Haptoglobine basse et LDH élevées.</b> La ferritine basse évoque une carence martiale.")],
+21:[Q("Déontologie","","Durée de conservation du dossier médical ?",["20 ans après la dernière consultation","5 ans","10 ans","50 ans"],0,"<b>20 ans</b>, portée à 28 ans pour les mineurs.")]},
+chir:{
+2:[Q("Sémiologie","","Quel signe évoque une appendicite aiguë ?",["Défense en fosse iliaque droite","Douleur de l’hypochondre gauche","Douleur épigastrique isolée","Diarrhée isolée"],0,"<b>Défense en FID</b> : irritation péritonéale localisée.")],
+4:[Q("Iatrogénie","","Risque majeur d’une immobilisation prolongée ?",["La maladie thromboembolique veineuse","L’hyperthyroïdie","L’anémie ferriprive","La diarrhée chronique"],0,"<b>La maladie thromboembolique</b> : prophylaxie et mobilisation précoce.")],
+6:[Q("Vrai / Faux","","Vrai ou faux : l’ischémie aiguë de membre est une urgence.",OK,0,"<b>Vrai.</b> Chaque heure compte : revascularisation rapide.")],
+8:[Q("Imagerie","","Suspicion de fracture de hanche : imagerie de première intention ?",["Radiographie du bassin et de la hanche","IRM","Échographie","Scintigraphie"],0,"<b>La radiographie.</b> Si elle est normale mais le doute persiste : scanner ou IRM.")],
+9:[Q("Urgences","","Premier geste devant un arrêt cardiaque ?",["Le massage cardiaque externe","L’adrénaline immédiate","La ventilation seule","La voie veineuse"],0,"<b>Le massage cardiaque</b>, avec défibrillation dès que possible.")],
+15:[Q("Pharmacologie","","Antidote des opioïdes ?",["La naloxone","Le flumazénil","La vitamine K","Le glucagon"],0,"<b>La naloxone.</b> Sa demi-vie est courte : surveillance prolongée.")],
+20:[Q("Diagnostic","","Quelle anomalie évoque une pancréatite aiguë ?",["Lipase supérieure à 3 fois la normale","CRP normale","ASAT élevées","Amylase normale"],0,"<b>Lipase &gt; 3N</b>, plus spécifique que l’amylase.")],
+21:[Q("Déontologie","","Quel document est obligatoire au bloc opératoire ?",["La check-list de sécurité","Un double consentement","Un certificat de non-grossesse","Une ordonnance préopératoire"],0,"<b>La check-list</b>, en trois temps.")]}
+};
+POOLS.mix={};[2,4,6,8,9,15,20,21].forEach(s=>POOLS.mix[s]=[...POOLS.gen[s],...POOLS.spec[s],...POOLS.chir[s]]);
+
+const DATA=[
+{d:1,t:"Exercice",i:"",k:"sondage",q:"Quel mode d’exercice envisagez-vous après l’internat ?",intro:"Une projection professionnelle.",o:["Libéral seul","Cabinet de groupe","Maison de santé pluriprofessionnelle","Salariat hospitalier"],pc:[24,31,33,12]},
+{d:2,slot:2},
+{d:3,t:"VEGA",i:"",k:"quiz",q:"Que permet d’abord la télétransmission sécurisée des feuilles de soins ?",intro:"Administration du cabinet.",o:["Le remboursement rapide du patient et la fiabilité des données","La suppression de la prescription","Le remplacement du dossier médical","La gratuité des actes"],a:0,e:"<b>Remboursement rapide et fiabilité des données.</b> Elle réduit les délais et les erreurs de saisie."},
+{d:4,slot:4},
+{d:5,t:"Pratique",i:"",k:"quiz",q:"Plaie cutanée souillée aux urgences : geste prioritaire ?",intro:"Conduite à tenir.",o:["Parage, nettoyage et statut antitétanique","Antibiothérapie seule","Suture immédiate sans nettoyage","Pansement compressif"],a:0,e:"<b>Parage, nettoyage et statut antitétanique.</b> Le nettoyage conditionne le pronostic infectieux."},
+{d:6,slot:6},
+{d:7,t:"Cas clinique",i:"",k:"boite",q:"Homme de 58 ans, douleur thoracique constrictive depuis 40 minutes, irradiant au bras gauche, sueurs.",intro:"Décrivez votre conduite immédiate, dans l’ordre.",ph:"Premiers gestes, examens, orientation…"},
+{d:8,slot:8},{d:9,slot:9},
+{d:10,t:"Pratique",i:"",k:"quiz",q:"Angine érythémateuse chez l’adulte : premier réflexe ?",intro:"Bon usage des antibiotiques.",o:["Test de diagnostic rapide avant décision","Antibiothérapie d’emblée","Aucun traitement","Attendre 48 h systématiquement"],a:0,e:"<b>Le TDR</b>, en complément du score de Mac Isaac."},
+{d:11,t:"VEGA",i:"",k:"info",q:"À savoir : la télétransmission supprime la feuille de soins papier dans la majorité des situations.",intro:"Un cabinet qui télétransmet, c’est moins de relances et un patient remboursé en quelques jours.",body:"SESAM-Vitale sécurise l’échange avec l’Assurance maladie. En situation dérogatoire, la télétransmission dégradée reste possible."},
+{d:12,t:"Prévention",i:"",k:"quiz",q:"À partir de quel âge le dépistage organisé du cancer colorectal est-il proposé ?",intro:"Dépistage organisé.",o:["50 ans","45 ans","55 ans","60 ans"],a:0,e:"<b>50 ans</b>, jusqu’à 74 ans, par test immunologique tous les deux ans."},
+{d:13,t:"Sémiologie",i:"",k:"quiz",q:"Céphalée brutale « en coup de tonnerre » : étiologie à évoquer en priorité ?",intro:"Sémiologie neurologique.",o:["Hémorragie sous-arachnoïdienne","Migraine","Sinusite","Céphalée de tension"],a:0,e:"<b>Hémorragie sous-arachnoïdienne</b> : scanner, puis ponction lombaire si scanner normal."},
+{d:14,t:"Cas clinique",i:"",k:"boite",q:"Femme de 72 ans, fièvre à 39 °C, confusion depuis 24 heures, dysurie.",intro:"Quelle est votre démarche diagnostique et thérapeutique initiale ?",ph:"Examens, antibiothérapie, orientation, gravité…"},
+{d:15,slot:15},
+{d:16,t:"Vrai / Faux",i:"",k:"quiz",q:"Vrai ou faux : une téléconsultation peut donner lieu à un arrêt de travail.",intro:"Télémédecine.",o:OK,a:0,e:"<b>Vrai.</b> Le médecin peut prescrire un arrêt en téléconsultation."},
+{d:17,t:"VEGA",i:"",k:"quiz",q:"Quelle tâche relève du secrétariat et non du médecin ?",intro:"Organisation du cabinet.",o:["La gestion des rendez-vous et des relances","La prescription des examens","L’interprétation de l’ECG","L’examen clinique"],a:0,e:"<b>Rendez-vous et relances</b> : l’administratif peut être délégué."},
+{d:18,t:"Exercice",i:"",k:"sondage",q:"Quel est votre principal frein à une installation libérale ?",intro:"Réponse anonyme.",o:["La charge administrative","La rémunération incertaine","L’équilibre vie pro / perso","L’isolement"],pc:[38,24,26,12]},
+{d:19,t:"Vrai / Faux",i:"",k:"quiz",q:"Vrai ou faux : on peut télétransmettre sans carte Vitale physique, avec l’application carte Vitale.",intro:"Actualité administrative.",o:OK,a:0,e:"<b>Vrai.</b> L’apCV permet la télétransmission sans support physique."},
+{d:20,slot:20},{d:21,slot:21},
+{d:22,t:"Installation",i:"",k:"boite",q:"Quel conseil donneriez-vous à un interne qui s’installe ?",intro:"Celui que vous auriez souhaité recevoir.",ph:"Un conseil concret, administratif ou humain."},
+{d:23,t:"Droit",i:"",k:"quiz",q:"Comment le patient accède-t-il à son dossier médical ?",intro:"Droits du patient.",o:["Sur demande, dans les délais réglementaires","Uniquement via un médecin","Uniquement en cas de litige","Jamais sans avocat"],a:0,e:"<b>Sur demande</b> : 8 jours pour un dossier de moins de 5 ans, 2 mois au-delà."},
+{d:24,t:"Noël",i:"",k:"final",q:"L’équipe VEGA Part vous souhaite de bonnes fêtes.",intro:"Merci de votre participation."}
+];
+
+/* ---------- état ---------- */
+const KEY="vega_avent_v9",PREF="vega_avent_pref";
+let st={path:null,seed:null,opened:[],answers:{},unlock:false,upTo:0};
+try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||"{}"));}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st));if(typeof localUser!=="undefined"&&localUser)localStorage.setItem("vega_prof_"+localUser,JSON.stringify(st));}catch(e){}
+ if(sb&&user){clearTimeout(syncT);syncT=setTimeout(()=>{sb.from("progress").upsert({user_id:user.id,path:st.path,seed:st.seed,theme:document.documentElement.dataset.theme,opened:st.opened,answers:st.answers}).then(r=>{if(r.error)toast("Synchronisation impossible");});},600);}};
+let mode="play",friend={},cal=[],cur=null;
+const n=new Date();
+const TODAY=n.getFullYear()>2026?24:(n.getFullYear()===2026&&n.getMonth()===11?Math.min(24,Math.max(1,n.getDate())):1);
+const lim=()=>st.unlock?24:(st.upTo||TODAY);
+const isLocked=d=>mode!=="view"&&d>lim();
+const SITE=m=>"https://www.vega-logiciel.fr/?utm_source=calendrier-avent&utm_medium="+m+"&utm_campaign=avent-2026";
+const H=s=>{let h1=0xdeadbeef,h2=0x41c6ce57;for(let i=0,c;i<s.length;i++){c=s.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677);}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return 4294967296*(2097151&h2)+(h1>>>0);};
+const ADMIN=2092926579944350;
+let isAdmin=false;try{isAdmin=sessionStorage.getItem("vega_adm")==="1";}catch(e){}
+const akey=d=>st.seed+":"+d;
+const seed=()=>Math.floor(Math.random()*900000)+100000;
+const rng=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};
+function makeCal(p,s){const r=rng(s);return DATA.map(it=>{if(!it.slot)return{...it};const pool=POOLS[p][it.slot];const q=pool[Math.floor(r()*pool.length)];return{...it,t:q.t,i:q.i,q:q.q,o:q.o,a:q.a,e:q.e,k:q.o===OK?"quiz":"quiz",intro:q.t};});}
+
+/* ---------- réglages ---------- */
+function setTheme(t){document.documentElement.dataset.theme=t;document.querySelectorAll("[data-theme]").forEach(b=>{if(b.tagName==="BUTTON")b.classList.toggle("on",b.dataset.theme===t);});try{localStorage.setItem(PREF,t);}catch(e){}}
+let th="light";try{th=localStorage.getItem(PREF)||"light";}catch(e){}setTheme(th);
+document.querySelectorAll("button[data-theme]").forEach(b=>b.onclick=()=>setTheme(b.dataset.theme));
+const refresh=()=>{paintUnlock();if(!$("vg").hidden)buildGrid();if(cur&&!$("vc").hidden&&isLocked(cur)){cur=null;show("vg");buildGrid();}};
+document.querySelectorAll("[data-unlock]").forEach(b=>b.onclick=()=>{if(!isAdmin)return;st.unlock=b.dataset.unlock==="1";if(!st.unlock)st.upTo=0;save();refresh();toast(st.unlock?"Toutes les cases sont ouvertes":"Retour au jour par jour");});
+function paintUnlock(){document.querySelectorAll("[data-unlock]").forEach(b=>b.classList.toggle("on",(b.dataset.unlock==="1")===!!st.unlock&&!st.upTo));}
+function paintPanel(){$("pLogin").hidden=isAdmin;$("pAdmin").hidden=!isAdmin;paintUnlock();}
+$("gear").onclick=()=>{$("panel").hidden=!$("panel").hidden;paintPanel();if(!isAdmin)$("pCode").focus();};
+function tryCode(){if(H($("pCode").value.trim())===ADMIN){isAdmin=true;try{sessionStorage.setItem("vega_adm","1");}catch(e){}$("pCode").value="";paintPanel();}else{$("pCode").value="";toast("Code incorrect");}}
+$("pOk").onclick=tryCode;$("pCode").addEventListener("keydown",e=>{if(e.key==="Enter")tryCode();});
+$("pDayOk").onclick=()=>{if(!isAdmin)return;const d=parseInt($("pDay").value,10);if(!(d>=1&&d<=24)){toast("Jour entre 1 et 24");return;}st.unlock=false;st.upTo=d;save();refresh();toast("Cases ouvertes jusqu’au "+d+" décembre");};
+$("pReset").onclick=()=>{if(!isAdmin)return;st.answers={};st.opened=[];save();refresh();header();toast("Réponses effacées");};
+$("pOut").onclick=()=>{isAdmin=false;try{sessionStorage.removeItem("vega_adm");}catch(e){}paintPanel();$("panel").hidden=true;};
+$("themeBtn").onclick=()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+document.addEventListener("click",e=>{if(!$("panel").hidden&&!$("panel").contains(e.target)&&!$("gear").contains(e.target))$("panel").hidden=true;});
+
+/* ---------- vues ---------- */
+function show(v){["vqr","vp","vdone","va","onb","vg","vc"].forEach(x=>$(x).hidden=x!==v);$("cover").hidden=true;$("hero").hidden=false;$("main").hidden=false;}
+function header(){const on=!!st.path;$("switch").hidden=!on;$("profBtn").hidden=!on||mode==="view";$("shareCal").hidden=!on;
+ $("ht").textContent=on?(mode==="view"?"Calendrier d’un confrère.":"Votre calendrier : "+LABEL[st.path]+"."):"Choisissez votre orientation.";
+ const k=st.opened.length;$("bar").style.width=(k/24*100)+"%";$("pc").textContent=k+(k>1?" cases ouvertes":" case ouverte")+" sur 24";}
+function buildGrid(){const g=$("grid");g.innerHTML="";
+ cal.forEach(it=>{const b=el("button","door");if(st.opened.includes(it.d))b.classList.add("opened");if(it.d===TODAY&&mode!=="view")b.classList.add("today");if(isLocked(it.d))b.classList.add("locked");
+  b.append(el("span","n",String(it.d).padStart(2,"0")),el("span","ic",isLocked(it.d)?"Verrouillée":it.t));
+  b.title=isLocked(it.d)?"Ouvre le "+it.d+" décembre":"Case "+it.d;b.onclick=()=>openCase(it.d);g.append(b);});header();}
+function showGrid(){cal=makeCal(st.path,st.seed);show("vg");buildGrid();}
+function gotoToday(){showGrid();const a=st.answers[akey(TODAY)];
+ if(a!=null&&!st.unlock&&mode!=="view"){show("vdone");$("dText").textContent=TODAY<24?"Revenez demain pour découvrir la case du "+(TODAY+1)+" décembre.":"Vous avez parcouru toutes les cases. Merci de votre participation.";header();window.scrollTo({top:0,behavior:"smooth"});}
+ else openCase(TODAY);}
+function pick(p){mode="play";friend={};$("vb").hidden=true;st.path=p;st.seed=seed();st.answers={};st.opened=[];save();showGrid();openCase(TODAY);}
+
+function openCase(d){
+ if(isLocked(d)){toast("Cette case ouvrira le "+d+" décembre.");return;}
+ cur=d;const it=cal.find(x=>x.d===d);if(!it)return;
+ if(!st.opened.includes(d)&&mode!=="view"){st.opened.push(d);save();}
+ show("vc");render(it);header();window.scrollTo({top:0,behavior:"smooth"});
+}
+function render(it){
+ const view=mode==="view",ci=$("ci");ci.innerHTML="";
+ const top=el("div","ct");const m=el("div");m.append(el("span","chip",it.t),el("div","hint",it.d+" décembre"));
+ top.append(el("div","cd",String(it.d).padStart(2,"0")),m);
+ ci.append(top,el("h3","title",it.q),el("p","intro",it.intro));
+ $("prev").disabled=it.d===1||isLocked(it.d-1);$("next").disabled=it.d===24||isLocked(it.d+1);
+ const saved=view?friend[it.d]:st.answers[akey(it.d)];
+ const put=v=>{if(view)return;st.answers[akey(it.d)]=v;save();render(it);};
+ const z=el("div");ci.append(z);
+ const none=()=>{if(view&&saved==null)z.append(el("p","hint","Pas encore répondu."));};
+
+ if(it.k==="sondage"||it.k==="quiz"){
+  const w=el("div","opts");
+  it.o.forEach((o,i)=>{const b=el("button","opt");
+   if(saved!=null){b.disabled=true;
+    if(it.k==="sondage"){if(saved===i)b.classList.add("picked");const f=el("span","f");f.style.width=it.pc[i]+"%";b.append(f,el("span","",o),el("span","hint",it.pc[i]+"%"));}
+    else{b.append(el("span","",o));if(i===it.a)b.classList.add("ok");else if(saved===i)b.classList.add("bad");}
+   }else{b.append(el("span","",o));if(!view)b.onclick=()=>put(i);}
+   w.append(b);});
+  z.append(w);
+  if(saved!=null&&it.k==="quiz"){const r=el("div","reveal");r.innerHTML=(saved===it.a?"Réponse juste. ":"Réponse fausse. ")+it.e;z.append(r);}
+  none();
+ }
+ if(it.k==="boite"){
+  if(view){if(saved){const b=el("div","bubble");b.append(el("small","hint","Réponse du confrère\n"),document.createTextNode(String(saved)));z.append(b);}else none();}
+  else{const ta=el("textarea");ta.placeholder=it.ph||"Ta réponse…";ta.value=saved||"";const b=el("button","cta","Envoyer ma réponse");
+   b.onclick=()=>{if(!ta.value.trim()){ta.focus();return;}st.answers[akey(it.d)]=ta.value.trim();save();b.textContent="Enregistrée";b.disabled=true;};z.append(ta,b);}
+ }
+ if(it.k==="info"){z.append(el("p","intro",it.body));if(!view){const b=el("button","cta g",saved?"Lu":"Lu");b.disabled=!!saved;b.onclick=()=>{st.answers[akey(it.d)]=1;save();b.textContent="Lu";b.disabled=true;};z.append(b);}}
+ if(it.k==="final"){const f=el("div","final");f.append(el("p","","Un tirage est ouvert jusqu’au 31 décembre : ouvrez au moins 10 cases pour y participer."));
+  if(!view){const b=el("button","cta",saved?"Participation enregistrée":"Participer au tirage");b.disabled=!!saved;b.onclick=()=>{st.answers[akey(it.d)]=1;save();b.textContent="Participation enregistrée";b.disabled=true;};f.append(b);}z.append(f);}
+}
+
+/* ---------- partage ---------- */
+function payload(d){const a={};Object.keys(st.answers).forEach(k=>{const p=k.split(":");if(+p[0]===st.seed)a[p[1]]=st.answers[k];});return btoa(unescape(encodeURIComponent(JSON.stringify({p:st.path,s:st.seed,d,a}))));}
+function copy(d){const u=location.href.split("#")[0]+"#c="+payload(d);(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast("Lien copié"),()=>toast("Copie impossible"));}
+$("copy").onclick=()=>copy(cur||TODAY);
+$("shareCal").onclick=()=>{const d=cur||TODAY,u=location.href.split("#")[0]+"#c="+payload(d);if(navigator.share)navigator.share({title:"Calendrier de l’Avent VEGA Part",url:u}).catch(()=>copy(d));else copy(d);};
+
+/* ---------- événements ---------- */
+document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>pick(b.dataset.p));
+async function afterLogin(){
+ st={path:null,seed:null,opened:[],answers:{},unlock:st.unlock,upTo:st.upTo};
+ const r=await sb.from("progress").select("*").eq("user_id",user.id).maybeSingle();
+ if(r.data){st.path=r.data.path;st.seed=r.data.seed;st.opened=r.data.opened||[];st.answers=r.data.answers||{};if(r.data.theme)setTheme(r.data.theme);}
+ $("logout").hidden=false;
+ if(st.path&&POOLS[st.path]){gotoToday();}else{show("onb");header();}
+}
+$("coverLink").onclick=e=>{e.preventDefault();$("enter").click();};
+$("enter").onclick=async()=>{
+ if(!sb){const lu=localStorage.getItem("vega_last_user");if(lu&&localStorage.getItem("vega_prof_"+lu))return loginLocal(lu);$("cover").hidden=true;$("hero").hidden=false;show("va");header();return;}
+ if(sb){const g=await sb.auth.getSession();if(g.data.session){user=g.data.session.user;return afterLogin();}$("cover").hidden=true;$("hero").hidden=false;show("va");header();return;}
+ if(st.path&&POOLS[st.path]){gotoToday();}else{show("onb");header();}
+};
+const msg=t=>$("aMsg").textContent=t;
+let localUser=null;
+const FRESH=()=>({path:null,seed:null,opened:[],answers:{},unlock:false,upTo:0});
+function loginLocal(id){let d={};try{d=JSON.parse(localStorage.getItem("vega_prof_"+id)||"{}");}catch(e){}
+ st=Object.assign(FRESH(),d);localUser=id;try{localStorage.setItem("vega_last_user",id);}catch(e){}
+ $("logout").hidden=false;
+ if(st.path&&POOLS[st.path])gotoToday();else{show("onb");header();}}
+if(!sb){
+ $("aPass").hidden=true;$("aMail").type="text";$("aMail").placeholder="Votre identifiant";$("aUp").textContent="Créer mon profil";$("aForgot").hidden=true;
+ $("aIn").onclick=()=>{const id=$("aMail").value.trim().toLowerCase();if(!id)return msg("Saisissez votre identifiant.");if(!localStorage.getItem("vega_prof_"+id))return msg("Identifiant inconnu. Créez votre profil.");loginLocal(id);};
+ $("aUp").onclick=()=>{const id=$("aMail").value.trim().toLowerCase();if(id.length<3)return msg("Identifiant : 3 caractères minimum.");if(!$("aCons").checked)return msg("Veuillez accepter le traitement des données pour créer un profil.");if(localStorage.getItem("vega_prof_"+id))return msg("Cet identifiant existe déjà. Connectez-vous.");
+  st=FRESH();localUser=id;save();loginLocal(id);};
+ $("logout").onclick=()=>{localUser=null;try{localStorage.removeItem("vega_last_user");}catch(e){}st=FRESH();mode="play";$("logout").hidden=true;$("switch").hidden=true;$("shareCal").hidden=true;show("va");header();};
+}
+if(sb){
+ $("aIn").onclick=async()=>{msg("");const r=await sb.auth.signInWithPassword({email:$("aMail").value.trim(),password:$("aPass").value});if(r.error)return msg("Identifiants incorrects ou adresse non confirmée.");user=r.data.user;afterLogin();};
+ $("aUp").onclick=async()=>{msg("");if(!$("aCons").checked)return msg("Veuillez accepter le traitement des données pour créer un compte.");if($("aPass").value.length<8)return msg("Mot de passe : 8 caractères minimum.");
+  const r=await sb.auth.signUp({email:$("aMail").value.trim(),password:$("aPass").value,options:{emailRedirectTo:location.href.split("#")[0]}});
+  msg(r.error?"Création impossible : "+r.error.message:"Un e-mail de confirmation vous a été envoyé. Cliquez sur le lien, puis connectez-vous.");};
+ $("aForgot").onclick=async()=>{const m=$("aMail").value.trim();if(!m)return msg("Saisissez votre adresse e-mail.");await sb.auth.resetPasswordForEmail(m,{redirectTo:location.href.split("#")[0]});msg("Si un compte existe, un e-mail de réinitialisation a été envoyé.");};
+ $("logout").onclick=async()=>{await sb.auth.signOut();user=null;mode="play";st={path:null,seed:null,opened:[],answers:{},unlock:st.unlock,upTo:st.upTo};try{localStorage.removeItem(KEY);}catch(e){}$("logout").hidden=true;$("switch").hidden=true;$("shareCal").hidden=true;show("va");header();};
+}
+$("switch").onclick=()=>{mode="play";st.path=null;st.seed=null;save();$("vb").hidden=true;show("onb");header();};
+$("dGrid").onclick=()=>{showGrid();};
+$("back").onclick=()=>{cur=null;show("vg");buildGrid();};
+$("prev").onclick=()=>{if(cur>1)openCase(cur-1);};$("next").onclick=()=>{if(cur<24)openCase(cur+1);};
+$("vYes").onclick=()=>{mode="play";$("vb").hidden=true;header();buildGrid();if(cur)render(cal.find(x=>x.d===cur));};
+document.addEventListener("keydown",e=>{if($("vc").hidden)return;if(e.key==="ArrowLeft"&&cur>1&&!isLocked(cur-1))openCase(cur-1);if(e.key==="ArrowRight"&&cur<24&&!isLocked(cur+1))openCase(cur+1);if(e.key==="Escape")$("back").click();});
+
+/* ---------- QR code ---------- */
+function showQR(){
+ const u=location.origin+location.pathname+"?utm_source=affiche&utm_medium=qr&utm_campaign=avent-2026";
+ show("vqr");$("hero").hidden=true;const box=$("qrBox");box.innerHTML="";$("qrUrl").textContent=u;
+ if(window.QRCode&&location.protocol.startsWith("http")){new QRCode(box,{text:u,width:240,height:240,correctLevel:QRCode.CorrectLevel.M});}
+ else box.textContent=location.protocol.startsWith("http")?"Le générateur de QR code n’a pas pu se charger.":"Ouvrez cette page depuis son adresse en ligne pour générer le QR code.";
+}
+$("pQr").onclick=()=>{if(isAdmin){$("panel").hidden=true;showQR();}};
+$("qrPrint").onclick=()=>window.print();
+$("qrBack").onclick=()=>{location.hash="";location.reload();};
+
+/* ---------- profil ---------- */
+function renderProfile(){
+ const ans=cal.filter(it=>st.answers[akey(it.d)]!=null);
+ const quiz=ans.filter(it=>it.k==="quiz");
+ const good=quiz.filter(it=>st.answers[akey(it.d)]===it.a);
+ const n=st.opened.length;
+ $("pfId").innerHTML="";
+ [["Identifiant",(sb&&user?user.email:localUser)||"—"],["Orientation",LABEL[st.path]||"—"]].forEach(r=>{const d=el("div");d.append(el("b","",r[0]+" : "),document.createTextNode(r[1]));$("pfId").append(d);});
+ const S=$("pfStats");S.innerHTML="";
+ const stat=(v,l)=>{const d=el("div","stat");d.append(el("b","",v),el("span","",l));S.append(d);};
+ stat(n+" / 24","Cases ouvertes");
+ stat(String(ans.length),"Réponses données");
+ stat(quiz.length?Math.round(good.length/quiz.length*100)+" %":"—","Bonnes réponses ("+good.length+" sur "+quiz.length+")");
+ stat(n>=10?"Éligible":n+" / 10","Tirage au sort (10 cases minimum)");
+ const T=$("pfThemes");T.innerHTML="";const by={};
+ quiz.forEach(it=>{const o=by[it.t]||(by[it.t]={g:0,n:0});o.n++;if(st.answers[akey(it.d)]===it.a)o.g++;});
+ const ks=Object.keys(by);
+ if(!ks.length)T.append(el("p","hint","Répondez à des questions pour voir votre réussite par thème."));
+ ks.forEach(k=>{const o=by[k],r=el("div","pr");const b=el("i");const u=el("u");u.style.width=Math.round(o.g/o.n*100)+"%";b.append(u);r.append(el("span","",k),b,el("span","hint",o.g+"/"+o.n));T.append(r);});
+}
+$("profBtn").onclick=()=>{show("vp");renderProfile();window.scrollTo({top:0,behavior:"smooth"});};
+$("pfBack").onclick=()=>{show("vg");buildGrid();};
+$("pfExp").onclick=()=>{const o={identifiant:(sb&&user?user.email:localUser)||null,orientation:st.path,cases_ouvertes:st.opened,reponses:st.answers};
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(o,null,2)],{type:"application/json"}));a.download="mes-donnees-vega-part.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);};
+$("pfDel").onclick=async()=>{
+ if(!confirm("Supprimer définitivement votre profil et toutes vos réponses ?"))return;
+ if(sb&&user){await sb.from("progress").delete().eq("user_id",user.id);await sb.auth.signOut();user=null;}
+ if(localUser){try{localStorage.removeItem("vega_prof_"+localUser);localStorage.removeItem("vega_last_user");}catch(e){}localUser=null;}
+ st=FRESH();try{localStorage.removeItem(KEY);}catch(e){}
+ $("logout").hidden=true;show("va");header();toast("Profil supprimé");};
+
+/* ---------- assistance ---------- */
+/* ASSIST_URL : adresse de votre service IA (optionnel). Ne mettez JAMAIS de clé API ici. Vide = réponses prédéfinies. */
+const ASSIST_URL="";
+const CONTACT="Pour un échange avec l’équipe :\n• Contact et renseignements : 04 67 91 27 86 ou bienvenue@vega-logiciel.fr\n• Assistance technique (clients) : 04 67 91 25 20 ou vega.support@cgm.com, du lundi au jeudi de 9h à 18h et le vendredi de 9h à 17h.";
+const KB=[
+{q:"Comment participer au tirage ?",k:["tirage","gagner","lot","participer","participation"],a:"Le tirage au sort est ouvert du 1er au 31 décembre 2026. Il faut ouvrir au moins 10 cases, puis cliquer sur « Participer au tirage » dans la case du 24."},
+{q:"Je n’arrive pas à me connecter",k:["connecter","connexion","identifiant","mot de passe","profil","compte","login"],a:"Vérifiez l’orthographe de votre identifiant. Si vous avez créé votre profil sur un autre appareil ou un autre navigateur, il faut vous reconnecter depuis celui-ci. Si le problème persiste, contactez l’équipe.\n\n"+CONTACT},
+{q:"Pourquoi une case est verrouillée ?",k:["verrouill","case","ouvrir","ouvre","jour"],a:"Une nouvelle case s’ouvre chaque jour, du 1er au 24 décembre. Une case future reste verrouillée jusqu’à sa date."},
+{q:"Mes réponses sont-elles conservées ?",k:["réponse","donnée","données","anonyme","sauvegard","confidential"],a:"Vos réponses sont rattachées à votre profil. Consultez la politique de confidentialité de VEGA en bas de la page vega-logiciel.fr pour le détail du traitement des données."},
+{q:"Qu’est-ce que VEGA ?",k:["vega","logiciel","société","entreprise","editeur","éditeur"],a:"VEGA est un logiciel de gestion et de télétransmission pour les professionnels de santé libéraux paramédicaux : kinésithérapeutes, infirmiers, orthophonistes, orthoptistes et podologues. Plus de 50 000 utilisateurs et plus de 30 ans d’expérience. Site : vega-logiciel.fr"},
+{q:"VEGA est-il sans engagement ?",k:["engagement","abonnement","prix","tarif","coût","cout"],a:"Oui, l’abonnement VEGA est sans engagement. Pour un tarif précis, contactez l’équipe.\n\n"+CONTACT},
+{q:"Qu’est-ce que le FAMI ?",k:["fami","aide","modernisation"],a:"Le FAMI est une aide annuelle de 490 € de l’Assurance Maladie pour la modernisation du cabinet. VEGA répond aux prérequis techniques ; il faut aussi un taux de facturation sécurisée d’au moins 70 % et une messagerie sécurisée de santé personnelle."},
+{q:"Où sont hébergées mes données ?",k:["hébergé","hebergé","hébergement","local","sauvegarde","sécurité","securite"],a:"Avec VEGA, les données patients sont hébergées localement sur l’environnement de travail de l’utilisateur, et non sur un cloud centralisé. Cela suppose de faire des sauvegardes régulières."},
+{q:"Contacter l’équipe",k:["contact","contacter","téléphone","telephone","appeler","mail","hotline","support","assistance","problème","probleme","bug"],a:CONTACT},
+{q:"Quels logiciels avez-vous créés ?",k:["créé","créés","cree","crée","conçu","developp","développ","produit","logiciels","solutions","fabriqu"],a:"VEGA est le logiciel de gestion et de télétransmission de l’éditeur Epsilog, société du groupe CompuGroup Medical. Il couvre le dossier patient, la facturation et la télétransmission SESAM-Vitale, le tiers payant (ADRi, ROC), le suivi des paiements (NOEMIE), la comptabilité et le suivi d’activité. Il existe en versions adaptées aux kinésithérapeutes, infirmiers libéraux, orthophonistes, orthoptistes et podologues. Détails sur vega-logiciel.fr."},
+{q:"Où suivre VEGA ?",k:["réseau","reseau","réseaux","reseaux","youtube","linkedin","instagram","suivre","social"],a:"VEGA est présent sur YouTube (youtube.com/@vegatv3537), LinkedIn (linkedin.com/company/epsilog-vega) et Instagram (instagram.com/logiciel_vega)."}
+];
+function localAnswer(q){q=q.toLowerCase();let best=null,sc=0;KB.forEach(e=>{const n=e.k.filter(w=>q.includes(w)).length;if(n>sc){sc=n;best=e;}});
+ return best?best.a:"Je n’ai pas de réponse précise à cette question. Je peux vous orienter vers l’équipe.\n\n"+CONTACT;}
+const aiMsg=$("aiMsg"),hist=[];
+function bubble(t,c){const d=el("div","m "+c,t);aiMsg.append(d);aiMsg.scrollTop=aiMsg.scrollHeight;return d;}
+async function ask(q){q=q.trim();if(!q)return;bubble(q,"u");hist.push({role:"user",content:q});let r;
+ if(ASSIST_URL){const w=bubble("…","b");try{const x=await fetch(ASSIST_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:hist.slice(-10)})});const d=await x.json();r=String(d.reply||"");}catch(e){r="";}if(!r)r=localAnswer(q);w.textContent=r;}
+ else{r=localAnswer(q);bubble(r,"b");}
+ hist.push({role:"assistant",content:r});}
+function aiInit(){if(aiMsg.children.length)return;bubble("Bonjour. Une question sur le calendrier, le site ou VEGA ?","b");
+ const c=el("div","chips");[0,1,2,9,8].forEach(i=>{const b=el("button","",KB[i].q);b.type="button";b.onclick=()=>ask(KB[i].q);c.append(b);});aiMsg.append(c);}
+$("aiBtn").onclick=()=>{const o=$("aiBox").hidden;$("aiBox").hidden=!o;$("aiBtn").setAttribute("aria-expanded",String(o));if(o){aiInit();$("aiIn").focus();}};
+$("aiX").onclick=()=>{$("aiBox").hidden=true;$("aiBtn").setAttribute("aria-expanded","false");};
+$("aiForm").onsubmit=e=>{e.preventDefault();const v=$("aiIn").value;$("aiIn").value="";ask(v);};
+
+/* ---------- lien partagé ---------- */
+const h=location.hash.slice(1);
+if(h==="qr")showQR();
+if(h.startsWith("c=")){try{
+ const p=JSON.parse(decodeURIComponent(escape(atob(h.slice(2)))));
+ if(p&&POOLS[p.p]&&Number.isFinite(p.s)){mode="view";friend=p.a&&typeof p.a==="object"?p.a:{};st.path=p.p;st.seed=p.s;$("vb").hidden=false;showGrid();if(p.d>=1&&p.d<=24)openCase(p.d);}
+}catch(e){}}
+</script>
+</body>
+</html>
