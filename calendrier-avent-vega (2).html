@@ -1,0 +1,2361 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendrier de l’Avent — VEGA Part · casque Shokz à gagner</title>
+<meta name="description" content="25 jours, 25 questions entre futurs pros de la santé. Une case par jour, ouvre-en 18 et tente de gagner un casque Shokz.">
+<meta name="theme-color" content="#0A2340">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VEGA Part">
+<meta property="og:title" content="Calendrier de l’Avent VEGA Part — un casque Shokz à gagner">
+<meta property="og:description" content="25 questions entre futurs pros de santé. Une case par jour, 18 cases minimum pour le tirage du 31 décembre.">
+<meta property="og:image" content="cover.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calendrier de l’Avent VEGA Part — un casque Shokz à gagner">
+<meta name="twitter:description" content="25 questions entre futurs pros de santé. Une case par jour.">
+<meta name="twitter:image" content="cover.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A2340'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='38' font-weight='700' fill='%23E3B565' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+:root{
+ --paper:#FBF7F1;--card:#fff;--soft:#F4EFE7;--ink:#12233B;--muted:#5A6577;--dim:#8B8578;
+ --line:#E7DFD2;--line2:#D8CEBD;
+ --gold:#A9762A;--gl:#E3B565;--gbg:#FBF2E1;
+ --ok:#1E7A57;--okbg:#EAF6F0;--okbd:#B9DFCD;
+ --bad:#A93F38;--badbg:#FBEEEC;
+ --ice:#0B4F7A;--icebg:#E9F1F8;
+ --hero:#0A2340;--hf:#F6F1E9;--hm:#BCC9D9;
+ --page:#EFE7DB;
+ --fd:"Fraunces",Georgia,"Times New Roman",serif;
+ --fb:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif
+}
+html[data-theme=dark]{
+ --paper:#0D1620;--card:#15202D;--soft:#1A2735;--ink:#F1EADF;--muted:#A6B2C0;--dim:#7C8798;
+ --line:#22303F;--line2:#2E4054;
+ --gold:#E9BE74;--gl:#E9BE74;--gbg:#2A2417;
+ --ok:#6BD3A3;--okbg:#12291F;--okbd:#2F6B4F;
+ --bad:#E5837A;--badbg:#2B1614;
+ --ice:#8CC5EA;--icebg:#152C3D;
+ --hero:#060F1A;--hf:#F6F1E9;--hm:#9FB0C2;
+ --page:#070E16
+}
+body{background:var(--page);font-family:var(--fb);color:var(--ink);padding:24px 12px}
+.shell{box-shadow:0 26px 64px rgba(10,35,64,.16);max-width:700px;margin:0 auto;border:1px solid var(--line2);border-radius:22px;background:var(--paper);overflow:hidden;position:relative}
+.top{border-bottom:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 28px;background:var(--hero);color:var(--hf)}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.mark{width:30px;height:30px;display:grid;place-items:center;border-radius:9px;background:var(--gl);color:#0A2340;font-weight:800;font-family:var(--fd)}
+.pill{font:inherit;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#CBD8E7;border:1px solid rgba(255,255,255,.22);padding:6px 10px;border-radius:99px;background:none;cursor:pointer;text-decoration:none}
+.pill:hover{border-color:var(--gl);color:var(--gl)}
+.pill.hot{background:var(--gl);color:#0A2340;border-color:var(--gl);font-weight:800}
+.pill.hot:hover{filter:brightness(1.06);color:#0A2340}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+.cover{background:var(--hero);color:var(--hf)}
+.cmedia{position:relative;display:block;aspect-ratio:16/10;max-height:320px;overflow:hidden;background:radial-gradient(circle at 22% 18%,#1B4B7A,#0A2340 60%)}
+.cmedia img{width:100%;height:100%;object-fit:cover;display:block}.cmedia img.miss{display:none}
+.cmedia::before{content:"25";position:absolute;right:26px;bottom:0;font:150px/.8 var(--fd);color:rgba(227,181,101,.24)}
+.badge,.go{position:absolute;font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:rgba(10,35,64,.62);border:1px solid rgba(255,255,255,.22);padding:6px 11px;border-radius:99px;color:#DDE9F6}
+.badge{top:14px;left:20px}.go{right:16px;bottom:14px;color:var(--gl)}
+.mini{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:22px;max-width:460px}.mini i{font-style:normal;font-weight:700;font-size:13px;aspect-ratio:1/.7;display:flex;align-items:flex-end;padding:6px 8px;border:1px solid rgba(255,255,255,.28);border-radius:8px;background:rgba(255,255,255,.06);color:#fff}.mini i.t{background:var(--gl);color:#0A2340;border-color:var(--gl)}
+.cover{background:linear-gradient(160deg,#0A2340,#0D4A6E)!important}
+.cbody h1{font-size:46px;font-weight:800;letter-spacing:-.03em}
+.cbody{padding:22px 28px 28px;border-bottom:4px solid var(--gl)}
+h1{font:600 36px/1.05 var(--fd);letter-spacing:-.02em}h1 em{color:var(--gl);font-style:normal}
+.sub{margin-top:12px;font-size:13.5px;line-height:1.65;color:var(--hm);max-width:470px}
+.cta{font:inherit;font-size:13px;padding:12px 22px;border-radius:9px;border:0;cursor:pointer;background:var(--ink);color:var(--paper);font-weight:600}
+.cbody .cta{background:#fff;color:#0A2340;margin-top:20px;box-shadow:0 8px 22px rgba(0,0,0,.26)}
+.cta.g{background:none;border:1px solid var(--line2);color:var(--ink);font-weight:400}.cta:disabled{opacity:.6}
+.hero{background:linear-gradient(135deg,#0A2340,#0D4A6E);color:var(--hf);padding:20px 28px 24px;border-bottom:4px solid var(--gl)}
+.bar{height:4px;border-radius:9px;background:rgba(255,255,255,.14);margin-top:16px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--gl);transition:width .4s}
+.pl{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#A2B5C9;margin-top:7px}
+main{padding:26px 28px 30px}h2{font:600 26px var(--fd);margin-bottom:6px}.hint{font-size:12px;color:var(--dim);line-height:1.6}
+.mix{margin-top:14px;background:none;border:0;border-bottom:1px solid var(--line2);font:inherit;font-size:12px;color:var(--muted);cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:16px}
+.door{aspect-ratio:1/1.06;border-radius:11px;background:var(--card);border:1px solid var(--line2);color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;padding:9px 10px;text-align:left;font:inherit;cursor:pointer;position:relative;overflow:hidden}
+.door::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--line2)}
+.door .n{font:22px/1 var(--fd)}.door .ic{font-size:9px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);line-height:1.2}.door{transition:.15s}
+.door:hover:not(.locked){border-color:var(--gold);transform:translateY(-2px);box-shadow:0 8px 18px rgba(10,35,64,.13)}
+.door.opened{background:var(--gbg);border-color:var(--gl)}.door.opened::before{background:var(--gl)}.door.opened .n{color:var(--gold)}
+.door.locked{background:var(--soft);border-style:dashed;color:var(--dim);cursor:not-allowed}
+.door.locked::before{background:transparent}
+.door.today{border-color:var(--gold);box-shadow:0 0 0 2px rgba(169,118,42,.32)}
+.door.today::after{content:"aujourd’hui";position:absolute;bottom:-7px;left:50%;transform:translateX(-50%);font-size:8px;letter-spacing:.1em;text-transform:uppercase;background:var(--gold);color:#fff;padding:2px 6px;border-radius:99px;white-space:nowrap;z-index:2}
+.door.noel{background:linear-gradient(160deg,#0A2340,#0D4A6E);border-color:var(--gl);color:#fff}
+.door.noel .ic{color:#FFE6BF}
+.door.noel .n{color:var(--gl)}
+.door.noel::before{background:var(--gl)}
+.legal{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);font-size:11px;line-height:1.6;color:var(--dim)}
+.back{background:none;border:0;color:var(--muted);font:inherit;font-size:12px;cursor:pointer;margin-bottom:16px}
+.ci{box-shadow:0 6px 22px rgba(10,35,64,.07);border:1px solid var(--line2);border-radius:16px;padding:24px;background:var(--card)}
+.ct{display:flex;align-items:center;gap:12px;margin-bottom:14px}.cd{font:40px/.9 var(--fd);color:var(--gold)}
+.chip{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gl);padding:3px 8px;border-radius:99px;background:var(--gbg)}
+.title{font:600 24px/1.22 var(--fd);margin-bottom:10px}.intro{font-size:13.5px;line-height:1.65;color:var(--muted);margin-bottom:18px}
+.titlerow{display:flex;align-items:flex-start;gap:12px;justify-content:space-between;margin-bottom:10px}
+.titlerow .title{margin-bottom:0;flex:1}
+.helpbtn{flex:none;display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:11.5px;font-weight:600;padding:7px 11px;border-radius:99px;border:1px solid var(--line2);background:var(--card);color:var(--muted);cursor:pointer;white-space:nowrap;margin-top:2px}
+.helpbtn span{display:grid;place-items:center;width:15px;height:15px;border-radius:50%;background:var(--gbg);color:var(--gold);font-size:10px;font-weight:800}
+.helpbtn:hover{border-color:var(--gold);color:var(--gold)}
+.helpbtn.on{background:var(--gbg);border-color:var(--gl);color:var(--gold)}
+.helpbox{margin:0 0 18px;padding:12px 14px;border-radius:11px;border:1px dashed var(--gl);background:var(--gbg);font-size:12.5px;line-height:1.6;color:var(--ink)}
+.helpbox b{color:var(--gold)}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{position:relative;overflow:hidden;text-align:left;font:inherit;font-size:13.5px;padding:13px 15px;border-radius:10px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.opt:hover:not(:disabled){border-color:var(--gold);background:var(--gbg)}.opt:disabled{cursor:default}
+.opt .f{position:absolute;inset:0 auto 0 0;background:var(--icebg)}.opt span{position:relative}
+.opt.picked{border-color:var(--ice)}.opt.ok{border-color:var(--okbd);background:var(--okbg)}.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.reveal{margin-top:14px;padding:13px 15px;border-radius:10px;font-size:13px;line-height:1.6;background:var(--okbg);border:1px solid var(--okbd)}
+.reveal.mid{background:var(--gbg);border-color:var(--gl)}
+.reveal.no{background:var(--badbg);border-color:var(--bad)}
+.notice{margin-top:14px;padding:12px 14px;border-radius:10px;font-size:12.5px;line-height:1.55;background:var(--icebg);border:1px solid var(--gl);color:var(--ink)}
+.notice b{color:var(--gold)}
+textarea{width:100%;min-height:92px;font:inherit;font-size:13.5px;padding:12px 14px;border-radius:10px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);margin-bottom:10px}
+.bubble{padding:13px 15px;border-radius:10px;background:var(--soft);border-left:3px solid var(--gold);font-size:13.5px;line-height:1.6;white-space:pre-wrap}
+.merci{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--gbg);border:1px solid var(--gl);font-size:13px;line-height:1.6}
+.merci b{display:block;margin-bottom:4px}
+.nav{display:flex;justify-content:space-between;gap:8px;margin-top:14px;flex-wrap:wrap}
+.nb{background:none;border:1px solid var(--line);border-radius:8px;color:var(--muted);font:inherit;font-size:12px;padding:9px 14px;cursor:pointer}.nb:disabled{opacity:.35}
+.banner{border:1px solid var(--ice);background:var(--icebg);border-radius:12px;padding:14px 16px;margin-bottom:18px;font-size:12.5px;line-height:1.55;display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.fld{font:inherit;font-size:14px;padding:12px 14px;border-radius:10px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);width:100%}
+footer{border-top:1px solid var(--line);padding:16px 28px;background:var(--card);font-size:11px;color:var(--dim);display:flex;justify-content:space-between;gap:12px}
+footer{flex-wrap:wrap;align-items:center}footer a{color:var(--dim);text-decoration:none}footer a:hover{color:var(--gold)}.soc{display:flex;gap:16px;flex-wrap:wrap}
+.credit{width:100%;border-top:1px dashed var(--line);padding-top:10px;margin-top:4px;font-size:10.5px;color:var(--dim);line-height:1.6}
+.credit b{color:var(--muted)}
+.panel{position:absolute;top:62px;right:16px;width:250px;z-index:9;background:var(--card);border:1px solid var(--line2);border-radius:15px;padding:14px;box-shadow:0 20px 44px rgba(0,0,0,.24);display:grid;gap:8px}
+.panel button{font:inherit;font-size:12px;padding:9px;border-radius:9px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);cursor:pointer}
+.panel button.on{border-color:var(--gold);color:var(--gold);font-weight:600}
+.panel input{font:inherit;font-size:13px;padding:9px;border-radius:9px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);width:100%;text-align:center;letter-spacing:.2em}
+.panel h4{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.adnote{font-size:10.5px;color:var(--dim);line-height:1.5;border:1px dashed var(--line2);border-radius:9px;padding:7px 9px}
+.themebtns{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.mail{position:relative;display:block;margin-bottom:20px;border-radius:15px;overflow:hidden;text-decoration:none;color:#fff;min-height:150px;background:radial-gradient(circle at 20% 20%,#1B4B7A,#0A2340 62%);border:1px solid var(--gold)}
+.mail img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.mail img.miss{display:none}
+.mail::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,20,36,.9),rgba(9,20,36,.18))}
+.mail .mt{position:relative;z-index:1;padding:22px 24px;max-width:430px;display:block}
+.mail small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gl)}
+.mail b{display:block;font:600 24px/1.15 var(--fd);margin:8px 0 14px}
+.mail u{display:inline-block;text-decoration:none;background:var(--gl);color:#0A2340;font-weight:600;font-size:13px;padding:10px 18px;border-radius:9px}
+.mail:hover u{background:#fff}
+.prize{position:relative;margin-top:24px;border:2px solid var(--gl);border-radius:18px;padding:18px 18px 20px;background:linear-gradient(165deg,rgba(227,181,101,.22),rgba(227,181,101,.05) 70%);overflow:hidden}
+.prize .tag{display:inline-flex;align-items:center;gap:6px;background:var(--gl);color:#0A2340;font-weight:800;font-size:10px;letter-spacing:.18em;text-transform:uppercase;padding:5px 11px;border-radius:99px}
+.prize h3{font:800 25px/1.15 var(--fd);color:#fff;margin:12px 0 6px;letter-spacing:-.01em}
+.prize p{font-size:12.5px;color:var(--hm);line-height:1.6}
+.pgal{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:8px;margin-top:14px}
+.pgal img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:11px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);display:block}
+.pgal img.miss{display:none}
+.prize ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+.prize li{font-size:12px;color:#E7EFF8;display:flex;gap:8px;line-height:1.5}
+.prize li b{color:var(--gl);flex:none}
+.countdown{display:flex;gap:8px;margin-top:16px}
+.countdown div{flex:1;text-align:center;border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:9px 4px;background:rgba(0,0,0,.22)}
+.countdown b{display:block;font:800 21px var(--fd);color:#fff}
+.countdown span{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--hm)}
+.prize .cta{background:var(--gl);color:#0A2340;margin-top:16px;box-shadow:none}
+.prizeline{margin-top:12px;display:flex;align-items:center;gap:9px;font-size:12px;color:#FFE6BF;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:11px;padding:10px 12px;cursor:pointer;text-align:left;font-family:inherit;width:100%}
+.prizeline b{color:#fff}
+.prizeline span{margin-left:auto;font-size:15px}
+.pbanner{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap;border:1px solid var(--gl);background:var(--gbg);border-radius:12px;padding:11px 14px;font-size:12px;margin-top:12px;line-height:1.5}
+.pbanner b{color:var(--gold)}
+.lotbox{border:1px solid var(--gl);background:var(--gbg);border-radius:13px;padding:14px 16px;font-size:13px;line-height:1.6;margin:16px 0}
+.lotbox b{display:block;margin-bottom:4px}
+.lotbox .pg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
+.lotbox .pg img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:9px;background:var(--soft);display:block}
+.lotbox .pg img.miss{display:none}
+.fb{margin-top:20px;border:1px solid var(--line2);border-radius:15px;padding:18px;background:var(--soft);text-align:left}
+.fb h3{font:600 17px var(--fd);margin-bottom:4px}
+.fbr{display:flex;gap:6px;margin:12px 0 6px;flex-wrap:wrap}
+.fbr button{font:inherit;font-size:20px;line-height:1;padding:9px 12px;border-radius:11px;border:1px solid var(--line2);background:var(--card);color:var(--dim);cursor:pointer}
+.fbr button:hover{border-color:var(--gold)}
+.fbr button.on{background:var(--gbg);border-color:var(--gl);transform:translateY(-1px)}
+.fblab{font-size:11.5px;color:var(--muted);min-height:16px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:14px 0}
+.kpi div{border:1px solid var(--line2);border-radius:12px;padding:12px;background:var(--card)}
+.kpi b{display:block;font:800 22px var(--fd);color:var(--gold)}
+.kpi span{font-size:11px;color:var(--muted)}
+.bars{display:grid;gap:5px;margin:10px 0}
+.brow{display:grid;grid-template-columns:52px 1fr 34px;gap:8px;align-items:center;font-size:11px;color:var(--muted)}
+.brow i{height:8px;border-radius:5px;background:var(--line);overflow:hidden;display:block}
+.brow i u{display:block;height:100%;background:var(--gold);width:0}
+.tbl{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+.tbl th{text-align:left;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);padding:6px 8px;border-bottom:1px solid var(--line2)}
+.tbl td{padding:7px 8px;border-bottom:1px solid var(--line)}
+.tbl tr:last-child td{border-bottom:0}
+.fbcard{border:1px solid var(--line2);border-radius:11px;padding:10px 12px;background:var(--card);margin-bottom:7px;font-size:12.5px}
+.fbcard b{color:var(--gold)}
+.fbcard .s{letter-spacing:2px;color:var(--gold);font-size:13px}
+.logline{font-size:11.5px;color:var(--muted);padding:5px 0;border-bottom:1px dashed var(--line)}
+.logline b{color:var(--ink)}
+.aib{position:fixed;right:18px;bottom:18px;z-index:30;font:inherit;font-size:13px;font-weight:600;background:var(--hero);color:#F6F1E9;border:1px solid var(--gl);border-radius:99px;padding:12px 18px;cursor:pointer;box-shadow:0 10px 26px rgba(10,35,64,.32);display:flex;align-items:center;gap:9px}
+.aib b{font-size:15px;line-height:1;color:var(--gl);transition:transform .18s}
+.aib:hover{filter:brightness(1.12)}.aib:hover b{transform:translateX(4px)}
+.ainudge{position:fixed;right:18px;bottom:74px;z-index:29;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line2);border-radius:99px;padding:10px 14px;font-size:12px;color:var(--ink);box-shadow:0 10px 26px rgba(10,35,64,.18);cursor:pointer;animation:nudgeIn .35s ease}
+.ainudge b{color:var(--gold);font-size:14px}
+@keyframes nudgeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.aibox{position:fixed;right:18px;bottom:70px;z-index:30;width:340px;max-width:calc(100vw - 36px);height:460px;max-height:calc(100vh - 100px);background:var(--card);border:1px solid var(--line2);border-radius:17px;box-shadow:0 20px 54px rgba(10,35,64,.3);display:flex;flex-direction:column;overflow:hidden}
+.aih{background:var(--hero);color:#F6F1E9;padding:12px 16px;font-size:13px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.aih button{background:none;border:0;color:inherit;font-size:18px;cursor:pointer}
+.aim{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:86%;padding:9px 12px;border-radius:12px;font-size:13px;line-height:1.5;white-space:pre-wrap}
+.m.b{background:var(--soft);align-self:flex-start;color:var(--ink)}.m.u{background:var(--gold);color:#fff;align-self:flex-end}
+.m a{color:var(--gold);text-decoration:underline;word-break:break-word}
+.m.b a{font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{font:inherit;font-size:11.5px;padding:6px 10px;border-radius:99px;border:1px solid var(--line2);background:var(--card);color:var(--muted);cursor:pointer}.chips button:hover{border-color:var(--gold);color:var(--gold)}
+.aif{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}.aif input{flex:1;font:inherit;font-size:13px;padding:9px 11px;border-radius:9px;border:1px solid var(--line2);background:var(--soft);color:var(--ink)}
+.aif button{font:inherit;font-size:13px;padding:0 14px;border-radius:9px;border:0;background:var(--gold);color:#fff;cursor:pointer}
+.aid{font-size:10.5px;color:var(--dim);padding:0 14px 10px;line-height:1.4}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0}
+.stat{border:1px solid var(--line2);border-radius:13px;padding:14px 16px;background:var(--card)}
+.stat b{display:block;font:700 28px var(--fd);color:var(--gold)}.stat span{font-size:12px;color:var(--muted)}
+.sharebox{border:1px solid var(--gl);background:var(--gbg);border-radius:13px;padding:14px 16px;margin:14px 0}
+.sharebox b{display:block;font-size:13px;margin-bottom:6px}
+.sharebox .sb{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin:8px 0}
+.sharebox .sb u{display:block;height:100%;background:var(--gold);width:0;transition:width .4s}
+.sharebox span{font-size:12px;color:var(--muted)}
+.pr{display:grid;grid-template-columns:130px 1fr auto;gap:10px;align-items:center;font-size:13px;margin:8px 0}
+.pr i{height:6px;border-radius:9px;background:var(--line);overflow:hidden}.pr i u{display:block;height:100%;background:var(--gold)}
+.pid{border:1px solid var(--line2);border-radius:13px;padding:14px 16px;background:var(--soft);font-size:13px;line-height:1.7}
+.soc2{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+.soc2 a{font-size:12.5px;text-decoration:none;color:var(--ink);border:1px solid var(--line2);background:var(--soft);border-radius:99px;padding:9px 14px;cursor:pointer}
+.soc2 a:hover{border-color:var(--gold);color:var(--gold)}
+.qrc{max-width:420px;margin:0 auto;text-align:center;border:1px solid var(--line2);border-radius:17px;padding:28px 24px;background:#fff;color:#0A2340}
+.qrc h2{color:#0A2340}.qrc #qrBox{display:flex;justify-content:center;margin:18px 0}.qrc p{font-size:12px;color:#5A6577;word-break:break-all}
+@media print{body *{visibility:hidden}#vqr,#vqr *{visibility:visible}#vqr{position:absolute;left:0;top:0;width:100%}#vqr .noprint{display:none}body{background:#fff}}
+.nets{display:grid;gap:8px}.net{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:1px solid var(--line2);border-radius:11px;padding:10px 14px;font-size:13px}
+.net label{display:flex;align-items:center;gap:8px;font-weight:600}.st{font-size:11px;color:var(--muted)}.cta.sm{padding:6px 12px;font-size:12px;margin-left:10px}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.qgrid .fld{margin-top:4px}@media(max-width:640px){.qgrid{grid-template-columns:1fr}}
+.srow{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.snote{background:var(--icebg);border:1px solid var(--line2);border-radius:11px;padding:12px 14px;font-size:12px;line-height:1.55;margin-top:18px}
+#vstudio h2{margin-top:20px}#sPrev{max-width:100%;max-height:220px;border-radius:11px;margin-top:10px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--paper);font-size:12px;padding:10px 16px;border-radius:99px;opacity:0;pointer-events:none;transition:.25s;z-index:60}.toast.on{opacity:1}
+.hrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.streak{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 11px;color:#FFE6BF;background:rgba(255,255,255,.07)}
+.streak b{color:#fff}
+.hrow .cta.sm{background:#fff;color:#0A2340;margin:0;font-weight:600;padding:7px 14px}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:55}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;margin-top:10px}
+.badgeitem{display:flex;align-items:center;gap:7px;border:1px dashed var(--line2);border-radius:11px;padding:9px 10px;font-size:11.5px;color:var(--dim);background:var(--soft)}
+.badgeitem.on{border-style:solid;border-color:var(--gl);background:var(--gbg);color:var(--ink);font-weight:600}
+.badgeitem .bi{font-size:16px;line-height:1;filter:grayscale(1);opacity:.6}.badgeitem.on .bi{filter:none;opacity:1}
+.timeline{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.tld{font-size:10.5px;padding:4px 6px;border-radius:6px;border:1px solid var(--line2);color:var(--dim);background:var(--soft)}
+.tld.on{border-color:var(--gl);background:var(--gbg);color:var(--gold);font-weight:700}
+.shlink{display:flex;gap:8px;margin-bottom:14px}.shlink input{letter-spacing:.02em;font-size:12px}
+.shqr{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:8px}
+.shqr #shQr{background:#fff;padding:10px;border-radius:13px;border:1px solid var(--line2);display:flex}
+.composers{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin-top:10px}
+.composers a,.composers button{font:inherit;font-size:12.5px;text-align:center;padding:11px 8px;border-radius:9px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);cursor:pointer;text-decoration:none;display:block}
+.composers a:hover,.composers button:hover{border-color:var(--gold);color:var(--gold)}
+#sCardBox{margin-top:12px}#sCardBox canvas{width:100%;max-width:330px;border-radius:12px;border:1px solid var(--line2);display:block}
+.sig{font-size:11px;color:var(--dim);margin-top:8px;line-height:1.6;border-left:2px solid var(--line2);padding-left:10px;white-space:pre-wrap}
+.cnt{font-size:11px;color:var(--dim)}.cnt.warn{color:var(--bad);font-weight:600}
+/* --- code d’accès --- */
+.pinwrap{position:fixed;inset:0;z-index:70;background:rgba(8,18,32,.58);display:flex;align-items:center;justify-content:center;padding:18px}
+.pinbox{width:100%;max-width:330px;background:var(--card);border:1px solid var(--line2);border-radius:17px;padding:22px 20px;box-shadow:0 26px 60px rgba(0,0,0,.4);text-align:center}
+.pinbox h4{font:600 18px var(--fd);margin-bottom:6px;color:var(--ink)}
+.pinbox p{font-size:12px;color:var(--muted);line-height:1.55;margin-bottom:16px}
+.pinbox input{width:100%;text-align:center;letter-spacing:.55em;text-indent:.55em;font:600 20px var(--fb);padding:12px 8px;border-radius:11px;border:1px solid var(--line2);background:var(--soft);color:var(--ink)}
+.pinbox input:focus{outline:2px solid var(--gl);outline-offset:1px}
+.pinbox .row{display:flex;gap:8px;margin-top:14px}
+.pinbox button{flex:1;font:inherit;font-size:13px;padding:11px;border-radius:10px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);cursor:pointer}
+.pinbox button.go{background:var(--gold);border-color:var(--gold);color:#fff;font-weight:600}
+.pinbox.err{animation:pinShake .32s ease}
+.pinbox.err input{border-color:var(--bad)}
+@keyframes pinShake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+/* --- e-mail & contact --- */
+.mailbox{margin-top:18px;border:1px solid var(--gl);background:var(--gbg);border-radius:13px;padding:16px;text-align:left}
+.mailbox h3{font:600 16px var(--fd);margin-bottom:4px}
+.mailrow{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.mailrow .fld{flex:1;min-width:180px}
+.contactbox{margin-top:16px;border:1px solid var(--line2);border-radius:13px;padding:14px 16px;font-size:12.5px;line-height:1.6;background:var(--soft);text-align:left}
+.contactbox b{display:block;margin-bottom:4px;font-size:13px}
+.contactbox a{color:var(--gold);font-weight:600}
+.admail{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding:6px 0;font-size:12px;align-items:center}
+.admail b{color:var(--ink)}
+.admail span{color:var(--muted);font-size:11px}
+.admail .ok{color:var(--ok);font-weight:600;font-size:11px}
+/* --- roulette --- */
+.wheelwrap{position:fixed;inset:0;z-index:72;background:rgba(8,18,32,.62);display:flex;align-items:center;justify-content:center;padding:16px}
+.wheelbox{width:100%;max-width:420px;background:var(--card);border:1px solid var(--line2);border-radius:18px;padding:18px;text-align:center;box-shadow:0 26px 60px rgba(0,0,0,.42)}
+.wheelbox h4{font:600 18px var(--fd);margin-bottom:4px}
+.wheelbox p{font-size:11.5px;color:var(--muted);line-height:1.5;margin-bottom:12px}
+.wheelbox canvas{width:100%;height:auto;display:block;border-radius:50%;background:var(--soft)}
+.wheelwin{margin-top:12px;font-size:12.5px;line-height:1.6;min-height:22px}
+.wheelwin b{display:block;font:700 18px var(--fd);color:var(--gold);margin-bottom:2px}
+.wheelwin a{color:var(--gold);font-weight:600}
+.wheelbox .row{display:flex;gap:8px;margin-top:12px}
+.wheelbox button{flex:1;font:inherit;font-size:13px;padding:11px;border-radius:10px;border:1px solid var(--line2);background:var(--soft);color:var(--ink);cursor:pointer}
+.wheelbox button.go{background:var(--gold);border-color:var(--gold);color:#fff;font-weight:600}
+/* --- case de Noël --- */
+.noel{margin:4px 0 16px;border-radius:16px;padding:24px 20px;text-align:center;background:linear-gradient(160deg,#0A2340,#0D4A6E 55%,#155A83);color:#F6F1E9;position:relative;overflow:hidden;border:2px solid var(--gl)}
+.noel::before{content:"🎄";position:absolute;right:-14px;bottom:-24px;font-size:120px;opacity:.16;line-height:1}
+.noel::after{content:"✨";position:absolute;left:14px;top:12px;font-size:22px;opacity:.5}
+.noel .big{font-size:34px;letter-spacing:.1em;margin-bottom:12px}
+.noel h4{font:800 26px/1.15 var(--fd);color:#fff;margin-bottom:10px;position:relative}
+.noel p{font-size:13px;line-height:1.7;color:#DCE6F1;position:relative}
+.noel .noelsign{margin-top:14px;font:600 13px var(--fd);color:var(--gl);letter-spacing:.04em}
+/* --- micro-interactions --- */
+.cta,.nb,.pill,.opt,.door,.fbr button,.composers button,.composers a,.soc2 a,.mix,.prizeline,.pbanner .nb,.panel button{position:relative;overflow:hidden;-webkit-tap-highlight-color:transparent}
+.cta:active:not(:disabled),.nb:active:not(:disabled),.pill:active,.opt:active:not(:disabled),.fbr button:active,.composers button:active,.soc2 a:active,.panel button:active{transform:scale(.965)}
+.door:active:not(.locked){transform:translateY(0) scale(.965)}
+.ripple{position:absolute;border-radius:50%;background:currentColor;opacity:.20;transform:scale(0);pointer-events:none;animation:rip .55s cubic-bezier(.22,.61,.36,1) forwards}
+@keyframes rip{to{transform:scale(1);opacity:0}}
+@keyframes popIn{0%{transform:scale(.96)}55%{transform:scale(1.035)}100%{transform:scale(1)}}
+.opt.pop{animation:popIn .34s ease}
+@keyframes popSoft{0%{transform:scale(1)}45%{transform:scale(1.07)}100%{transform:scale(1)}}
+.popsoft{animation:popSoft .3s ease}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media(max-width:640px){body{padding:0}.shell{border-radius:0;border:0}.grid{grid-template-columns:repeat(4,1fr)}h1{font-size:29px}.cbody h1{font-size:34px}.prize h3{font-size:21px}}
+/* --- admin : nouvelles briques --- */
+.adnav2{display:flex;gap:6px;overflow-x:auto;padding:8px 0 12px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+.adnav2 button{font:inherit;font-size:11.5px;white-space:nowrap;padding:7px 11px;border-radius:99px;border:1px solid var(--line2);background:var(--soft);color:var(--muted);cursor:pointer}
+.adnav2 button.on{border-color:var(--gold);background:var(--gbg);color:var(--gold);font-weight:600}
+.warn{border:1px solid var(--bad);background:var(--badbg);border-radius:12px;padding:12px 14px;margin:10px 0 16px;font-size:12.5px;line-height:1.55;display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.warn b{color:var(--bad)}
+.empty{color:var(--muted);font-size:12px;padding:12px;text-align:center;border:1px dashed var(--line2);border-radius:10px;margin-top:8px}
+details.pcard{border:1px solid var(--line2);border-radius:11px;padding:10px 12px;margin-top:8px;background:var(--card)}
+details.pcard summary{cursor:pointer;font-size:12.5px;font-weight:600;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;list-style:none}
+details.pcard summary::-webkit-details-marker{display:none}
+details.pcard summary::before{content:"▸";color:var(--gold);margin-right:6px;font-size:11px}
+details.pcard[open] summary::before{content:"▾"}
+.ansline{display:flex;gap:8px;align-items:flex-start;border-top:1px solid var(--line)}
+.ansline .ansrow{flex:1;border-top:0}
+.ansrow{padding:8px 0 4px;font-size:12.5px}
+.ansh{color:var(--dim);font-size:11px;margin-bottom:3px;line-height:1.4}
+.ansb{font-weight:500;white-space:pre-wrap;word-break:break-word}
+.ansb.ok{color:var(--ok)}
+.delans{flex:none;border:1px solid var(--line2);background:var(--soft);border-radius:7px;font-size:11px;padding:3px 6px;cursor:pointer;margin-top:8px;color:var(--muted);line-height:1.2}
+.delans:hover{border-color:var(--bad);color:var(--bad)}
+.delans:disabled{opacity:.4;cursor:default}
+.tagp{display:inline-block;font-size:10px;font-weight:700;padding:2px 7px;border-radius:99px;background:var(--soft);border:1px solid var(--line2);color:var(--muted)}
+.tagp.ok{background:var(--okbg);border-color:var(--okbd);color:var(--ok)}
+.sql{background:#0A2340;color:#D8E5F0;border-radius:11px;padding:13px;font-size:11px;line-height:1.55;overflow:auto;max-height:300px;white-space:pre;font-family:ui-monospace,Menlo,monospace;margin-top:8px}
+.field{display:block;margin-bottom:10px;font-size:11.5px;font-weight:600;color:var(--muted)}
+.field input{display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid var(--line2);border-radius:9px;background:var(--soft);color:var(--ink);font-family:var(--fb);font-size:12.5px;font-weight:400}
+.adcard{border:1px solid var(--line2);border-radius:12px;padding:12px 14px;background:var(--card);margin-top:10px}
+.adcard h3{font:600 14px var(--fd);margin-bottom:8px}
+</style>
+</head>
+<body>
+<noscript><div style="max-width:700px;margin:0 auto 16px;padding:16px;border:1px solid #A93F38;border-radius:12px;background:#FBEEEC;color:#0A2340;font-family:system-ui;font-size:13px">Ce calendrier a besoin de JavaScript pour fonctionner. Activez-le puis rechargez la page.</div></noscript>
+<div class="shell">
+ <div class="top">
+  <div class="brand"><span class="mark">V</span>VEGA Part</div>
+  <div class="acts">
+   <button class="pill hot" id="prizeBtn">🎁 Le cadeau</button>
+   <button class="pill" id="themeBtn" aria-label="Basculer clair / sombre">◐</button>
+   <button class="pill" id="gear" aria-label="Réglages">⚙</button>
+   <button class="pill" id="shareCal" hidden>Partager</button>
+   <button class="pill" id="profBtn" hidden>Profil</button>
+   <button class="pill" id="logout" hidden>Déconnexion</button>
+  </div>
+ </div>
+ <div class="panel" id="panel" hidden>
+  <button id="pToday">Aller à la case du jour</button>
+  <div id="pLogin" style="display:grid;gap:8px"><h4>Accès administrateur</h4><input id="pCode" type="password" inputmode="numeric" autocomplete="off" maxlength="16" placeholder="Code"><button id="pOk">Entrer</button></div>
+  <div id="pAdmin" hidden style="display:grid;gap:8px">
+   <h4>Pilotage</h4>
+   <button id="pDash">📊 Tableau de bord</button>
+   <button data-unlock="0">Jour par jour (normal)</button><button data-unlock="1">Tout ouvert</button>
+   <input id="pDay" type="number" min="1" max="25" placeholder="Ouvrir jusqu’au jour…">
+   <button id="pDayOk">Appliquer ce jour</button>
+   <button id="pFree">Aperçu : ouvrir les cases à venir</button>
+   <h4>Affichage</h4>
+   <div class="themebtns"><button data-theme="light">Clair</button><button data-theme="dark">Sombre</button><button data-theme="auto">Auto</button></div>
+   <button id="sndBtn">Sons : activés</button>
+   <h4>Divers</h4>
+   <button id="pStudio">Studio de publication (admin)</button><button id="pQr">Afficher le QR code d’accès</button><button id="pReset">Effacer mes réponses</button><button id="pOut">Quitter l’admin</button>
+   <div class="adnote" id="adUntil">Session admin conservée sur cet appareil.</div>
+  </div>
+ </div>
+
+ <div class="cover" id="cover">
+  <a class="cmedia" href="#" id="coverLink" aria-label="Participer au calendrier">
+   <img src="cover.jpg" alt="Calendrier de l’Avent VEGA Part" onerror="this.classList.add('miss')">
+   <span class="badge">1er → 25 décembre</span><span class="go">Cliquez ici pour participer →</span>
+  </a>
+  <div class="cbody">
+   <p class="sub" style="margin:0 0 10px;color:var(--gl);letter-spacing:.2em;text-transform:uppercase;font-size:11px">Calendrier de l’Avent · VEGA Part</p>
+   <h1>25 jours,<br><em>25 questions entre futurs pros.</em></h1>
+   <p class="sub">Kinésithérapeute, orthophoniste, orthoptiste : une case par jour pour souffler entre deux révisions. Quiz, devinettes, sondages, anecdotes de stage. Ouvre 18 cases et tu entres dans le tirage au sort.</p>
+
+   <div class="prize">
+    <span class="tag">🎁 Cadeau à gagner</span>
+    <h3>Un casque Shokz à conduction osseuse</h3>
+    <p>Pour réviser et t’entraîner sans te couper du monde. Tirage au sort le 31 décembre, parmi les participants ayant ouvert au moins 18 cases.</p>
+    <div class="pgal">
+     <img src="lot-1.jpg" alt="Casque Shokz à conduction osseuse" onerror="this.classList.add('miss')">
+     <img src="lot-2.jpg" alt="Casque Shokz porté à l’entraînement" onerror="this.classList.add('miss')">
+     <img src="lot-3.jpg" alt="Casque Shokz porté pendant le sport" onerror="this.classList.add('miss')">
+    </div>
+    <ul>
+     <li><b>1.</b> Ouvre 18 cases, une par jour.</li>
+     <li><b>2.</b> Clique sur « Participer au tirage » dans la case du 25.</li>
+     <li><b>3.</b> Le tirage a lieu le 31 décembre, parmi les éligibles.</li>
+    </ul>
+    <div class="countdown" id="cdBox">
+     <div><b id="cdD">—</b><span>jours</span></div>
+     <div><b>31</b><span>décembre</span></div>
+     <div><b>1</b><span>casque</span></div>
+    </div>
+    <button class="cta" id="prizeGo">Participer au tirage</button>
+   </div>
+
+   <a class="mail" href="mailto:vega.partenariat@cgm.com?subject=Question%20sur%20le%20calendrier%20VEGA%20Part">
+    <img src="mail.jpg" alt="" onerror="this.classList.add('miss')">
+    <span class="mt"><small>Besoin d’un coup de main ?</small><b>Une question, un souci, une envie d’échanger ?</b><u>Écrire à l’équipe</u></span>
+   </a>
+   <div class="mini" aria-hidden="true"><i class=t>01</i><i>02</i><i>03</i><i>04</i><i>05</i><i>06</i><i>07</i><i>08</i><i>09</i><i>10</i><i>11</i><i class=t>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i class=t>24</i><i class=t>25</i></div>
+   <button class="cta" id="enter">Accéder au calendrier</button>
+  </div>
+ </div>
+
+ <header class="hero" id="hero" hidden>
+  <h1 id="ht">Votre calendrier.</h1>
+  <div class="bar"><i id="bar"></i></div><div class="pl" id="pc" aria-live="polite">0 case ouverte sur 25</div>
+  <div class="hrow"><span class="streak" id="hStreak" hidden>🔥 <b id="hStreakN">0</b> jours d’affilée</span><button class="cta sm" id="hToday">Case du jour</button></div>
+  <button class="prizeline" id="prizeLine">🎁 <span style="margin:0"><b>Casque Shokz à gagner</b> · 18 cases minimum</span><span>→</span></button>
+ </header>
+
+ <main id="main" hidden>
+  <div class="banner" id="vb" hidden><span id="vbTxt"><b>Vous consultez le calendrier d’un camarade.</b><br>Vous voyez ses réponses. Souhaitez-vous participer ?</span><button class="cta" id="vYes">Participer</button></div>
+  <section id="vstudio" hidden>
+   <button class="back" id="sBack">← Retour au calendrier</button>
+  <h1>Publier une story</h1>
+  <p class="hint">Choisissez les réseaux, ajoutez votre média, décrivez le sujet : l’assistant propose un titre, une description et un visuel signé.</p>
+
+  <h2>1. Réseaux visés</h2>
+  <div class="nets" id="sNets"></div>
+
+  <h2>2. Média</h2>
+  <input class="fld" id="sMedia" type="file" accept="image/*,video/*">
+  <img id="sPrev" alt="" hidden><video id="sPrevV" controls style="max-width:100%;max-height:220px;margin-top:10px;border-radius:10px" hidden></video>
+
+  <h2>3. Sujet</h2>
+  <textarea class="fld" id="sBrief" placeholder="De quoi parle cette story ? Quelques mots suffisent."></textarea>
+  <div class="qgrid">
+   <label class="hint">Objectif<select class="fld" id="sObj"><option>Informer</option><option>Promouvoir un produit ou une fonctionnalité</option><option>Faire participer (calendrier, tirage au sort)</option><option>Recruter</option><option>Partager un témoignage</option></select></label>
+   <label class="hint">Ton<select class="fld" id="sTone"><option>Professionnel</option><option>Chaleureux</option><option>Dynamique</option></select></label>
+   <label class="hint">Appel à l’action<input class="fld" id="sCta" placeholder="Ex. Participez avant le 25 décembre"></label>
+  </div>
+  <label class="hint" style="display:block;margin-top:10px">Point clé à mettre en avant<input class="fld" id="sKey" placeholder="Ex. 25 questions, casque Shokz à gagner"></label>
+  <div id="sExtra" style="display:grid;gap:8px;margin-top:10px"></div>
+  <div class="srow"><button class="cta" id="sAi">Proposer titre et description</button><span class="hint" id="sAiStat"></span></div>
+
+  <h2>4. Texte signé</h2>
+  <input class="fld" id="sTitle" placeholder="Titre" maxlength="100">
+  <textarea class="fld" id="sDesc" placeholder="Description" style="margin-top:8px"></textarea>
+  <div class="srow"><label class="hint"><input type="checkbox" id="sSign" checked> Ajouter la signature VEGA Part et les hashtags</label></div>
+  <input class="fld" id="sHash" value="#VEGAPart #Kiné #Orthophonie #Orthoptie #Santé">
+  <p class="cnt" id="sCount"></p>
+  <div class="sig" id="sSigPrev"></div>
+  <div class="srow"><label class="hint">Programmer le <input class="fld" id="sWhen" type="datetime-local" style="width:auto;padding:7px 9px"></label></div>
+
+  <h2>5. Visuel</h2>
+  <p class="hint">Génère une carte 1080 × 1350 signée, prête à publier. Téléchargeable en PNG.</p>
+  <div class="srow"><button class="cta g" id="sCard">Générer le visuel</button><button class="cta g" id="sDl" disabled>Télécharger l’image</button></div>
+  <div id="sCardBox"></div>
+
+  <h2>6. Publier</h2>
+  <p class="hint">Chaque bouton ouvre le réseau avec le texte prêt et le copie. Coche d’abord les réseaux visés.</p>
+  <div class="composers" id="sComp"></div>
+
+  <div class="srow" style="margin-top:18px">
+   <button class="cta" id="sPub">Publier</button>
+   <button class="cta g" id="sCopy">Copier le texte signé</button>
+   <button class="cta g" id="sOut">Verrouiller</button>
+  </div>
+  <p class="hint" id="sStat" style="margin-top:10px" role="status"></p>
+
+  <div class="snote"><b>État du branchement.</b> Sans service en ligne, « Publier » copie le texte signé et ouvre le premier réseau coché : tu colles, tu ajoutes l’image téléchargée, c’est en ligne. Si tu renseignes les trois adresses en haut du script, la publication devient automatique.</div>
+ </section>
+  <section id="vqr" hidden>
+   <div class="qrc"><small style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#A9762A;font-weight:600">VEGA Part · Calendrier de l’Avent 2026</small>
+    <h2 style="margin-top:8px">Scannez pour participer</h2>
+    <div id="qrBox"></div>
+    <p id="qrUrl"></p>
+    <div class="noprint" style="display:flex;gap:10px;justify-content:center;margin-top:16px"><button class="cta" id="qrPrint">Imprimer</button><button class="cta g" id="qrBack" style="color:#0A2340">Retour</button></div>
+   </div>
+  </section>
+  <section id="vlot" hidden>
+   <button class="back" id="lotBack">← Retour</button>
+   <div class="ci">
+    <span class="chip">Cadeau à gagner</span>
+    <h2 style="margin-top:10px">Un casque Shokz à conduction osseuse</h2>
+    <p class="intro">Un casque ouvert sur l’environnement : tu écoutes sans te couper de la salle, du patient ou du terrain. Pensé pour les longues séances de révision et les entraînements.</p>
+    <div class="pgal" style="margin-top:0">
+     <img src="lot-1.jpg" alt="Casque Shokz à conduction osseuse" onerror="this.classList.add('miss')">
+     <img src="lot-2.jpg" alt="Casque Shokz porté à l’entraînement" onerror="this.classList.add('miss')">
+     <img src="lot-3.jpg" alt="Casque Shokz porté pendant le sport" onerror="this.classList.add('miss')">
+    </div>
+    <div class="countdown" id="cdBox2">
+     <div><b id="cdD2">—</b><span>jours restants</span></div>
+     <div><b>31</b><span>décembre</span></div>
+     <div><b>18</b><span>cases minimum</span></div>
+    </div>
+    <div class="lotbox"><b>Comment participer</b>Ouvre au moins 18 cases du calendrier, puis clique sur « Participer au tirage » dans la case du 25. C’est tout : chaque réponse compte, aucune bonne réponse n’est exigée.</div>
+    <div class="lotbox"><b>Le tirage</b>Tirage au sort le 31 décembre 2026 parmi les participants éligibles. Le ou la gagnante est contacté par e-mail ou téléphone. Un seul lot, photo non contractuelle, pas d’équivalent en espèces.</div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+     <button class="cta" id="lotGo">Ouvrir mon calendrier</button>
+     <button class="cta g" id="lotShare">Partager le calendrier</button>
+    </div>
+    <p class="hint" style="margin-top:12px">Une question sur le tirage ? <a href="mailto:vega.partenariat@cgm.com">vega.partenariat@cgm.com</a></p>
+   </div>
+  </section>
+  <section id="vshare" hidden>
+   <button class="back" id="shBack">← Retour</button>
+   <div class="ci">
+    <h2>Partager</h2>
+    <p class="hint">Le lien ouvre la question chez ton camarade, avec la correction. Il verra ton prénom et pourra te remercier.</p>
+    <div class="shlink"><input class="fld" id="shUrl" readonly aria-label="Lien de partage"><button class="cta" id="shCopy">Copier</button></div>
+    <div class="soc2">
+     <a id="shWa" target="_blank" rel="noopener">WhatsApp</a>
+     <a id="shX" target="_blank" rel="noopener">X</a>
+     <a id="shLi" target="_blank" rel="noopener">LinkedIn</a>
+     <a id="shMail">E-mail</a>
+     <a id="shSms">SMS</a>
+    </div>
+    <div class="shqr"><div id="shQr"></div><p class="hint">Ou fais scanner ce QR code.</p></div>
+    <div class="sharebox" id="shStat"></div>
+   </div>
+  </section>
+  <section id="vres" hidden>
+   <div class="ci" style="text-align:center;padding:36px 24px">
+    <h2>Merci beaucoup !</h2>
+    <p class="intro">Merci d’avoir participé et d’être allé jusqu’au bout du calendrier. Ça nous fait vraiment plaisir.</p>
+    <div class="lotbox" style="text-align:left">
+     <b>🎁 Tu es inscrit au tirage du casque Shokz</b>
+     Tirage le 31 décembre, parmi les participants ayant ouvert 18 cases minimum. Garde un œil sur tes e-mails.
+     <div class="pg">
+      <img src="lot-1.jpg" alt="" onerror="this.classList.add('miss')">
+      <img src="lot-2.jpg" alt="" onerror="this.classList.add('miss')">
+      <img src="lot-3.jpg" alt="" onerror="this.classList.add('miss')">
+     </div>
+    </div>
+
+    <div class="mailbox">
+     <h3>Pour être prévenu si tu gagnes</h3>
+     <p class="hint">Laisse ton adresse e-mail : c’est là qu’on t’écrit si tu remportes le casque. Elle ne sert qu’au tirage.</p>
+     <div class="mailrow"><input class="fld" id="winMail" type="email" placeholder="prenom.nom@exemple.fr" autocomplete="email"><button class="cta" id="winMailOk">Enregistrer</button></div>
+     <p class="hint" id="winMailStat" role="status" style="margin-top:8px"></p>
+    </div>
+
+    <div class="contactbox">
+     <b>Une question, un souci ?</b>
+     Écris-nous directement à <a href="mailto:vega.partenariat@cgm.com?subject=Calendrier%20de%20l%27Avent%20VEGA%20Part">vega.partenariat@cgm.com</a> — on répond vite, et on lit tout.
+    </div>
+
+    <p class="hint" style="margin-top:16px">Tu peux nous suivre ici, ça nous aide énormément :</p>
+    <div class="soc2">
+     <a href="https://www.youtube.com/@vegatv3537" target="_blank" rel="noopener">YouTube</a>
+     <a href="https://www.linkedin.com/company/epsilog-vega/" target="_blank" rel="noopener">LinkedIn</a>
+     <a href="https://www.instagram.com/logiciel_vega/" target="_blank" rel="noopener">Instagram</a>
+     <a href="https://www.vega-logiciel.fr/" target="_blank" rel="noopener">vega-logiciel.fr</a>
+    </div>
+    <p class="hint">Un calendrier proposé par <b>VEGA Part</b> — Epsilog, groupe CompuGroup Medical.</p>
+
+    <div class="fb" id="fbBlock">
+     <h3>Alors, tu as aimé ?</h3>
+     <p class="hint">Un mot sur le calendrier, ce qui t’a plu ou ce qu’on doit changer. Ça nous sert pour l’année prochaine.</p>
+     <div class="fbr" id="fbRate" role="group" aria-label="Ta note">
+      <button data-s="1" aria-label="1 sur 5">😴</button>
+      <button data-s="2" aria-label="2 sur 5">🙂</button>
+      <button data-s="3" aria-label="3 sur 5">😀</button>
+      <button data-s="4" aria-label="4 sur 5">🤩</button>
+      <button data-s="5" aria-label="5 sur 5">🔥</button>
+     </div>
+     <div class="fblab" id="fbLab">Choisis une note</div>
+     <textarea id="fbTxt" placeholder="Ton commentaire (facultatif)…" style="margin-top:10px"></textarea>
+     <button class="cta" id="fbSend">Envoyer mon avis</button>
+     <p class="hint" id="fbStat" role="status" style="margin-top:8px"></p>
+    </div>
+
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px">
+     <button class="cta" id="resBack">Retour au calendrier</button>
+     <button class="cta g" id="resShare">Partager le calendrier</button>
+    </div>
+   </div>
+  </section>
+  <section id="vp" hidden>
+   <button class="back" id="pfBack">← Retour au calendrier</button>
+   <h2>Mon profil</h2>
+   <div class="pid" id="pfId"></div>
+   <div class="stats" id="pfStats"></div>
+   <div class="sharebox" id="pfShare"></div>
+   <h2 style="font-size:16px;margin-top:22px">Badges</h2>
+   <div class="badges" id="pfBadges"></div>
+   <h2 style="font-size:16px;margin-top:22px">Ta progression</h2>
+   <div class="timeline" id="pfTimeline"></div>
+   <h2 style="font-size:16px;margin-top:22px">Réussite par thème</h2>
+   <div id="pfThemes"></div>
+   <h2 style="font-size:16px;margin-top:26px">Bilan</h2>
+   <p class="hint">Obligations : 18 cases minimum pour le tirage au sort · réponses rattachées à ton profil · contact <a href="mailto:vega.partenariat@cgm.com">vega.partenariat@cgm.com</a></p>
+   <textarea id="pfBilan" placeholder="Ton bilan de l’année, ce que tu as préféré, ce qu’on peut améliorer…" style="margin-top:10px"></textarea>
+   <button class="cta g" id="pfBilanOk">Enregistrer mon bilan</button>
+   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:26px">
+    <button class="cta g" id="pfReset">Réinitialiser mes réponses</button>
+    <button class="cta g" id="pfExp">Exporter mes données</button>
+    <button class="cta g" id="pfDel" style="color:var(--bad);border-color:var(--bad)">Supprimer mon profil</button>
+   </div>
+   <p class="hint" style="margin-top:10px">Vos données sont utilisées uniquement pour le fonctionnement du calendrier et du tirage au sort.</p>
+  </section>
+  <section id="vadmin" hidden>
+   <button class="back" id="adBack">← Retour au calendrier</button>
+   <h2>Tableau de bord</h2>
+   <p class="hint">Réservé à l’administrateur. <span id="adSb"></span></p>
+   <div class="adnav2" id="adNav"></div>
+   <div id="adTop">
+    <div class="kpi" id="adKpi"></div>
+    <h2 style="font-size:16px">Cases ouvertes par jour</h2>
+    <div class="bars" id="adDays"></div>
+    <h2 style="font-size:16px">Activité par heure</h2>
+    <div class="bars" id="adHours"></div>
+    <h2 style="font-size:16px">Participants connus</h2>
+    <div id="adPeople"></div>
+   </div>
+
+   <div id="adAnsZone" hidden>
+    <h2 style="font-size:16px">Réponses détaillées</h2>
+    <p class="hint">Tout ce que les participants ont écrit, case par case. La corbeille supprime une réponse sur le serveur.</p>
+    <div id="adAns"></div>
+    <div class="srow"><button class="cta g" id="adAnsCsv">Exporter toutes les réponses (CSV)</button></div>
+   </div>
+
+   <div id="adPromoZone" hidden>
+    <h2 style="font-size:16px">Comparaison par promo</h2>
+    <p class="hint">Croisement entre le métier déclaré en case 1 et les réponses aux sondages.</p>
+    <div id="adPromos"></div>
+   </div>
+
+   <div id="adSetZone" hidden>
+    <h2 style="font-size:16px">Réglages serveur</h2>
+    <div id="adSet"></div>
+   </div>
+
+   <h2 style="font-size:16px">Tirage au sort</h2>
+   <div class="lotbox" style="margin-top:8px">
+    <b>🎡 Roulette des éligibles</b>
+    Seuls les participants ayant ouvert au moins 18 cases y figurent. <span class="hint" id="adWheelN"></span>
+    <div class="srow"><button class="cta" id="adWheel">Faire tourner la roulette</button></div>
+   </div>
+
+   <h2 style="font-size:16px">E-mails laissés</h2>
+   <p class="hint">Adresses transmises à la fin du calendrier, pour contacter le ou la gagnante.</p>
+   <div id="adMails"></div>
+   <div class="srow"><button class="cta g" id="adMailCsv">Exporter les e-mails (CSV)</button></div>
+
+   <h2 style="font-size:16px">Avis reçus</h2>
+   <div id="adFb"></div>
+   <h2 style="font-size:16px">Derniers événements</h2>
+   <div id="adLog"></div>
+   <div class="srow"><button class="cta g" id="adCsv">Exporter en CSV</button><button class="cta g" id="adClr">Vider le journal</button><button class="cta g" id="adRefresh">Rafraîchir</button></div>
+   <p class="hint" style="margin-top:12px" id="adFoot"></p>
+  </section>
+  <section id="vdone" hidden>
+   <div class="ci" style="text-align:center;padding:40px 24px"><h2 id="dTitle">Calendrier terminé.</h2><p class="intro" id="dText" style="margin:10px 0 22px"></p><button class="cta" id="dGrid">Voir mon calendrier</button><button class="cta g" id="dFree" style="margin-left:8px" hidden>Cases suivantes</button></div>
+  </section>
+  <section id="va" hidden>
+   <h2>Connexion</h2><p class="hint">Connectez-vous ou créez votre compte pour retrouver votre calendrier sur tous vos appareils.</p>
+   <div style="display:grid;gap:10px;margin-top:16px;max-width:380px">
+    <input id="aMail" type="email" autocomplete="email" placeholder="Adresse e-mail (votre identifiant)" class="fld">
+    <input id="aPass" type="password" autocomplete="current-password" placeholder="Mot de passe (8 caractères minimum)" class="fld">
+    <label class="hint" style="display:flex;gap:8px;align-items:flex-start"><input id="aCons" type="checkbox" style="margin-top:3px"><span>J’accepte que VEGA traite mon adresse e-mail et mes réponses pour le fonctionnement du calendrier et du tirage au sort. <a href="https://www.vega-logiciel.fr/les-services-vega/politique-de-confidentialite-de-gestion-donnees/" target="_blank" rel="noopener">Politique de confidentialité</a></span></label>
+    <button class="cta" id="aIn">Se connecter</button>
+    <button class="cta g" id="aUp">Créer mon compte</button>
+    <button class="back" id="aForgot" style="text-align:left">Mot de passe oublié</button>
+    <p class="hint" id="aMsg" role="status"></p>
+   </div>
+  </section>
+  <section id="vg" hidden>
+   <h2>Les 25 cases</h2><p class="hint">Une seule case s’ouvre par jour. Tu peux revenir sur les jours passés, jamais sur les suivants.</p>
+   <div class="pbanner"><span>🎁 <b>Casque Shokz à gagner</b> — 18 cases minimum, tirage le 31 décembre.</span><button class="nb" id="pbOpen">Le cadeau</button></div>
+   <button class="mix" id="freeLink" hidden>Aperçu (admin) : ouvrir les cases à venir</button>
+   <div class="grid" id="grid"></div>
+   <div class="legal"><b>Données.</b> Vos réponses sont rattachées à votre compte. <b>Contenu.</b> Questions de révision : elles ne remplacent pas les recommandations en vigueur. <b>Tirage au sort.</b> Du 1er au 31 décembre 2026, dix-huit cases minimum. <b>Lot.</b> Un casque Shokz, photo non contractuelle.</div>
+  </section>
+  <section id="vc" hidden>
+   <button class="back" id="back">← Retour au calendrier</button>
+   <div class="ci" id="ci"></div>
+   <div class="nav"><button class="nb" id="prev">← Jour précédent</button><button class="nb" id="copy">Partager cette question</button><button class="nb" id="next">Jour suivant →</button></div>
+   <p class="hint" id="nextInfo" hidden style="text-align:right;margin-top:8px"></p>
+   <p class="hint" id="nextUnlock" hidden style="text-align:right;margin-top:8px">Case suivante verrouillée · <a href="#" id="nextFree" style="color:var(--gold)">tout déverrouiller</a></p>
+  </section>
+ </main>
+
+ <footer>
+  <span>VEGA Part · Calendrier de l’Avent 2026</span>
+  <nav class="soc" aria-label="Réseaux VEGA">
+   <a href="https://www.youtube.com/@vegatv3537" target="_blank" rel="noopener">YouTube</a>
+   <a href="https://www.linkedin.com/company/epsilog-vega/" target="_blank" rel="noopener">LinkedIn</a>
+   <a href="https://www.instagram.com/logiciel_vega/" target="_blank" rel="noopener">Instagram</a>
+   <a href="https://www.vega-logiciel.fr/?utm_source=calendrier-avent&utm_medium=footer&utm_campaign=avent-2026" target="_blank" rel="noopener">vega-logiciel.fr</a>
+  </nav>
+  <div class="credit"><b>Un calendrier VEGA Part</b> — Epsilog, groupe CompuGroup Medical · 04 67 91 27 86 · <a href="mailto:vega.partenariat@cgm.com">vega.partenariat@cgm.com</a> · Logiciel VEGA : <a href="https://www.vega-logiciel.fr/" target="_blank" rel="noopener">vega-logiciel.fr</a> · Photos non contractuelles.</div>
+ </footer>
+ <div class="ainudge" id="aiNudge" hidden><span>Une question, un problème ?</span><b>→</b></div>
+ <button class="aib" id="aiBtn" aria-expanded="false"><span>Une question, un problème ?</span><b aria-hidden="true">→</b></button>
+ <div class="aibox" id="aiBox" role="dialog" aria-label="Assistance" hidden>
+  <div class="aih"><span>Assistance VEGA Part</span><button id="aiX" aria-label="Fermer">×</button></div>
+  <div class="aim" id="aiMsg"></div>
+  <div class="aid">Cet assistant répond sur le calendrier, sur VEGA, BDKapp et CGM. Il ne donne pas d’avis médical.</div>
+  <form class="aif" id="aiForm"><input id="aiIn" type="text" placeholder="Votre question…" aria-label="Votre question" autocomplete="off"><button>Envoyer</button></form>
+ </div>
+ <div class="toast" id="toast" role="status" aria-live="polite"></div>
+ <canvas id="confetti" aria-hidden="true"></canvas>
+</div>
+
+<div class="pinwrap" id="pinWrap" hidden>
+ <div class="pinbox" id="pinBox" role="dialog" aria-modal="true" aria-labelledby="pinTitle">
+  <h4 id="pinTitle">Contenu réservé</h4>
+  <p>Cette case n’ouvrira qu’à sa date. Saisis le code pour déverrouiller tout le calendrier.</p>
+  <input id="pinIn" type="password" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="••••••••" aria-label="Code à 8 chiffres">
+  <div class="row"><button id="pinNo" type="button">Annuler</button><button class="go" id="pinOk" type="button">Déverrouiller</button></div>
+ </div>
+</div>
+
+<div class="wheelwrap" id="wheelWrap" hidden>
+ <div class="wheelbox" role="dialog" aria-modal="true" aria-labelledby="wheelTitle">
+  <h4 id="wheelTitle">Roulette du tirage</h4>
+  <p>Participants ayant ouvert 18 cases ou plus.</p>
+  <canvas id="wheelCv" width="560" height="560"></canvas>
+  <div class="wheelwin" id="wheelWin"></div>
+  <div class="row"><button id="wheelSpin" type="button" class="go">Lancer</button><button id="wheelClose" type="button">Fermer</button></div>
+ </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+/* === CONFIG SERVEUR ===============================================
+   Deux façons de brancher Supabase :
+   1. coller l’URL et la clé ici (SB_URL / SB_KEY) ;
+   2. les saisir dans Admin → Réglages (stockées sur l’appareil),
+      ou ouvrir un lien terminé par ?sb=… qui les installe seul.
+   ================================================================ */
+const DEF_URL="",DEF_KEY="";
+const CFGK="vega_sb_cfg";
+function readCfg(){
+ let c=null;
+ try{c=JSON.parse(localStorage.getItem(CFGK)||"null");}catch(e){}
+ if(!c){
+  const p=new URLSearchParams(location.search).get("sb");
+  if(p){try{const [u,k]=decodeURIComponent(escape(atob(p))).split("|");if(u&&k){c={u,k};localStorage.setItem(CFGK,JSON.stringify(c));}}catch(e){}}
+ }
+ if(!c&&DEF_URL&&DEF_KEY)c={u:DEF_URL,k:DEF_KEY};
+ return c&&c.u&&c.k?c:null;
+}
+const CFG=readCfg();
+const SB_URL=CFG?CFG.u:"",SB_KEY=CFG?CFG.k:"";
+const sb=(CFG&&window.supabase)?window.supabase.createClient(CFG.u,CFG.k):null;
+
+let user=null,syncT=null,sharerName="",lastPush=0;
+const $=id=>document.getElementById(id);
+const NORM=s=>String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("on"),2200);};
+const REDUCED=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+const MAXD=25;
+
+function devKey(){let k=null;try{k=localStorage.getItem("vega_me");}catch(e){}
+ if(!k){k="p-"+((crypto.randomUUID&&crypto.randomUUID())||Math.random().toString(36).slice(2)+Date.now().toString(36));try{localStorage.setItem("vega_me",k);}catch(e){}}
+ return k;}
+const uKey=()=>((sb&&user)?user.email:((typeof localUser!=="undefined"&&localUser)||devKey()));
+
+const SOCS=[["YouTube","https://www.youtube.com/@vegatv3537"],["LinkedIn","https://www.linkedin.com/company/epsilog-vega/"],["Instagram","https://www.instagram.com/logiciel_vega/"],["vega-logiciel.fr","https://www.vega-logiciel.fr/"]];
+function socBlock(){const d=el("div","soc2");SOCS.forEach(([l,u])=>{const a=el("a","",l);a.href=u;a.target="_blank";a.rel="noopener";d.append(a);});return d;}
+
+const Q=(t,i,q,o,a,e,k,pc)=>({t,i,q,o,a,e,k,pc});
+const OK=["Vrai","Faux"];
+const POOLS={
+kin:{
+4:[Q("Anatomie","","Quel est le plus long muscle du corps humain ?",["Le sartorius","Le grand dorsal","Le quadriceps","Le triceps sural"],0,"<b>Le sartorius</b>, le muscle couturier : il descend du bassin au tibia sur près de 50 cm."),
+   Q("Anatomie","","Combien d’os compte une main humaine ?",["27","14","19","32"],0,"<b>27 os</b> : carpe, métacarpe et phalanges. À connaître par cœur, évidemment."),
+   Q("Anatomie","","Quel muscle est le principal extenseur du genou ?",["Le quadriceps fémoral","Les ischio-jambiers","Le triceps sural","Le tenseur du fascia lata"],0,"<b>Le quadriceps</b> : les ischio-jambiers sont fléchisseurs."),
+   Q("Anatomie","","Quel est le rôle principal du ménisque ?",["Amortir et répartir les contraintes","Produire le liquide synovial","Étirer le genou","Nourrir le cartilage"],0,"<b>Amortir et répartir les contraintes</b> : c’est un amortisseur, pas un tendon.")],
+6:[Q("Vrai / Faux","","Vrai ou faux : le masseur-kinésithérapeute peut exercer en accès direct, sans ordonnance, dans certaines conditions.",OK,0,"<b>Vrai</b>, dans un cadre très encadré, avec bilan et avis médical si besoin."),
+   Q("Vrai / Faux","","Vrai ou faux : un bilan kiné se déroule obligatoirement en une seule séance.",OK,1,"<b>Faux.</b> Le bilan s’étale souvent sur plusieurs séances et s’adapte au patient."),
+   Q("Vrai / Faux","","Vrai ou faux : la formation de masseur-kinésithérapeute dure 5 ans depuis la réforme.",OK,0,"<b>Vrai.</b> Cinq ans, diplôme d’État conférant le grade de master.")],
+8:[Q("Quiz métier","","Quel diplôme est obligatoire pour exercer la kinésithérapie en France ?",["Le diplôme d’État de masseur-kinésithérapeute","Une licence de STAPS","Un BTS de rééducation","Un CAP d’aide-soignant"],0,"<b>Le diplôme d’État</b>, après cinq ans d’études, puis inscription à l’ordre."),
+   Q("Quiz métier","","Comment appelle-t-on le bilan réalisé avant toute rééducation ?",["Le bilan-diagnostic kinésithérapique","Le compte rendu opératoire","L’anamnèse chirurgicale","La fiche de liaison"],0,"<b>Le bilan-diagnostic kinésithérapique</b> : il fixe les objectifs et guide les techniques."),
+   Q("Quiz métier","","Sur quoi repose d’abord la prise en charge d’une entorse de cheville récente ?",["La mobilisation précoce et la proprioception","Le repos strict trois semaines","L’immobilisation plâtrée systématique","La chirurgie"],0,"<b>Mobilisation précoce et proprioception</b> : le repos strict n’est plus la règle."),
+   Q("Quiz métier","","Quelle approche est centrale dans la rééducation d’un ligament croisé ?",["Le renforcement et le contrôle neuromusculaire","Le repos allongé prolongé","Les tractions cervicales","Les massages profonds seuls"],0,"<b>Renforcement et contrôle neuromusculaire</b> : la base du protocole.")],
+14:[Q("Devinette","","Devine la profession : 🦵💪📋",["Kinésithérapeute","Orthophoniste","Orthoptiste","Podologue"],0,"<b>Kiné</b> : le muscle, le mouvement, le bilan."),
+   Q("Devinette","","Devine la profession : 🏋️🦴🧑‍⚕️",["Kinésithérapeute","Orthophoniste","Orthoptiste","Diététicien"],0,"<b>Kiné</b> : renforcement, os, rééducation."),
+   Q("Devinette","","Devine la profession : 🤲🩻🧘",["Kinésithérapeute","Orthophoniste","Orthoptiste","Ostéopathe"],0,"<b>Kiné</b> : les mains, l’appareil locomoteur, les exercices."),
+   Q("Devinette","","Devine la profession : 🦶📏👟",["Kinésithérapeute","Orthophoniste","Orthoptiste","Podologue"],3,"<b>Podologue</b> : le pied, les mesures, la chaussure. Piège classique !")]
+},
+ortho:{
+4:[Q("Anatomie","","Quelle structure empêche les aliments de passer dans les voies aériennes ?",["L’épiglotte","Le voile du palais","L’os hyoïde","Les cordes vocales"],0,"<b>L’épiglotte</b> bascule et protège le larynx pendant la déglutition."),
+   Q("Anatomie","","Quel organe produit la voix ?",["Le larynx","Le pharynx","La trachée","L’œsophage"],0,"<b>Le larynx</b> et ses cordes vocales, mobilisées par le souffle."),
+   Q("Anatomie","","Combien de dents compte une denture adulte complète ?",["32","20","24","28"],0,"<b>32 dents</b>, dont les dents de sagesse. L’articulation en dépend aussi.")],
+6:[Q("Vrai / Faux","","Vrai ou faux : les orthophonistes prennent également en charge les troubles de la déglutition.",OK,0,"<b>Vrai.</b> La déglutition fait partie du champ de l’orthophonie, chez l’adulte comme chez l’enfant."),
+   Q("Vrai / Faux","","Vrai ou faux : l’orthophoniste intervient uniquement auprès des enfants.",OK,1,"<b>Faux.</b> Aphasies, dysarthries, voix : l’adulte et la personne âgée sont aussi concernés."),
+   Q("Vrai / Faux","","Vrai ou faux : le bilan orthophonique précède toute rééducation.",OK,0,"<b>Vrai.</b> Le bilan fonde le projet thérapeutique.")],
+8:[Q("Quiz métier","","Quel diplôme est obligatoire pour exercer l’orthophonie ?",["Le certificat de capacité d’orthophoniste","Une licence de lettres","Un BTS de communication","Un CAP petite enfance"],0,"<b>Le certificat de capacité</b>, après cinq ans d’études."),
+   Q("Quiz métier","","Lequel de ces troubles relève de l’orthophonie ?",["La dyslexie","La myopie","La scoliose","L’eczéma"],0,"<b>La dyslexie</b> : trouble du langage écrit."),
+   Q("Quiz métier","","À partir de quel âge peut-on commencer un suivi orthophonique ?",["À tout âge","Uniquement avant 6 ans","Uniquement après 10 ans","Uniquement à l’âge adulte"],0,"<b>À tout âge</b> : le champ couvre l’enfant, l’adulte et la personne âgée.")],
+14:[Q("Devinette","","Devine la profession : 🗣️👶🔤",["Kinésithérapeute","Orthophoniste","Orthoptiste","Podologue"],1,"<b>Orthophoniste</b> : la parole, l’enfant, le langage écrit."),
+   Q("Devinette","","Devine la profession : 👄🫁🎯",["Kinésithérapeute","Orthophoniste","Orthoptiste","Diététicien"],1,"<b>Orthophoniste</b> : la bouche, le souffle, la rééducation."),
+   Q("Devinette","","Devine la profession : 📖🔊🧩",["Kinésithérapeute","Orthophoniste","Orthoptiste","Enseignant"],1,"<b>Orthophoniste</b> : le langage écrit, l’oral, les puzzles du langage.")]
+},
+opto:{
+4:[Q("Anatomie","","Combien de muscles oculomoteurs permettent de mobiliser chaque œil ?",["6","4","8","12"],0,"<b>6</b> : quatre droits et deux obliques."),
+   Q("Anatomie","","Quelle structure donne sa couleur à l’œil ?",["L’iris","La cornée","La rétine","La sclère"],0,"<b>L’iris</b>, par sa pigmentation."),
+   Q("Anatomie","","Quel nerf innerve le muscle droit externe ?",["Le nerf abducens (VI)","Le nerf oculomoteur (III)","Le nerf trochléaire (IV)","Le nerf optique (II)"],0,"<b>Le nerf abducens (VI)</b> : son atteinte donne un strabisme convergent.")],
+6:[Q("Vrai / Faux","","Vrai ou faux : l’orthoptiste travaille souvent en binôme avec l’ophtalmologiste.",OK,0,"<b>Vrai.</b> Le travail conjoint est la règle dans la prise en charge visuelle."),
+   Q("Vrai / Faux","","Vrai ou faux : l’orthoptie concerne aussi la rééducation après un AVC.",OK,0,"<b>Vrai.</b> Héminopsie, troubles oculomoteurs : la rééducation a sa place."),
+   Q("Vrai / Faux","","Vrai ou faux : le strabisme se corrige uniquement par chirurgie.",OK,1,"<b>Faux.</b> La rééducation orthoptique est centrale, avant ou après chirurgie.")],
+8:[Q("Quiz métier","","Quel diplôme est obligatoire pour exercer l’orthoptie ?",["Le certificat de capacité d’orthoptiste","Une licence de physique","Un BTS d’optique","Un CAP d’optique-lunetterie"],0,"<b>Le certificat de capacité</b>, après trois ans d’études."),
+   Q("Quiz métier","","Lequel de ces troubles relève de l’orthoptie ?",["L’amblyopie","La cataracte","Le glaucome","La DMLA"],0,"<b>L’amblyopie</b> : l’œil « paresseux » se rééduque."),
+   Q("Quiz métier","","L’orthoptiste rééduque principalement :",["La vision binoculaire et l’oculomotricité","La réfraction","Le fond d’œil","La tension oculaire"],0,"<b>Vision binoculaire et oculomotricité</b> : le cœur du métier.")],
+14:[Q("Devinette","","Devine la profession : 👁️🧩🔎",["Kinésithérapeute","Orthophoniste","Orthoptiste","Podologue"],2,"<b>Orthoptiste</b> : l’œil, le puzzle visuel, l’examen."),
+   Q("Devinette","","Devine la profession : 🕶️👀📐",["Kinésithérapeute","Orthophoniste","Orthoptiste","Diététicien"],2,"<b>Orthoptiste</b> : la vision, les deux yeux, les mesures."),
+   Q("Devinette","","Devine la profession : 🙈🔭🧠",["Kinésithérapeute","Orthophoniste","Orthoptiste","Enseignant"],2,"<b>Orthoptiste</b> : la vision, l’optique, le traitement cérébral.")]
+}
+};
+POOLS.shared={
+4:[Q("Anatomie","","Quel est le plus grand organe du corps humain ?",["La peau","Le foie","Le poumon","L’intestin"],0,"<b>La peau</b> : le plus grand organe, et pas le moindre.")],
+6:[Q("Vrai / Faux","","Vrai ou faux : le secret professionnel s’applique dès le premier stage.",OK,0,"<b>Vrai.</b> Le secret professionnel s’applique dès que l’on approche un patient.")],
+8:[Q("Quiz métier","","Que signifie le sigle DMP ?",["Le dossier médical partagé","Un diplôme de management","Un dispositif de monitorage","Une démarche de prévention"],0,"<b>Le dossier médical partagé</b> : il centralise les documents de santé du patient.")],
+15:[Q("Vie pro","","Sais-tu ce qu’est une carte CPS et à quoi elle sert ?",["Une carte de professionnel de santé qui sécurise les échanges avec l’Assurance maladie","Une carte bancaire professionnelle","Une carte de transport","Une carte de fidélité"],0,"<b>La carte de professionnel de santé (CPS)</b> authentifie le soignant et sécurise la télétransmission."),
+   Q("Vie pro","","À quoi sert le lecteur de carte CPS au cabinet ?",["À authentifier le professionnel pour signer et télétransmettre","À encaisser les paiements par carte bancaire","À scanner les ordonnances","À imprimer les feuilles de soins"],0,"<b>À authentifier et signer</b> : sans elle, pas de télétransmission sécurisée."),
+   Q("Vie pro","","Que signifie ADRi ?",["L’aide à la dématérialisation des retours d’information","Un logiciel de comptabilité","Une norme d’imprimante","Un réseau social professionnel"],0,"<b>ADRi</b> : les retours d’information de l’Assurance maladie, dématérialisés.")]
+};
+const poolFor=(p,slot)=>{
+ if(p!=="mix"&&POOLS[p]&&POOLS[p][slot])return POOLS[p][slot];
+ if(p==="mix"){const c=[...(POOLS.kin[slot]||[]),...(POOLS.ortho[slot]||[]),...(POOLS.opto[slot]||[])];if(c.length)return c;}
+ return POOLS.shared[slot]||[];
+};
+
+const DATA=[
+{d:1,t:"Lancement",i:"🎄",k:"sondage",q:"Quel futur professionnel de santé se cache derrière ton écran ?",intro:"On commence simple : qui es-tu ?",o:["Kinésithérapeute","Orthophoniste","Orthoptiste","Un peu des trois"],pc:[38,26,18,18],h:"Simple mise en route : choisis la profession qui te correspond, ou « un peu des trois » si tu hésites encore. Il n’y a pas de bonne réponse."},
+{d:2,t:"Vacances",i:"🏖️",k:"sondage",q:"Ton état d’esprit à l’approche des vacances ?",intro:"Sois honnête, on est tous un peu dans le même bateau.",o:["Au bout de ma vie","Déjà mentalement en vacances","Encore en pleine révision","Plus de motivation depuis novembre"],pc:[24,31,27,18],h:"Sondage, donc pas de bonne réponse : coche l’état qui te ressemble le plus aujourd’hui. « Plus de motivation depuis novembre » est très fréquent, tu ne seras pas seul."},
+{d:3,t:"Quiz Noël",i:"🎄",k:"quiz",q:"Dans quel pays la tradition du sapin de Noël moderne trouve-t-elle principalement ses origines ?",intro:"Un peu de culture générale avant les fêtes.",o:["Allemagne","Canada","Finlande","États-Unis"],a:0,e:"<b>Allemagne.</b> La coutume du sapin décoré s’est diffusée depuis l’espace germanique avant de gagner l’Europe et l’Amérique au XIXe siècle.",h:"La tradition remonte à une région d’Europe centrale, très tôt associée aux fêtes de fin d’année. Ce n’est ni un pays nordique ni un pays d’Amérique du Nord."},
+{d:4,slot:4},
+{d:5,t:"Noël",i:"🎅",k:"sondage",q:"Le 25 décembre, tu es plutôt…",intro:"Le grand débat, on veut la vérité.",o:["Team pull de Noël","Team pyjama toute la journée"],pc:[44,56],h:"Sondage pur, aucune bonne réponse : choisis ton camp, ou assume les deux en alternance."},
+{d:6,t:"Noël",i:"🎁",k:"boite",q:"Si le Père Noël pouvait exaucer un seul de tes vœux, ce serait lequel ?",intro:"Un seul, alors choisis bien.",ph:"Un vœu, sérieux ou pas.",corr:"Ce qui revient le plus : réussir les partiels, être diplômé sans encombre, et pouvoir dormir. Les vœux plus personnels aussi, et ils nous touchent.",h:"Écris un vœu sincère, en une phrase. Il n’y a pas de bonne réponse : c’est le vœu qui te ressemble aujourd’hui."},
+{d:7,t:"Quiz Noël",i:"🦌",k:"quiz",q:"Combien de rennes tirent le traîneau du Père Noël, en comptant Rudolph ?",intro:"Petit rappel de la chanson.",o:["6","8","9","12"],a:2,e:"<b>9 rennes.</b> Huit dans le poème de 1823, plus Rudolph ajouté en 1939 par un rédacteur de publicité.",h:"Compte les rennes cités dans la comptine classique, puis ajoute Rudolph, qui a été ajouté bien plus tard. La bonne réponse est juste au-dessus de huit."},
+{d:8,slot:8},
+{d:9,t:"Noël",i:"🎵",k:"boite",q:"Complète la phrase : All I want for Christmas is…",intro:"Une chanson, un vœu, à toi de voir.",ph:"…",corr:"Réponse attendue : <b>YOU</b>. Les autres propositions sont les bienvenues, on lit tout.",h:"La réponse attendue vient d’un classique de Noël très connu : un seul mot, en anglais, qui désigne quelqu’un. Une seule réponse est attendue."},
+{d:10,t:"Études",i:"🎓",k:"boite",q:"Raconte-nous ta plus grosse anecdote de stage !",intro:"Celle que tu ressors en soirée.",ph:"Le patient, le tuteur, la bourde…",corr:"Les anecdotes qui marquent tournent presque toujours autour d’un patient inattendu, d’un tuteur qui rattrape le coup ou d’un matériel qui lâche. Ce qui compte, c’est ce que tu en as retenu.",h:"Raconte une scène précise : le lieu, ce qui s’est passé, comment ça s’est terminé. Trois lignes suffisent, drôle ou gênant, tout est bon."},
+{d:11,t:"BDKapp",i:"📱",k:"info",q:"Le savais-tu ? Il existe une application de bilans kinés offerte aux étudiants en kinésithérapie.",intro:"Un outil à connaître.",body:"BDKapp conneKt, c’est l’application de bilans kinés la plus utilisée en France, et elle reste gratuite. Bilans entièrement personnalisables, Auto’Éval, suivi de séances, fiches de synthèse lisibles, module d’images pour annoter et mesurer : tout est pensé pour te faire gagner du temps, y compris en stage.",link:"https://www.bdkapp.com/",linkLabel:"Découvrir BDKapp",h:"Case d’information : il n’y a rien à deviner. Lis le texte, ouvre le lien si le sujet t’intéresse, puis clique sur « Marquer comme lu »."},
+{d:12,t:"Noël",i:"🎁",k:"sondage",q:"Les cadeaux, c’est le…",intro:"Chacun sa tradition.",o:["24 au soir","25 au matin"],pc:[58,42],h:"Sondage : deux traditions, aucune meilleure que l’autre. Choisis la tienne."},
+{d:13,t:"Études",i:"🎓",k:"sondage",q:"Quel type d’étudiant es-tu pendant les révisions ?",intro:"Reconnais-toi, sans tricher.",o:["L’ultra-organisé","Le procrastinateur","Le nocturne","Celui qui improvise"],pc:[18,31,27,24],h:"Sondage humoristique : quatre profils, aucune bonne réponse. Coche celui qui te ressemble vraiment pendant les révisions."},
+{d:14,slot:14},
+{d:15,t:"Études",i:"☕",k:"sondage",q:"Ton indispensable pour survivre aux cours ?",intro:"On a tous le nôtre.",o:["Café","Thé","Boisson énergisante","Sieste"],pc:[41,22,17,20],h:"Sondage : dis ce qui te tient vraiment éveillé. « Sieste » est une réponse parfaitement valable."},
+{d:16,t:"VEGA",i:"🔵",k:"quiz",q:"Depuis combien d’années VEGA accompagne les professionnels de santé ?",intro:"Un peu d’histoire maison.",o:["10 ans","20 ans","Plus de 30 ans"],a:2,e:"<b>Plus de 30 ans</b> d’expérience auprès des professionnels de santé libéraux.",h:"VEGA existe depuis les débuts de la télétransmission en France, donc depuis longtemps. Une seule proposition est exacte : écarte les deux plus basses."},
+{d:17,t:"VEGA",i:"🔵",k:"quiz",q:"Combien de professionnels utilisent VEGA ?",intro:"Question de volume.",o:["5 000","25 000","Plus de 50 000"],a:2,e:"<b>Plus de 50 000 utilisateurs</b> font confiance à VEGA au quotidien.",h:"VEGA équipe une part importante des cabinets libéraux en France. Le bon chiffre est le plus élevé des trois."},
+{d:18,t:"VEGA",i:"🔵",k:"quiz",q:"VEGA est un logiciel destiné à…",intro:"Question de bon sens.",o:["La gestion des cabinets","La retouche photo","La gestion des restaurants"],a:0,e:"<b>La gestion des cabinets</b> de professionnels de santé libéraux : dossier patient, facturation, télétransmission.",h:"Le nom de VEGA revient dans ce calendrier depuis le début, toujours à propos de soins. Élimine les deux propositions hors sujet."},
+{d:19,t:"VEGA",i:"🔵",k:"quiz",q:"Peut-on gérer sa comptabilité avec VEGA ?",intro:"Vrai ou faux.",o:["Vrai","Faux"],a:0,e:"<b>Vrai.</b> VEGA intègre la gestion et la comptabilité du cabinet, en plus du dossier patient et de la télétransmission.",h:"VEGA couvre l’administratif du cabinet, et la comptabilité en fait partie. La réponse est donc affirmative."},
+{d:20,t:"VEGA",i:"🔵",k:"quiz",q:"VEGA propose-t-il des offres pour les jeunes diplômés ?",intro:"Ça peut t’intéresser directement.",o:["Oui","Non"],a:0,e:"<b>Oui.</b> Des conditions pensées pour les jeunes diplômés et les étudiants en fin de cursus : équipement, accompagnement, tarifs dédiés.",h:"Pense aux étudiants que ce calendrier cible depuis le début : VEGA leur réserve bien un accompagnement spécifique. La réponse est positive."},
+{d:21,t:"Études",i:"🎓",k:"sondage",q:"Ton plus grand talent d’étudiant ?",intro:"Assume.",o:["Réviser à la dernière minute","Dormir partout","Faire semblant d’avoir compris"],pc:[38,29,33],h:"Sondage : trois talents très répandus, aucune bonne réponse. Choisis celui qui te décrit le mieux."},
+{d:22,t:"Études",i:"🎬",k:"boite",q:"Si tes études étaient un film, ce serait…",intro:"Titre, genre, intrigue : lâche-toi.",ph:"Le titre du film, et pourquoi.",corr:"Les meilleures réponses mélangent autodérision et genres improbables : le thriller de partiels, la comédie de coloc, le documentaire animalier sur les amphis. Aucune réponse fausse.",h:"Donne un titre de film, réel ou inventé, puis une phrase pour expliquer. Le plus drôle, c’est souvent le genre détourné."},
+{d:23,t:"Avenir",i:"🧭",k:"boite",q:"Après ton diplôme, tu te vois plutôt en libéral, en salariat ou en remplacement ?",intro:"Une projection, pas un engagement.",ph:"Dis-nous ce qui t’attire, et pourquoi.",corr:"Les trois se défendent : le libéral pour l’autonomie, le salariat pour la sécurité et l’équipe, le remplacement pour découvrir avant de s’installer. Beaucoup commencent par le remplacement.",h:"Écris l’option qui t’attire aujourd’hui et une raison. Tu as le droit de changer d’avis, c’est même fréquent."},
+{d:24,t:"Noël",i:"🎁",k:"noel",q:"Joyeux Noël !",intro:"La case la plus douce du calendrier.",body:"25 jours à réviser, à rire et à tenir bon : ça mérite bien une pause. Aujourd’hui, aucune question piège, juste un grand bravo. Sers-toi un chocolat chaud, coupe le téléphone, embrasse ceux qui t’entourent et reviens demain pour la dernière case.",h:"Cette case est un cadeau : il n’y a rien à deviner. Lis le message, clique sur « Joyeux Noël » pour la marquer comme lue, et savoure."},
+{d:25,t:"Partage",i:"📣",k:"final",q:"Partage le quiz à tes potes !",intro:"Et si tu veux nous suivre, c’est par ici.",body:"Envoie cette case à un camarade : il pourra répondre directement, voir la correction, et tu apparaîtras comme celui qui a partagé. Objectif : 10 partages, tu peux suivre ton compteur dans ton profil.",h:"Dernière case. Clique sur « Partager le quiz » pour envoyer un lien à un camarade, puis sur « Participer au tirage » pour t’inscrire au tirage du casque."}
+];
+
+/* ---------- état ---------- */
+const KEY="vega_avent_v21",PREF="vega_avent_pref",LOGK="vega_avent_log",FBK="vega_avent_fb",ADMK="vega_adm_until",MAILK="vega_avent_mails";
+let st={path:null,seed:null,opened:[],answers:{},unlock:false,upTo:0,free:false,bilan:"",shares:0,miles:[],fb:null,mail:""};
+try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||"{}"));}catch(e){}
+st.opened=[...new Set((Array.isArray(st.opened)?st.opened:[]).map(Number).filter(d=>d>=1&&d<=MAXD))].sort((a,b)=>a-b);
+if(!st.answers||typeof st.answers!=="object")st.answers={};
+if(!Array.isArray(st.miles))st.miles=[];
+if(typeof st.mail!=="string")st.mail="";
+
+function pushServer(force){
+ if(!sb)return;
+ const now=Date.now();if(!force&&now-lastPush<2500)return;lastPush=now;
+ sb.from("participants").upsert({
+  user_key:uKey(),opened:st.opened,answers:st.answers,mail:st.mail||null,
+  path:st.path||null,seed:st.seed||null,updated_at:new Date().toISOString()
+ },{onConflict:"user_key"}).then(()=>{},()=>{});
+}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st));if(typeof localUser!=="undefined"&&localUser)localStorage.setItem("vega_prof_"+localUser,JSON.stringify(st));}catch(e){}
+ if(sb&&user){clearTimeout(syncT);syncT=setTimeout(()=>{sb.from("progress").upsert({user_id:user.id,path:st.path,seed:st.seed,theme:document.documentElement.dataset.theme,opened:st.opened,answers:st.answers}).then(r=>{if(r.error)toast("Synchronisation impossible");});},600);}
+ pushServer();};
+let mode="play",friend={},cal=[],cur=null,shareDay=null;
+const n=new Date();
+const TODAY=n.getFullYear()>2026?MAXD:(n.getFullYear()===2026&&n.getMonth()===11?Math.min(MAXD,Math.max(1,n.getDate())):1);
+const H=s=>{let h1=0xdeadbeef,h2=0x41c6ce57;for(let i=0,c;i<s.length;i++){c=s.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677);}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return 4294967296*(2097151&h2)+(h1>>>0);};
+const ADMIN=2092926579944350;
+const PIN="07082012";
+const ADM_DAYS=7;
+function adminActive(){
+ try{
+  if(sessionStorage.getItem("vega_adm")==="1")return true;
+  const until=+localStorage.getItem(ADMK)||0;
+  if(until>Date.now())return true;
+  if(until)localStorage.removeItem(ADMK);
+  return false;
+ }catch(e){return false;}
+}
+function grantAdmin(){
+ isAdmin=true;
+ try{sessionStorage.setItem("vega_adm","1");localStorage.setItem(ADMK,String(Date.now()+ADM_DAYS*86400000));}catch(e){}
+}
+function revokeAdmin(){
+ isAdmin=false;
+ try{sessionStorage.removeItem("vega_adm");localStorage.removeItem(ADMK);}catch(e){}
+}
+let isAdmin=adminActive();
+if(!isAdmin){st.free=false;st.unlock=false;st.upTo=0;}
+const akey=d=>st.seed+":"+d;
+const seed=()=>Math.floor(Math.random()*900000)+100000;
+const rng=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};
+function makeCal(p,s){const r=rng(s);return DATA.map(it=>{if(!it.slot)return{...it};const pool=poolFor(p,it.slot);const q=pool[Math.floor(r()*pool.length)];return{...it,t:q.t,i:q.i,q:q.q,o:q.o,a:q.a,e:q.e,k:q.k||"quiz",pc:q.pc,intro:q.t};});}
+
+const lim=()=>{if(!isAdmin)return TODAY;if(st.free||st.unlock)return MAXD;return st.upTo||TODAY;};
+const isLocked=d=>mode!=="view"&&d>lim();
+
+/* ---------- journal ---------- */
+function whoami(){return uKey();}
+function log(type,extra){
+ const u=whoami();
+ try{const a=JSON.parse(localStorage.getItem(LOGK)||"[]");
+  a.push(Object.assign({t:Date.now(),type,u,s:st.seed},extra||{}));
+  localStorage.setItem(LOGK,JSON.stringify(a.slice(-900)));}catch(e){}
+ if(sb)sb.from("events").insert({user_key:u,type,day:(extra&&extra.d)||null,good:(extra&&extra.ok)?true:false,note:(extra&&extra.note)||null}).then(()=>{},()=>{});
+}
+const readLog=()=>{try{return JSON.parse(localStorage.getItem(LOGK)||"[]");}catch(e){return [];}};
+const readFb=()=>{try{return JSON.parse(localStorage.getItem(FBK)||"[]");}catch(e){return [];}};
+const readMails=()=>{try{return JSON.parse(localStorage.getItem(MAILK)||"[]");}catch(e){return [];}};
+
+/* ---------- compte à rebours ---------- */
+const DRAW=new Date(2026,11,31,23,59,59);
+function daysLeft(){const ms=DRAW-new Date();return Math.max(0,Math.ceil(ms/86400000));}
+function paintCd(){const d=daysLeft();const t=d>0?String(d):"0";
+ ["cdD","cdD2"].forEach(id=>{const e=$(id);if(e)e.textContent=t;});}
+paintCd();setInterval(paintCd,60000);
+
+/* ---------- thème ---------- */
+const mq=matchMedia("(prefers-color-scheme: dark)");
+function setTheme(t){
+ const dark=t==="dark"||(t==="auto"&&mq.matches);
+ document.documentElement.dataset.theme=dark?"dark":"light";
+ document.querySelectorAll("button[data-theme]").forEach(b=>b.classList.toggle("on",b.dataset.theme===t));
+ try{localStorage.setItem(PREF,t);}catch(e){}
+}
+let th="auto";try{th=localStorage.getItem(PREF)||"auto";}catch(e){}setTheme(th);
+document.querySelectorAll("button[data-theme]").forEach(b=>b.onclick=()=>setTheme(b.dataset.theme));
+mq.addEventListener("change",()=>{let p="auto";try{p=localStorage.getItem(PREF)||"auto";}catch(e){}if(p==="auto")setTheme("auto");});
+
+/* ---------- son ---------- */
+let sndOn=true;try{sndOn=localStorage.getItem(PREF+"_snd")!=="0";}catch(e){}
+let AC=null;
+function beep(kind){if(!sndOn)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume();const o=AC.createOscillator(),g=AC.createGain();o.connect(g);g.connect(AC.destination);const t=AC.currentTime;
+ if(kind==="ok"){o.type="triangle";o.frequency.setValueAtTime(620,t);o.frequency.exponentialRampToValueAtTime(980,t+.11);}
+ else if(kind==="bad"){o.type="sawtooth";o.frequency.setValueAtTime(300,t);o.frequency.exponentialRampToValueAtTime(170,t+.18);}
+ else{o.type="sine";o.frequency.setValueAtTime(520,t);}
+ g.gain.setValueAtTime(.05,t);g.gain.exponentialRampToValueAtTime(.0001,t+.22);o.start(t);o.stop(t+.24);}catch(e){}}
+function paintSnd(){const b=$("sndBtn");if(b)b.textContent="Sons : "+(sndOn?"activés":"coupés");}
+
+/* ---------- onde au clic ---------- */
+const RIPPLE_SEL=".opt,.cta,.nb,.pill,.door,.fbr button,.composers button,.soc2 a,.panel button,.prizeline,.mix";
+document.addEventListener("pointerdown",e=>{
+ if(REDUCED())return;
+ const t=e.target.closest(RIPPLE_SEL);
+ if(!t||t.disabled)return;
+ const b=t.getBoundingClientRect();
+ const d=Math.max(b.width,b.height)*1.15;
+ const r=document.createElement("span");
+ r.className="ripple";
+ r.style.width=r.style.height=d+"px";
+ r.style.left=(e.clientX-b.left-d/2)+"px";
+ r.style.top=(e.clientY-b.top-d/2)+"px";
+ t.append(r);
+ setTimeout(()=>r.remove(),560);
+},{passive:true});
+
+/* ---------- confettis ---------- */
+function confetti(nb){
+ if(REDUCED())return;
+ const c=$("confetti");if(!c)return;const x=c.getContext("2d");
+ c.width=innerWidth;c.height=innerHeight;
+ const cols=["#6DB6F5","#0B5FB0","#E3B565","#1E7A57","#ffffff"];
+ const P=Array.from({length:nb||70},()=>({x:innerWidth/2+(Math.random()-.5)*260,y:innerHeight*.3,vx:(Math.random()-.5)*7,vy:-Math.random()*9-3,s:3+Math.random()*4,r:Math.random()*6,c:cols[Math.floor(Math.random()*cols.length)],l:0}));
+ let f=0;
+ (function tick(){f++;x.clearRect(0,0,c.width,c.height);
+  P.forEach(p=>{p.vy+=.28;p.x+=p.vx;p.y+=p.vy;p.vx*=.99;p.r+=.16;p.l++;
+   x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.globalAlpha=Math.max(0,1-p.l/115);x.fillRect(-p.s/2,-p.s/2,p.s,p.s*1.6);x.restore();});
+  if(f<118)requestAnimationFrame(tick);else x.clearRect(0,0,c.width,c.height);})();
+}
+
+/* ---------- badges & série ---------- */
+const BADGES=[
+ {id:"d1",ic:"🎁",l:"Première case",t:s=>s.opened.length>=1},
+ {id:"d5",ic:"🔥",l:"5 cases",t:s=>s.opened.length>=5},
+ {id:"d10",ic:"🏅",l:"10 cases",t:s=>s.opened.length>=10},
+ {id:"d18",ic:"🎟️",l:"18 cases",t:s=>s.opened.length>=18},
+ {id:"d24",ic:"🎄",l:"Calendrier complet",t:s=>s.opened.length>=MAXD},
+ {id:"q5",ic:"🎯",l:"5 bonnes réponses",t:(s,g)=>g>=5},
+ {id:"q15",ic:"🧠",l:"15 bonnes réponses",t:(s,g)=>g>=15},
+ {id:"p3",ic:"📣",l:"3 partages",t:s=>(s.shares||0)>=3},
+ {id:"p10",ic:"🚀",l:"10 partages",t:s=>(s.shares||0)>=10},
+ {id:"t3",ic:"🩺",l:"3 thèmes explorés",t:(s,g,t)=>t>=3},
+ {id:"bl",ic:"✍️",l:"Bilan rédigé",t:s=>!!String(s.bilan||"").trim()}
+];
+function streak(){let k=0,d=TODAY;if(!st.opened.includes(d))d--;for(;d>=1;d--){if(st.opened.includes(d))k++;else break;}return k;}
+const MILES={5:"Déjà 5 cases, tu tiens le rythme.",10:"10 cases, tu approches du seuil.",18:"18 cases : tu es éligible au tirage au sort !",25:"Calendrier complet. Chapeau !"};
+
+/* ---------- réglages ---------- */
+const refresh=()=>{paintUnlock();if(!$("vg").hidden)buildGrid();if(cur&&!$("vc").hidden&&isLocked(cur)){cur=null;show("vg");buildGrid();}};
+document.querySelectorAll("[data-unlock]").forEach(b=>b.onclick=()=>{if(!isAdmin)return;st.unlock=b.dataset.unlock==="1";if(!st.unlock)st.upTo=0;save();refresh();toast(st.unlock?"Toutes les cases sont ouvertes":"Retour au jour par jour");});
+function paintUnlock(){document.querySelectorAll("[data-unlock]").forEach(b=>b.classList.toggle("on",(b.dataset.unlock==="1")===!!st.unlock&&!st.upTo));}
+function adminUntilTxt(){
+ if(!isAdmin)return "";
+ try{const u=+localStorage.getItem(ADMK)||0;if(!u)return "Session admin active jusqu’à fermeture de l’onglet.";
+  return "Session admin conservée sur cet appareil jusqu’au "+new Date(u).toLocaleDateString("fr-FR",{day:"2-digit",month:"long"})+".";
+ }catch(e){return "Session admin active.";}
+}
+function paintAdminUI(){
+ $("pLogin").hidden=isAdmin;$("pAdmin").hidden=!isAdmin;
+ paintUnlock();paintSnd();
+ $("pFree").classList.toggle("on",!!st.free);
+ $("pFree").textContent=st.free?"Aperçu actif : tout ouvert":"Aperçu : ouvrir les cases à venir";
+ $("freeLink").hidden=!isAdmin;
+ $("adUntil").textContent=adminUntilTxt();
+ if(!isAdmin){$("nextUnlock").hidden=true;$("dFree").hidden=true;}
+}
+function paintPanel(){$("pLogin").hidden=isAdmin;$("pAdmin").hidden=!isAdmin;paintUnlock();paintSnd();$("pFree").classList.toggle("on",!!st.free);$("pFree").textContent=st.free?"Aperçu actif : tout ouvert":"Aperçu : ouvrir les cases à venir";$("adUntil").textContent=adminUntilTxt();}
+$("gear").onclick=()=>{$("panel").hidden=!$("panel").hidden;paintPanel();if(!isAdmin)$("pCode").focus();};
+function tryCode(){
+ const v=$("pCode").value.trim();
+ if(H(v)===ADMIN||v===PIN){
+  grantAdmin();
+  $("pCode").value="";paintPanel();paintAdminUI();
+  if(!$("vg").hidden)buildGrid();if(cur&&!$("vc").hidden)render(cal.find(x=>x.d===cur));
+  toast("Admin déverrouillé pour "+ADM_DAYS+" jours");beep("ok");
+ }else{$("pCode").value="";toast("Code incorrect");beep("bad");}
+}
+$("pOk").onclick=tryCode;$("pCode").addEventListener("keydown",e=>{if(e.key==="Enter")tryCode();});
+$("pDayOk").onclick=()=>{if(!isAdmin)return;const d=parseInt($("pDay").value,10);if(!(d>=1&&d<=MAXD)){toast("Jour entre 1 et "+MAXD);return;}st.unlock=false;st.free=false;st.upTo=d;save();refresh();paintPanel();toast("Cases ouvertes jusqu’au "+d+" décembre");};
+$("pReset").onclick=()=>{if(!isAdmin)return;st.answers={};st.opened=[];st.miles=[];save();refresh();header();toast("Réponses effacées");};
+$("pOut").onclick=()=>{
+ revokeAdmin();
+ st.free=false;st.unlock=false;st.upTo=0;save();
+ paintPanel();paintAdminUI();$("panel").hidden=true;
+ refresh();toast("Admin verrouillé, retour au rythme jour par jour");
+};
+$("sndBtn").onclick=()=>{sndOn=!sndOn;try{localStorage.setItem(PREF+"_snd",sndOn?"1":"0");}catch(e){}paintSnd();if(sndOn)beep("tick");};
+$("themeBtn").onclick=()=>{setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");};
+function toggleFree(){
+ if(!isAdmin){openPin();return;}
+ st.free=!st.free;if(st.free){st.unlock=false;st.upTo=0;}
+ save();paintPanel();if(!$("panel").hidden)$("panel").hidden=true;
+ if(!$("vg").hidden)buildGrid();if(cur&&!$("vc").hidden)render(cal.find(x=>x.d===cur));
+ toast(st.free?"Cases à venir déverrouillées":"Retour au rythme jour par jour");
+}
+$("pFree").onclick=toggleFree;
+$("freeLink").onclick=toggleFree;
+$("pToday").onclick=()=>{$("panel").hidden=true;if($("vg").hidden)showGrid();openCase(TODAY);};
+document.addEventListener("click",e=>{if(!$("panel").hidden&&!$("panel").contains(e.target)&&!$("gear").contains(e.target))$("panel").hidden=true;});
+
+/* ---------- code d’accès ---------- */
+function openPin(){
+ $("pinIn").value="";
+ $("pinBox").classList.remove("err");
+ $("pinWrap").hidden=false;
+ setTimeout(()=>$("pinIn").focus(),40);
+}
+function closePin(){$("pinWrap").hidden=true;$("pinIn").value="";}
+function submitPin(){
+ const v=$("pinIn").value.trim();
+ if(v===PIN){
+  grantAdmin();
+  st.free=false;st.unlock=true;st.upTo=0;save();
+  closePin();paintAdminUI();
+  refresh();
+  if(cur&&!$("vc").hidden){const it=cal.find(x=>x.d===cur);if(it)render(it);}
+  toast("Tout le calendrier est déverrouillé");beep("ok");confetti(70);
+ }else{
+  $("pinBox").classList.remove("err");void $("pinBox").offsetWidth;$("pinBox").classList.add("err");
+  $("pinIn").value="";$("pinIn").focus();toast("Code incorrect");beep("bad");
+ }
+}
+$("pinOk").onclick=submitPin;
+$("pinNo").onclick=closePin;
+$("pinIn").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();submitPin();}if(e.key==="Escape")closePin();});
+$("pinWrap").addEventListener("click",e=>{if(e.target===$("pinWrap"))closePin();});
+$("nextFree").onclick=e=>{e.preventDefault();openPin();};
+
+/* ---------- vues ---------- */
+function show(v){["vstudio","vqr","vlot","vres","vp","vadmin","vdone","va","vg","vc","vshare"].forEach(x=>$(x).hidden=x!==v);$("cover").hidden=true;$("hero").hidden=false;$("main").hidden=false;}
+function header(){const on=!!st.path;$("profBtn").hidden=!on||mode==="view";$("shareCal").hidden=!on;
+ $("ht").textContent=mode==="view"?"Calendrier d’un camarade.":"Votre calendrier.";
+ const k=st.opened.length;$("bar").style.width=(k/MAXD*100)+"%";$("pc").textContent=k+(k>1?" cases ouvertes":" case ouverte")+" sur "+MAXD;
+ const s=streak();$("hStreak").hidden=s<2;$("hStreakN").textContent=s;}
+function buildGrid(){const g=$("grid");g.innerHTML="";
+ cal.forEach(it=>{const b=el("button","door");
+  if(it.k==="noel")b.classList.add("noel");
+  if(st.opened.includes(it.d))b.classList.add("opened");
+  if(it.d===TODAY&&mode!=="view")b.classList.add("today");
+  if(isLocked(it.d))b.classList.add("locked");
+  b.append(el("span","n",String(it.d).padStart(2,"0")),el("span","ic",isLocked(it.d)?"Verrouillée":it.t));
+  b.title=isLocked(it.d)?"Ouvre le "+it.d+" décembre":"Case "+it.d;b.onclick=()=>openCase(it.d);g.append(b);});
+ $("freeLink").hidden=!isAdmin;
+ $("freeLink").textContent=st.free?"Aperçu actif : refermer les cases à venir":"Aperçu (admin) : ouvrir les cases à venir";
+ header();}
+function showGrid(){cal=makeCal(st.path,st.seed);show("vg");buildGrid();}
+function gotoToday(){
+ showGrid();
+ if(mode!=="view"&&TODAY>=MAXD&&st.answers[akey(MAXD)]!=null){
+  show("vdone");$("dText").textContent="Vous avez parcouru toutes les cases. Vous pouvez revenir sur n’importe quelle journée depuis le calendrier.";$("dFree").hidden=!isAdmin;header();window.scrollTo({top:0,behavior:"smooth"});return;
+ }
+ if(isLocked(TODAY))return;
+ openCase(TODAY);
+}
+function ensureCal(){if(!st.path){st.path="mix";st.seed=seed();save();}}
+
+function openCase(d){
+ if(isLocked(d)){openPin();return;}
+ if(!isAdmin&&mode!=="view"&&d>TODAY){toast("Cette case ouvrira le "+d+" décembre.");return;}
+ cur=d;const it=cal.find(x=>x.d===d);if(!it)return;
+ const first=d===24&&mode!=="view";
+ if(!st.opened.includes(d)&&mode!=="view"){
+  st.opened.push(d);st.opened.sort((a,b)=>a-b);save();log("open",{d});
+  const k=st.opened.length;
+  if(MILES[k]&&!st.miles.includes(k)){st.miles.push(k);save();toast(MILES[k]);if(k===18||k===MAXD)confetti(k===MAXD?160:130);}
+ }
+ show("vc");render(it);header();window.scrollTo({top:0,behavior:"smooth"});
+ if(first)setTimeout(()=>confetti(110),260);
+}
+function verdict(it,val){
+ if(!it.keys)return null;
+ const nk=NORM(val);let sc=0;
+ it.keys.forEach(k=>{if(nk.includes(NORM(k)))sc++;});
+ return sc>=2?"<b>Bravo, c’est exactement ça.</b> ":(sc===1?"<b>Tu y es presque.</b> ":"<b>Pas tout à fait, mais voilà l’idée :</b> ");
+}
+function render(it){
+ const view=mode==="view",ci=$("ci");ci.innerHTML="";
+ const top=el("div","ct");const m=el("div");m.append(el("span","chip",it.t),el("div","hint",it.d+" décembre"));
+ top.append(el("div","cd",String(it.d).padStart(2,"0")),m);
+ ci.append(top,el("h3","title",it.q),el("p","intro",it.intro));
+
+ const prevLocked=it.d===1||isLocked(it.d-1);
+ const nextLocked=it.d===MAXD||isLocked(it.d+1);
+ $("prev").disabled=prevLocked;
+ $("next").disabled=nextLocked;
+ $("nextInfo").hidden=!(nextLocked&&it.d<MAXD&&!isAdmin);
+ $("nextInfo").textContent=nextLocked&&it.d<MAXD?"Le jour suivant ouvrira le "+(it.d+1)+" décembre.":"";
+ $("nextUnlock").hidden=!(nextLocked&&it.d<MAXD);
+
+ const saved=view?friend[it.d]:st.answers[akey(it.d)];
+ const put=v=>{
+  if(it.k==="quiz"){const good=v===it.a;beep(good?"ok":"bad");if(good)confetti(24);log("answer",{d:it.d,ok:good});}
+  else{beep("tick");log("answer",{d:it.d});}
+  if(view){friend[it.d]=v;render(it);return;}
+  st.answers[akey(it.d)]=v;save();render(it);};
+ const z=el("div");ci.append(z);
+ const none=()=>{if(view&&saved==null)z.append(el("p","hint","Pas encore répondu."));};
+
+ if(!view&&it.d===TODAY&&saved!=null&&!st.free&&!st.unlock){
+  const nn=el("div","notice");
+  nn.innerHTML="<b>Vous avez déjà répondu à la question du jour.</b> Vous pouvez revenir sur les jours précédents avec « Jour précédent », ou depuis le calendrier. La case suivante s’ouvrira demain.";
+  z.append(nn);
+ }
+
+ if(it.k==="noel"){
+  const nb=el("div","noel");
+  nb.innerHTML="<div class='big'>🎄 ✨ 🎁</div><h4>Joyeux Noël !</h4><p>"+it.body+"</p><div class='noelsign'>Avec toute l’équipe VEGA Part</div>";
+  z.append(nb);
+  if(!view){
+   const b=el("button","cta",saved?"Joyeux Noël !":"Joyeux Noël");
+   b.disabled=!!saved;
+   b.onclick=()=>{st.answers[akey(it.d)]=1;save();beep("ok");confetti(140);render(it);toast("Joyeux Noël à toi aussi !");};
+   z.append(b);
+  }
+  if(saved)z.append(el("p","hint","Case de Noël ouverte. Rendez-vous demain pour la dernière case."));
+ }
+ if(it.k==="sondage"||it.k==="quiz"){
+  const w=el("div","opts");
+  it.o.forEach((o,i)=>{const b=el("button","opt");
+   if(saved!=null){b.disabled=true;
+    if(it.k==="sondage"){if(saved===i){b.classList.add("picked","pop");}
+     const f=el("span","f");f.style.width=(it.pc&&it.pc[i]||0)+"%";b.append(f,el("span","",o),el("span","hint",(it.pc&&it.pc[i]||0)+"%"));}
+    else{b.append(el("span","",o));
+     if(i===it.a){b.classList.add("ok","pop");}
+     else if(saved===i){b.classList.add("bad","pop");}}
+   }else{b.append(el("span","",o));b.onclick=()=>put(i);}
+   w.append(b);});
+  z.append(w);
+  if(saved!=null&&it.k==="quiz"){const r=el("div","reveal");r.innerHTML=(saved===it.a?"Réponse juste. ":"Réponse fausse. ")+it.e;z.append(r);}
+  none();
+ }
+ if(it.k==="boite"){
+  if(saved!=null){
+   const b=el("div","bubble");b.append(el("small","hint",view?"Réponse partagée\n":"Ta réponse\n"),document.createTextNode(String(saved)));z.append(b);
+   if(it.corr){
+    const v=verdict(it,String(saved));
+    const fb=el("div","reveal");
+    if(v){fb.className="reveal "+(v.indexOf("Bravo")>=0?"":(v.indexOf("presque")>=0?"mid":"no"));}
+    fb.innerHTML=(v||"<b>Réponse enregistrée.</b> ")+it.corr;
+    z.append(fb);
+   }else{
+    const fb=el("div","reveal");fb.innerHTML="<b>Réponse enregistrée.</b> Merci, c’est noté !";z.append(fb);
+   }
+  }else{
+   const ta=el("textarea");ta.placeholder=it.ph||"Ta réponse…";ta.value="";
+   const b=el("button","cta","Envoyer ma réponse");
+   b.onclick=()=>{if(!ta.value.trim()){ta.focus();return;}put(ta.value.trim());};
+   z.append(ta,b);
+  }
+ }
+ if(it.k==="info"){z.append(el("p","intro",it.body));
+  if(it.link){const a=el("a","cta g",it.linkLabel||"En savoir plus");a.href=it.link;a.target="_blank";a.rel="noopener";a.style.display="inline-block";a.style.textDecoration="none";z.append(a);}
+  if(it.mail){const a=el("a","cta g","Écrire à "+it.mail);a.href="mailto:"+it.mail+"?subject=Calendrier%20de%20l%27Avent%20VEGA%20Part";a.style.display="inline-block";a.style.textDecoration="none";a.style.marginLeft="8px";z.append(a);}
+  if(!view){const b=el("button","cta g","Marquer comme lu");b.disabled=!!saved;b.onclick=()=>{st.answers[akey(it.d)]=1;save();beep("tick");render(it);};z.append(b);}}
+ if(it.k==="final"){
+  z.append(el("p","intro",it.body));
+  const lb=el("div","lotbox");
+  lb.innerHTML="<b>🎁 Rappel : un casque Shokz est à gagner</b>Tirage le 31 décembre, parmi les participants ayant ouvert 18 cases minimum.";
+  z.append(lb);
+  z.append(el("p","hint","Tu peux aussi nous suivre sur nos réseaux :"));
+  z.append(socBlock());
+  const w=el("div","srow");
+  const sh=el("button","cta","Partager le quiz");sh.onclick=()=>openShare(it.d);
+  const tb=el("button","cta g",saved?"Participation enregistrée":"Participer au tirage");tb.disabled=!!saved;
+  tb.onclick=()=>{
+   if(view){friend[it.d]=1;render(it);}
+   else{st.answers[akey(it.d)]=1;save();render(it);}
+   beep("ok");confetti(120);log("tirage",{d:it.d});
+   const mk=el("div","merci");
+   mk.innerHTML="<b>Merci d’avoir participé et d’avoir joué le jeu !</b>Tu es inscrit au tirage au sort du casque Shokz, le 31 décembre. On t’emmène voir nos réseaux…";
+   $("ci").append(mk);
+   setTimeout(()=>{show("vres");paintFb();paintMailBlock();window.scrollTo({top:0,behavior:"smooth"});},5000);
+  };
+  w.append(sh,tb);z.append(w);
+  if(saved)z.append(el("p","hint","Participation enregistrée. Le tirage au sort aura lieu le 31 décembre."));
+ }
+ if(view&&saved!=null&&sharerName){
+  const mk=el("div","merci");
+  mk.innerHTML="<b>Merci d’avoir répondu !</b>Un petit merci à "+esc(sharerName)+" qui t’a envoyé ce lien ?";
+  const b1=el("button","cta g","Remercier "+sharerName);b1.style.marginTop="10px";
+  b1.onclick=()=>{b1.textContent="Merci envoyé à "+sharerName+" !";b1.disabled=true;beep("ok");};
+  const b2=el("button","cta g","Partager à mon tour");b2.style.marginTop="10px";b2.style.marginLeft="8px";b2.onclick=()=>openShare(it.d);
+  mk.append(b1,b2);z.append(mk);
+ }
+}
+
+/* ---------- e-mail du participant ---------- */
+function paintMailBlock(){
+ const i=$("winMail");if(!i)return;
+ i.value=st.mail||"";
+ $("winMailStat").textContent=st.mail?"E-mail enregistré : "+st.mail:"Aucun e-mail enregistré pour l’instant.";
+}
+$("winMailOk").onclick=()=>{
+ const v=$("winMail").value.trim();
+ if(!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v)){toast("E-mail incomplet");$("winMail").focus();return;}
+ st.mail=v;save();
+ try{const a=readMails().filter(m=>m.u!==whoami());a.push({u:whoami(),mail:v,at:Date.now()});
+  localStorage.setItem(MAILK,JSON.stringify(a.slice(-500)));}catch(e){}
+ if(sb)sb.from("emails").insert({user_key:whoami(),mail:v}).then(()=>{},()=>{});
+ log("mail");paintMailBlock();beep("ok");toast("Merci, ton e-mail est enregistré");
+};
+
+/* ---------- avis final ---------- */
+const FB_LAB={1:"Bof…",2:"Moyen",3:"Bien",4:"Très bien",5:"Excellent, merci !"};
+let fbScore=0;
+function paintFb(){
+ const st2=$("fbStat");
+ document.querySelectorAll("#fbRate button").forEach(b=>b.classList.toggle("on",+b.dataset.s===fbScore));
+ $("fbLab").textContent=fbScore?FB_LAB[fbScore]:"Choisis une note";
+ if(st.fb){
+  fbScore=st.fb.score||0;
+  document.querySelectorAll("#fbRate button").forEach(b=>b.classList.toggle("on",+b.dataset.s===fbScore));
+  $("fbLab").textContent="Avis envoyé · "+FB_LAB[fbScore];
+  $("fbTxt").value=st.fb.text||"";
+  if(st2)st2.textContent="Merci, ton avis est enregistré. Tu peux le modifier.";
+ }else if(st2)st2.textContent="";
+}
+$("fbRate").addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ fbScore=+b.dataset.s;beep("tick");
+ document.querySelectorAll("#fbRate button").forEach(x=>x.classList.toggle("on",x===b));
+ b.classList.remove("popsoft");void b.offsetWidth;b.classList.add("popsoft");
+ $("fbLab").textContent=FB_LAB[fbScore];
+});
+$("fbSend").onclick=()=>{
+ if(!fbScore){toast("Choisis d’abord une note");return;}
+ const txt=$("fbTxt").value.trim();
+ st.fb={score:fbScore,text:txt,at:Date.now()};save();
+ try{const a=readFb().filter(x=>x.u!==whoami()||x.s!==st.seed);
+  a.push({t:Date.now(),u:whoami(),s:st.seed,score:fbScore,text:txt});
+  localStorage.setItem(FBK,JSON.stringify(a.slice(-300)));}catch(e){}
+ if(sb)sb.from("avis").insert({user_key:whoami(),score:fbScore,txt:txt||null}).then(()=>{},()=>{});
+ log("avis",{note:fbScore});
+ paintFb();beep("ok");confetti(60);toast("Merci pour ton avis !");
+};
+
+/* ---------- partage ---------- */
+function displayName(){const v=(sb&&user?user.email:localUser)||"";return v.split("@")[0]||"un camarade";}
+const HITS=s=>{if(!s)return 0;try{return +(localStorage.getItem("vega_hits_"+s)||0);}catch(e){return 0;}};
+const addHit=s=>{if(!s)return;try{localStorage.setItem("vega_hits_"+s,HITS(s)+1);}catch(e){}};
+function payload(d){const a={};Object.keys(st.answers).forEach(k=>{const p=k.split(":");if(+p[0]===st.seed)a[p[1]]=st.answers[k];});return btoa(unescape(encodeURIComponent(JSON.stringify({p:st.path,s:st.seed,d,a,n:displayName()}))));}
+function shareLink(d){return location.href.split("#")[0]+"#c="+payload(d||cur||TODAY);}
+function openShare(d){
+ ensureCal();shareDay=d||cur||TODAY;
+ const u=shareLink(shareDay);
+ st.shares=(st.shares||0)+1;save();log("partage",{d:shareDay});
+ $("shUrl").value=u;
+ $("shWa").href="https://wa.me/?text="+encodeURIComponent("Calendrier de l’Avent VEGA Part : "+u);
+ $("shX").href="https://twitter.com/intent/tweet?text="+encodeURIComponent("25 questions entre futurs pros de santé")+"&url="+encodeURIComponent(u);
+ $("shLi").href="https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent(u);
+ $("shMail").href="mailto:?subject="+encodeURIComponent("Calendrier de l’Avent VEGA Part")+"&body="+encodeURIComponent(u);
+ $("shSms").href="sms:?&body="+encodeURIComponent(u);
+ const box=$("shQr");box.innerHTML="";
+ if(window.QRCode&&location.protocol.startsWith("http"))new QRCode(box,{text:u,width:150,height:150,correctLevel:QRCode.CorrectLevel.M});
+ const tot=(st.shares||0)+HITS(st.seed);
+ $("shStat").innerHTML="<b>Partages envoyés : "+tot+" / 10</b><div class=\"sb\"><u style=\"width:"+Math.min(100,tot*10)+"%\"></u></div><span>"+(tot>=10?"Objectif atteint, merci !":"Encore "+(10-tot)+" partage"+(10-tot>1?"s":"")+" pour atteindre l’objectif.")+"</span>";
+ show("vshare");beep("tick");window.scrollTo({top:0,behavior:"smooth"});
+}
+const doShare=d=>openShare(d);
+$("shCopy").onclick=()=>{const u=$("shUrl").value;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast("Lien copié, merci !"),()=>toast("Copie impossible"))};
+$("shBack").onclick=()=>{if(cur&&!$("vc").hidden){show("vc");const it=cal.find(x=>x.d===cur);if(it)render(it);}else showGrid();};
+$("copy").onclick=()=>openShare(cur||TODAY);
+$("shareCal").onclick=()=>openShare(cur||TODAY);
+$("resShare").onclick=()=>openShare(MAXD);
+$("hToday").onclick=()=>openCase(TODAY);
+$("dFree").onclick=()=>{if(!isAdmin)return;st.free=true;st.unlock=false;st.upTo=0;save();openCase(TODAY<MAXD?TODAY+1:TODAY);};
+
+/* ---------- cadeau ---------- */
+function openPrize(){
+ if(!st.path){$("cover").hidden=false;$("hero").hidden=true;$("main").hidden=true;$("vlot").hidden=false;window.scrollTo({top:0,behavior:"smooth"});return;}
+ show("vlot");window.scrollTo({top:0,behavior:"smooth"});
+}
+$("prizeBtn").onclick=openPrize;
+$("prizeLine").onclick=openPrize;
+$("pbOpen").onclick=openPrize;
+$("lotBack").onclick=()=>{if(st.path&&mode!=="view"){showGrid();}else{show("vg");buildGrid();}};
+$("lotGo").onclick=()=>{if(!st.path){$("cover").hidden=false;$("hero").hidden=true;$("main").hidden=true;$("vlot").hidden=true;window.scrollTo({top:0,behavior:"smooth"});return;}showGrid();};
+$("lotShare").onclick=()=>{if(!st.path)ensureCal();openShare(TODAY);};
+
+/* ---------- participants ---------- */
+function localProfiles(){
+ const out=[];
+ try{
+  for(let i=0;i<localStorage.length;i++){
+   const k=localStorage.key(i);
+   if(!k||!k.startsWith("vega_prof_"))continue;
+   let d={};try{d=JSON.parse(localStorage.getItem(k)||"{}");}catch(e){}
+   out.push({id:k.slice(10),mail:typeof d.mail==="string"?d.mail:"",n:(d.opened||[]).length,answers:(d.answers&&typeof d.answers==="object")?d.answers:{},t:null});
+  }
+ }catch(e){}
+ const me=uKey();
+ if(!out.some(p=>p.id===me))out.push({id:me,mail:st.mail||"",n:st.opened.length,answers:st.answers,t:Date.now()});
+ readMails().forEach(m=>{const p=out.find(x=>x.id===m.u);if(p){if(!p.mail)p.mail=m.mail;}else out.push({id:m.u,mail:m.mail,n:0,answers:{},t:m.at});});
+ return out;
+}
+async function getProfiles(){
+ if(sb){
+  const {data,error}=await sb.from("participants").select("user_key,opened,mail,answers,updated_at").order("updated_at",{ascending:false}).limit(1000);
+  if(!error&&data){
+   const out=data.map(r=>({id:r.user_key,mail:r.mail||"",n:(r.opened||[]).length,answers:(r.answers&&typeof r.answers==="object")?r.answers:{},t:r.updated_at?Date.parse(r.updated_at):null}));
+   const me=uKey();
+   if(!out.some(p=>p.id===me))out.push({id:me,mail:st.mail||"",n:st.opened.length,answers:st.answers,t:Date.now()});
+   return out;
+  }
+ }
+ return localProfiles();
+}
+async function getEvents(){
+ if(sb){
+  const {data,error}=await sb.from("events").select("user_key,type,day,good,note,created_at").order("created_at",{ascending:false}).limit(1500);
+  if(!error&&data)return data.map(r=>({u:r.user_key,type:r.type,d:r.day,ok:r.good,note:r.note,t:Date.parse(r.created_at)})).reverse();
+ }
+ return readLog();
+}
+async function getAvis(){
+ if(sb){
+  const {data,error}=await sb.from("avis").select("user_key,score,txt,created_at").order("created_at",{ascending:false}).limit(400);
+  if(!error&&data)return data.map(r=>({u:r.user_key,score:r.score,text:r.txt,t:Date.parse(r.created_at)}));
+ }
+ return readFb();
+}
+async function getMails(){
+ if(sb){
+  const {data,error}=await sb.from("emails").select("user_key,mail,created_at").order("created_at",{ascending:false}).limit(600);
+  if(!error&&data)return data.map(r=>({u:r.user_key,mail:r.mail,at:Date.parse(r.created_at)}));
+ }
+ return readMails();
+}
+async function eligible(){return (await getProfiles()).filter(p=>p.n>=18);}
+
+/* ---------- roulette ---------- */
+let wheelRot=0,wheelList=[],wheelSpinning=false;
+function drawWheel(rot){
+ const cv=$("wheelCv"),x=cv.getContext("2d"),S=cv.width,R=S/2;
+ x.clearRect(0,0,S,S);
+ const n=wheelList.length;
+ if(!n){
+  x.beginPath();x.arc(R,R,R-8,0,2*Math.PI);x.fillStyle="#F4EFE7";x.fill();
+  x.fillStyle="#8B8578";x.font="600 20px Inter,sans-serif";x.textAlign="center";
+  x.fillText("Aucun éligible",R,R);
+  return;
+ }
+ const step=2*Math.PI/n;
+ const cols=["#0D4A6E","#123C5C","#0A2340","#155A83","#0E3F63"];
+ for(let i=0;i<n;i++){
+  x.beginPath();x.moveTo(R,R);x.arc(R,R,R-8,i*step+rot,(i+1)*step+rot);x.closePath();
+  x.fillStyle=cols[i%cols.length];x.fill();
+  x.save();x.translate(R,R);x.rotate(i*step+step/2+rot);
+  x.fillStyle="#F6F1E9";x.font="600 21px Inter,sans-serif";x.textAlign="right";x.textBaseline="middle";
+  let lab=wheelList[i].id;if(lab.length>16)lab=lab.slice(0,15)+"…";
+  x.fillText(lab,R-30,0);x.restore();
+ }
+ x.beginPath();x.arc(R,R,30,0,2*Math.PI);x.fillStyle="#E3B565";x.fill();
+ x.beginPath();x.arc(R,R,10,0,2*Math.PI);x.fillStyle="#0A2340";x.fill();
+ x.beginPath();x.moveTo(R,8);x.lineTo(R-16,46);x.lineTo(R+16,46);x.closePath();x.fillStyle="#E3B565";x.fill();
+}
+async function openWheel(){
+ wheelList=await eligible();
+ wheelRot=0;
+ $("wheelWin").innerHTML=wheelList.length
+  ? "<span class='hint'>"+wheelList.length+" participant"+(wheelList.length>1?"s":"")+" éligible"+(wheelList.length>1?"s":"")+".</span>"
+  : "<span class='hint'>Personne n’a encore atteint 18 cases.</span>";
+ $("wheelSpin").disabled=!wheelList.length;
+ $("wheelWrap").hidden=false;
+ drawWheel(0);
+}
+function closeWheel(){$("wheelWrap").hidden=true;}
+function spinWheel(){
+ if(wheelSpinning||!wheelList.length)return;
+ wheelSpinning=true;
+ $("wheelSpin").disabled=true;
+ $("wheelWin").innerHTML="<span class='hint'>La roulette tourne…</span>";
+ const n=wheelList.length,step=2*Math.PI/n;
+ const win=Math.floor(Math.random()*n);
+ const base=wheelRot%(2*Math.PI);
+ let end=-Math.PI/2-(win*step+step/2);
+ while(end<base+2*Math.PI*6)end+=2*Math.PI;
+ const dur=4200,t0=performance.now();
+ (function anim(now){
+  const p=Math.min(1,(now-t0)/dur);
+  const e=1-Math.pow(1-p,3);
+  drawWheel(base+(end-base)*e);
+  if(p<1)requestAnimationFrame(anim);
+  else{
+   wheelRot=end;wheelSpinning=false;
+   const g=wheelList[win];
+   $("wheelSpin").disabled=false;
+   $("wheelWin").innerHTML="<b>Gagnant : "+esc(g.id)+"</b>"+
+    (g.mail?"<a href=\"mailto:"+esc(g.mail)+"?subject=Calendrier%20de%20l%27Avent%20VEGA%20Part%20—%20tu%20as%20gagn%C3%A9\">"+esc(g.mail)+"</a><br><span class='hint'>Écris-lui pour annoncer le gain et convenir de l’envoi du casque.</span>"
+     :"<span class='hint'>Aucun e-mail laissé : retrouve son profil dans la liste ci-dessus.</span>");
+   log("roulette",{gagnant:g.id});
+   beep("ok");confetti(140);
+  }
+ })(t0);
+}
+$("wheelSpin").onclick=spinWheel;
+$("wheelClose").onclick=closeWheel;
+$("wheelWrap").addEventListener("click",e=>{if(e.target===$("wheelWrap")&&!wheelSpinning)closeWheel();});
+
+/* ---------- tableau de bord ---------- */
+function fmt(ts){const d=new Date(ts);return d.toLocaleDateString("fr-FR",{day:"2-digit",month:"2-digit"})+" "+d.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"});}
+function barList(host,rows,max){
+ host.innerHTML="";
+ const m=max||Math.max(1,...rows.map(r=>r[1]));
+ rows.forEach(([lab,v])=>{
+  const r=el("div","brow");
+  const i=el("i");const u=el("u");u.style.width=Math.round(v/m*100)+"%";i.append(u);
+  r.append(el("span","",lab),i,el("span","",String(v)));host.append(r);
+ });
+}
+function answerLine(c,a,uid){
+ const it=cal.find(x=>x.d===c)||{};
+ const line=el("div","ansline");
+ const box=el("div","ansrow");
+ box.append(el("div","ansh","Case "+c+" · "+(it.t||"?")+" — "+(it.q||"")));
+ let txt="—";
+ if(a&&typeof a==="object"){
+  if(typeof a.txt==="string"&&a.txt)txt=a.txt;
+  else if(typeof a.v==="number"&&Array.isArray(it.o)&&it.o[a.v]!=null)txt=it.o[a.v];
+ }else if(a!=null&&typeof a!=="object"){txt=String(a);}
+ const body=el("div","ansb",txt);
+ if(a&&a.ok)body.classList.add("ok");
+ box.append(body);line.append(box);
+ if(uid&&sb){
+  const del=el("button","delans","🗑");
+  del.title="Supprimer cette réponse";
+  del.setAttribute("aria-label","Supprimer la réponse à la case "+c);
+  del.onclick=async()=>{
+   if(!confirm("Supprimer la réponse à la case "+c+" ?"))return;
+   del.disabled=true;
+   try{
+    const {data}=await sb.from("participants").select("answers").eq("user_key",uid).maybeSingle();
+    const arr=(data&&data.answers&&typeof data.answers==="object")?data.answers:{};
+    delete arr[c];
+    const {error}=await sb.from("participants").update({answers:arr,updated_at:new Date().toISOString()}).eq("user_key",uid);
+    if(error)throw error;
+    await sb.from("events").insert({user_key:uid,type:"del_ans",day:c});
+    toast("Réponse supprimée.");renderAdmin();
+   }catch(e){toast("Suppression impossible.");del.disabled=false;}
+  };
+  line.append(del);
+ }
+ return line;
+}
+
+let adZone="top",adTimer=null;
+const ADZONES=[["top","Vue d’ensemble"],["ans","Réponses"],["promo","Promos"],["set","Réglages"]];
+function buildAdNav(){
+ const nav=$("adNav");nav.innerHTML="";
+ ADZONES.forEach(([z,l])=>{
+  const b=el("button","",l);
+  b.classList.toggle("on",adZone===z);
+  b.onclick=()=>{adZone=z;buildAdNav();
+   $("adTop").hidden=z!=="top";$("adAnsZone").hidden=z!=="ans";$("adPromoZone").hidden=z!=="promo";$("adSetZone").hidden=z!=="set";
+   renderAdmin();window.scrollTo({top:0,behavior:"smooth"});};
+  nav.append(b);
+ });
+}
+
+async function renderAdmin(){
+ if(!$("adNav").children.length)buildAdNav();
+ $("adTop").hidden=adZone!=="top";$("adAnsZone").hidden=adZone!=="ans";$("adPromoZone").hidden=adZone!=="promo";$("adSetZone").hidden=adZone!=="set";
+ $("adSb").textContent=(sb&&SB_URL)?"Mode serveur : vous voyez tous les appareils.":"Mode local : ce navigateur seulement.";
+
+ if(!sb){
+  const w=el("div","warn");
+  w.innerHTML="<div><b>Mode local.</b> Tu ne vois que les données de cet appareil.</div>";
+  const go=el("button","cta g sm","Configurer");
+  go.onclick=()=>{adZone="set";buildAdNav();renderAdmin();};
+  w.append(go);$("adTop").prepend(w);
+ }
+
+ const logs=await getEvents(), fbs=await getAvis();
+ const profs=await getProfiles();
+ const opens=logs.filter(l=>l.type==="open");
+ const answers=logs.filter(l=>l.type==="answer");
+ const shares=logs.filter(l=>l.type==="partage");
+ const visits=new Set(logs.map(l=>l.u+"|"+new Date(l.t).toDateString())).size;
+ const avg=fbs.length?(fbs.reduce((a,b)=>a+(b.score||0),0)/fbs.length):0;
+
+ const K=$("adKpi");K.innerHTML="";
+ const kpi=(v,l)=>{const d=el("div");d.append(el("b","",String(v)),el("span","",l));K.append(d);};
+ kpi(visits,"visites");kpi(opens.length,"cases ouvertes");kpi(answers.length,"réponses");
+ kpi(shares.length,"partages");kpi(fbs.length,"avis");kpi(avg?avg.toFixed(1)+"/5":"—","note moyenne");
+ kpi(profs.length,"profils");kpi(profs.filter(p=>p.n>=18).length,"éligibles");
+
+ const byDay=Array.from({length:MAXD},(_,i)=>[String(i+1).padStart(2,"0"),opens.filter(o=>o.d===i+1).length]);
+ barList($("adDays"),byDay);
+ const byHour=Array.from({length:24},(_,i)=>[String(i).padStart(2,"0")+"h",logs.filter(l=>new Date(l.t).getHours()===i).length]);
+ barList($("adHours"),byHour);
+
+ const P=$("adPeople");P.innerHTML="";
+ if(!profs.length)P.append(el("p","hint","Aucun profil enregistré."));
+ else{
+  const t=el("table","tbl");
+  t.innerHTML="<tr><th>Profil</th><th>Cases</th><th>Statut</th><th>E-mail</th><th></th></tr>";
+  profs.slice(0,60).forEach(p=>{
+   const tr=el("tr");
+   tr.append(el("td","",p.id));
+   tr.append(el("td","",String(p.n)));
+   const sd=el("td");sd.append(el("span","tagp"+(p.n>=18?" ok":""),p.n>=18?"éligible":"en cours"));tr.append(sd);
+   tr.append(el("td","",p.mail||"—"));
+   const dd=el("td");
+   const vb=el("button","cta g sm","Réponses");
+   vb.onclick=()=>{adZone="ans";buildAdNav();$("adAnsZone").dataset.focus=p.id;renderAdmin();window.scrollTo({top:0,behavior:"smooth"});};
+   dd.append(vb);tr.append(dd);
+   t.append(tr);
+  });
+  P.append(t);
+ }
+
+ const elig=profs.filter(p=>p.n>=18);
+ $("adWheelN").textContent=elig.length?("— "+elig.length+" éligible"+(elig.length>1?"s":"")):"— aucun éligible pour l’instant";
+
+ const M=$("adMails");M.innerHTML="";
+ const withMail=profs.filter(p=>p.mail);
+ if(!withMail.length)M.append(el("p","hint","Aucun e-mail laissé pour le moment."));
+ else withMail.forEach(p=>{
+  const d=el("div","admail");
+  const l=el("div");
+  l.append(el("b","",p.mail),document.createTextNode(" "),el("span","",p.id));
+  const r=el("span",p.n>=18?"ok":"",(p.n>=18?"éligible · ":"")+p.n+" cases");
+  d.append(l,r);M.append(d);
+ });
+
+ const F=$("adFb");F.innerHTML="";
+ if(!fbs.length)F.append(el("p","hint","Aucun avis pour le moment."));
+ else fbs.slice(0,40).forEach(f=>{
+  const d=el("div","fbcard");
+  const s=el("div","s","★".repeat(f.score||0)+"☆".repeat(5-(f.score||0)));
+  d.append(s,el("div","hint",esc(f.u)+" · "+fmt(f.t)));
+  if(f.text)d.append(el("div","",f.text));
+  F.append(d);});
+
+ const L=$("adLog");L.innerHTML="";
+ const names={open:"case ouverte",answer:"réponse",partage:"partage",avis:"avis",tirage:"participation",visite:"visite",mail:"e-mail laissé",roulette:"roulette","visite-lien":"visite via lien",del_ans:"réponse supprimée",del_all:"réponses vidées"};
+ if(!logs.length)L.append(el("p","hint","Journal vide."));
+ logs.slice(-45).reverse().forEach(l=>{
+  const d=el("div","logline");
+  d.innerHTML="<b>"+(names[l.type]||l.type)+"</b>"+(l.d?" · case "+l.d:"")+(l.ok!=null?" · "+(l.ok?"juste":"faux"):"")+(l.note?" · "+l.note+"/5":"")+(l.gagnant?" · "+esc(l.gagnant):"")+" — "+esc(l.u)+" · "+fmt(l.t);
+  L.append(d);});
+
+ const A=$("adAns");A.innerHTML="";
+ const focus=A.dataset.focus||"";
+ const withAns=profs.filter(p=>p.answers&&Object.keys(p.answers).length);
+ const shown=withAns.filter(p=>!focus||p.id===focus);
+ if(!shown.length)A.append(el("div","empty","Aucune réponse enregistrée."));
+ shown.forEach(p=>{
+  const d=el("details","pcard");
+  if(focus)d.open=true;
+  const sm=el("summary");
+  sm.append(el("span","",p.id+(p.mail?" · "+p.mail:"")),el("span","tagp",Object.keys(p.answers).length+" réponse(s)"));
+  d.append(sm);
+  const clr=el("button","cta g sm","Vider les réponses");
+  clr.style.margin="10px 0 4px";
+  clr.onclick=async()=>{
+   if(!confirm("Vider toutes les réponses de "+p.id+" ?"))return;
+   clr.disabled=true;
+   try{
+    const {error}=await sb.from("participants").update({answers:{},updated_at:new Date().toISOString()}).eq("user_key",p.id);
+    if(error)throw error;
+    await sb.from("events").insert({user_key:p.id,type:"del_all"});
+    toast("Réponses vidées.");renderAdmin();
+   }catch(e){toast("Suppression impossible.");clr.disabled=false;}
+  };
+  d.append(clr);
+  Object.keys(p.answers).map(Number).sort((a,b)=>a-b).forEach(c=>d.append(answerLine(c,p.answers[c],p.id)));
+  A.append(d);
+ });
+ if(focus){const b=el("button","cta g sm","Voir tous les participants");b.style.marginTop="10px";b.onclick=()=>{delete A.dataset.focus;renderAdmin();};A.append(b);}
+
+ const PR=$("adPromos");PR.innerHTML="";
+ const MET=["Kinésithérapie","Orthophonie","Orthoptie","Un peu des trois"];
+ const grp={};MET.forEach(m=>grp[m]=[]);
+ let sans=0;
+ profs.forEach(p=>{
+  const a=p.answers&&p.answers[1];
+  const idx=(a&&typeof a==="object"&&typeof a.v==="number")?a.v:(typeof a==="number"?a:null);
+  const m=(idx!=null&&MET[idx])?MET[idx]:null;
+  if(m)grp[m].push(p);else sans++;
+ });
+ const KG=el("div","kpi");
+ MET.forEach(m=>{const d=el("div");d.append(el("b","",String(grp[m].length)),el("span","",m));KG.append(d);});
+ PR.append(KG,el("p","hint",profs.length+" participant(s) au total, dont "+sans+" sans métier déclaré. Croisement sur les cases sondage."));
+ const bonnes=p=>Object.values(p.answers||{}).filter(a=>a&&a.ok).length;
+ let vide=true;
+ MET.forEach(m=>{
+  const g=grp[m];if(!g.length)return;vide=false;
+  const c=el("div","adcard");
+  c.append(el("h3","",m+" — "+g.length+" participant(s)"));
+  const moy=(g.reduce((s,p)=>s+p.n,0)/g.length).toFixed(1);
+  const moyOk=(g.reduce((s,p)=>s+bonnes(p),0)/g.length).toFixed(1);
+  c.append(el("p","hint","Cases ouvertes en moyenne : "+moy+" · bonnes réponses en moyenne : "+moyOk));
+  [4,15,21].forEach(cd=>{
+   const it=cal.find(x=>x.d===cd);if(!it||!it.o)return;
+   const cnt={};
+   g.forEach(p=>{const a=p.answers&&p.answers[cd];const idx=(a&&typeof a==="object")?a.v:(typeof a==="number"?a:null);
+    if(idx!=null&&it.o[idx]!=null)cnt[idx]=(cnt[idx]||0)+1;});
+   const tot=Object.values(cnt).reduce((s,v)=>s+v,0);
+   if(!tot)return;
+   const sub=el("div");sub.style.margin="12px 0 0";
+   sub.append(el("div","hint","Case "+cd+" · "+it.q));
+   const rows=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).map(([i,v])=>[it.o[i]+" · "+Math.round(v/tot*100)+"%",v]);
+   const host=el("div");barList(host,rows);sub.append(host);
+   c.append(sub);
+  });
+  PR.append(c);
+ });
+ if(vide)PR.append(el("div","empty","Pas encore assez de réponses à la case 1."));
+
+ buildSet();
+ $("adFoot").textContent=sb?"Les données viennent du serveur et se rafraîchissent seules toutes les 15 s.":"Branche Supabase pour voir tous les appareils, pas seulement celui-ci.";
+}
+
+/* ---------- réglages serveur ---------- */
+function buildSet(){
+ const S=$("adSet");if(S.dataset.built)return;S.dataset.built="1";
+ const c1=el("div","adcard");
+ c1.append(el("h3","","1 · Connexion Supabase"));
+ c1.append(el("p","hint","Projet gratuit sur supabase.com, puis Project Settings → API : copie l’URL et la clé anon public. Ces valeurs sont publiques par nature."));
+ const f1=el("label","field","Project URL");const i1=el("input");i1.placeholder="https://xxxxx.supabase.co";i1.value=CFG?CFG.u:"";f1.append(i1);
+ const f2=el("label","field","Clé anon public");const i2=el("input");i2.placeholder="eyJhbGciOi…";i2.value=CFG?CFG.k:"";f2.append(i2);
+ c1.append(f1,f2);
+ const r=el("div","srow");
+ const sv=el("button","cta","Enregistrer et recharger");
+ sv.onclick=()=>{
+  const u=i1.value.trim(),k=i2.value.trim();
+  if(!/^https:\/\/.+\.supabase\.co$/.test(u)||k.length<20){toast("URL ou clé invalide.");return;}
+  localStorage.setItem(CFGK,JSON.stringify({u,k}));toast("Configuration enregistrée.");setTimeout(()=>location.reload(),600);
+ };
+ const ts=el("button","cta g","Tester");
+ ts.onclick=async()=>{
+  const u=i1.value.trim(),k=i2.value.trim();
+  if(!u||!k){toast("Renseigne les deux champs.");return;}
+  ts.disabled=true;ts.textContent="Test…";
+  try{
+   const cl=window.supabase.createClient(u,k);
+   const {error}=await cl.from("participants").select("user_key").limit(1);
+   toast(error?"Échec : "+error.message:"Connexion OK, tables trouvées.");
+  }catch(e){toast("Connexion impossible.");}
+  ts.disabled=false;ts.textContent="Tester";
+ };
+ const off=el("button","cta g","Déconnecter");
+ off.onclick=()=>{localStorage.removeItem(CFGK);setTimeout(()=>location.reload(),300);};
+ r.append(sv,ts,off);c1.append(r);
+ if(CFG){
+  const lab=el("p","hint","Lien à envoyer aux participants : il installe la configuration tout seul chez eux.");
+  const inp=el("input","fld");inp.readOnly=true;inp.style.fontSize="11px";
+  inp.value=location.origin+location.pathname+"?sb="+btoa(unescape(encodeURIComponent(CFG.u+"|"+CFG.k))).replace(/=/g,"");
+  const cp=el("button","cta g sm","Copier le lien de configuration");
+  cp.style.marginTop="6px";
+  cp.onclick=async()=>{try{await navigator.clipboard.writeText(inp.value);toast("Lien copié.");}catch(e){toast("Copie impossible.");}};
+  c1.append(lab,inp,cp);
+ }
+ S.append(c1);
+
+ const c2=el("div","adcard");
+ c2.append(el("h3","","2 · Tables à créer (SQL)"));
+ c2.append(el("p","hint","Supabase → SQL Editor → New query, colle ce bloc, exécute une fois."));
+ const sql=`create table if not exists participants (
+  user_key text primary key,
+  opened jsonb default '[]'::jsonb,
+  mail text,
+  answers jsonb default '{}'::jsonb,
+  path text,
+  seed int,
+  updated_at timestamptz default now()
+);
+create table if not exists emails (
+  id bigserial primary key, user_key text, mail text,
+  created_at timestamptz default now()
+);
+create table if not exists events (
+  id bigserial primary key, user_key text, type text, day int,
+  good boolean default false, note int,
+  created_at timestamptz default now()
+);
+create table if not exists avis (
+  id bigserial primary key, user_key text, score int, txt text,
+  created_at timestamptz default now()
+);
+alter table participants enable row level security;
+alter table emails enable row level security;
+alter table events enable row level security;
+alter table avis enable row level security;
+create policy p_r on participants for select using (true);
+create policy p_i on participants for insert with check (true);
+create policy p_u on participants for update using (true);
+create policy p_d on participants for delete using (true);
+create policy e_r on emails for select using (true);
+create policy e_i on emails for insert with check (true);
+create policy ev_r on events for select using (true);
+create policy ev_i on events for insert with check (true);
+create policy a_r on avis for select using (true);
+create policy a_i on avis for insert with check (true);`;
+ c2.append(el("div","sql",sql));
+ const cp2=el("button","cta g sm","Copier le SQL");
+ cp2.onclick=async()=>{try{await navigator.clipboard.writeText(sql);toast("SQL copié.");}catch(e){toast("Copie impossible.");}};
+ c2.append(cp2);S.append(c2);
+
+ const c3=el("div","adcard");
+ c3.append(el("h3","","3 · Sauvegarde complète"));
+ c3.append(el("p","hint","Archive tout en un fichier JSON horodaté : participants, réponses, e-mails, journal, avis. À faire avant et après le tirage."));
+ const r3=el("div","srow");
+ const ar=el("button","cta","⬇ Tout archiver (JSON)");
+ ar.onclick=()=>exportAll(ar);
+ const ar2=el("button","cta g","Exporter les réponses (CSV)");
+ ar2.onclick=()=>exportAnswersCsv();
+ r3.append(ar,ar2);c3.append(r3);S.append(c3);
+
+ const c4=el("div","adcard");
+ c4.append(el("h3","","4 · Sécurité"));
+ c4.append(el("p","hint","Code admin mémorisé 7 jours. Code actuel : 07082012. Avec la clé anon la lecture est ouverte : ne mets rien de confidentiel dans les réponses."));
+ const lk=el("button","cta g","Verrouiller l’admin");
+ lk.onclick=()=>{revokeAdmin();st.free=false;st.unlock=false;st.upTo=0;save();paintAdminUI();$("panel").hidden=true;refresh();toast("Admin verrouillé.");};
+ c4.append(lk);S.append(c4);
+}
+
+async function exportAnswersCsv(){
+ const profs=await getProfiles();
+ const rows=[];
+ profs.forEach(p=>Object.keys(p.answers||{}).map(Number).sort((a,b)=>a-b).forEach(c=>{
+  const it=cal.find(x=>x.d===c)||{};
+  const a=p.answers[c]||{};
+  let t="";
+  if(a&&typeof a==="object"){if(typeof a.txt==="string")t=a.txt;else if(typeof a.v==="number"&&it.o)t=it.o[a.v]||"";}
+  else if(a!=null)t=String(a);
+  rows.push([p.id,p.mail||"",c,it.t||"",it.q||"",t,(a&&a.ok)?"oui":""]);
+ }));
+ dl("reponses",["participant","email","case","type","question","reponse","correct"],rows);
+}
+$("adAnsCsv").onclick=exportAnswersCsv;
+
+async function exportAll(btn){
+ const old=btn.textContent;btn.disabled=true;btn.textContent="Archivage…";
+ try{
+  const [p,m,ev,av]=await Promise.all([getProfiles(),getMails(),getEvents(),getAvis()]);
+  const MET=["Kinésithérapie","Orthophonie","Orthoptie","Un peu des trois"];
+  const promos={};MET.forEach(x=>promos[x]=0);
+  p.forEach(x=>{const a=x.answers&&x.answers[1];const i=(a&&typeof a==="object")?a.v:a;if(i!=null&&MET[i])promos[MET[i]]++;});
+  dlJson("archive-vega-part",{
+   app:"vega-part-avent",exported_at:new Date().toISOString(),source:sb?"serveur":"local",
+   compteurs:{participants:p.length,emails:m.length,evenements:ev.length,avis:av.length,eligibles:p.filter(x=>x.n>=18).length},
+   promos,participants:p,emails:m,evenements:ev,avis:av
+  });
+  toast("Archive générée.");
+ }catch(e){toast("Archivage impossible.");}
+ btn.disabled=false;btn.textContent=old;
+}
+function dl(name,head,rows){
+ const csv=head.join(";")+"\n"+rows.map(r=>r.map(c=>String(c==null?"":c).replace(/;/g,",").replace(/\r?\n/g," ")).join(";")).join("\n");
+ const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"}));
+ a.download=name+"-vega-part.csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+}
+function dlJson(name,obj){
+ const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:"application/json"}));
+ a.download=name+"-"+new Date().toISOString().slice(0,10)+".json";
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+}
+
+/* ---------- actions admin ---------- */
+$("pDash").onclick=()=>{
+ if(!isAdmin){toast("Code administrateur requis");return;}
+ $("panel").hidden=true;show("vadmin");$("hero").hidden=true;
+ adZone="top";buildAdNav();renderAdmin();window.scrollTo({top:0,behavior:"smooth"});
+ clearInterval(adTimer);adTimer=setInterval(()=>{if(!$("vadmin").hidden)renderAdmin();},15000);
+};
+$("adBack").onclick=()=>{clearInterval(adTimer);show("vg");buildGrid();};
+$("adRefresh").onclick=renderAdmin;
+$("adWheel").onclick=openWheel;
+$("adClr").onclick=()=>{if(!confirm("Vider le journal d’activité ? Les avis sont conservés."))return;try{localStorage.removeItem(LOGK);}catch(e){}renderAdmin();toast("Journal vidé");};
+$("adCsv").onclick=()=>{
+ const rows=[["date","heure","profil","type","case","detail"]];
+ readLog().forEach(l=>{const d=new Date(l.t);
+  rows.push([d.toLocaleDateString("fr-FR"),d.toLocaleTimeString("fr-FR"),l.u,l.type,l.d||"",l.ok!=null?(l.ok?"juste":"faux"):(l.note?l.note+"/5":"")]);});
+ readFb().forEach(f=>{const d=new Date(f.t);
+  rows.push([d.toLocaleDateString("fr-FR"),d.toLocaleTimeString("fr-FR"),f.u,"avis","",f.score+"/5 "+(f.text||"")]);});
+ dl("vega-part-stats",rows[0],rows.slice(1));
+};
+$("adMailCsv").onclick=async()=>{
+ const profs=await getProfiles();
+ const rows=[["profil","e-mail","cases","eligible"]];
+ profs.forEach(p=>{if(p.mail)rows.push([p.id,p.mail,p.n,p.n>=18?"oui":"non"]);});
+ if(rows.length<2){toast("Aucun e-mail à exporter");return;}
+ dl("vega-part-emails",rows[0],rows.slice(1));
+};
+
+/* ---------- événements ---------- */
+async function afterLogin(){
+ st={path:null,seed:null,opened:[],answers:{},unlock:false,upTo:0,free:false,bilan:"",shares:st.shares||0,miles:[],fb:null,mail:st.mail||""};
+ const r=await sb.from("progress").select("*").eq("user_id",user.id).maybeSingle();
+ if(r.data){st.path=r.data.path;st.seed=r.data.seed;st.opened=[...new Set(r.data.opened||[])];st.answers=r.data.answers||{};if(r.data.theme)setTheme(r.data.theme);}
+ $("logout").hidden=false;
+ if(!st.path){st.path="mix";st.seed=seed();save();}
+ log("visite");gotoToday();
+}
+$("coverLink").onclick=e=>{e.preventDefault();$("enter").click();};
+$("enter").onclick=async()=>{
+ if(!sb){const lu=localStorage.getItem("vega_last_user");if(lu&&localStorage.getItem("vega_prof_"+lu))return loginLocal(lu);$("cover").hidden=true;$("hero").hidden=false;show("va");header();return;}
+ if(sb){const g=await sb.auth.getSession();if(g.data.session){user=g.data.session.user;return afterLogin();}$("cover").hidden=true;$("hero").hidden=false;show("va");header();return;}
+ ensureCal();gotoToday();
+};
+const msg=t=>$("aMsg").textContent=t;
+let localUser=null;
+const FRESH=()=>({path:null,seed:null,opened:[],answers:{},unlock:false,upTo:0,free:false,bilan:"",shares:0,miles:[],fb:null,mail:""});
+function loginLocal(id){let d={};try{d=JSON.parse(localStorage.getItem("vega_prof_"+id)||"{}");}catch(e){}
+ st=Object.assign(FRESH(),d);
+ st.opened=[...new Set((Array.isArray(st.opened)?st.opened:[]).map(Number).filter(x=>x>=1&&x<=MAXD))].sort((a,b)=>a-b);
+ if(!Array.isArray(st.miles))st.miles=[];
+ if(typeof st.mail!=="string")st.mail="";
+ if(!isAdmin){st.free=false;st.unlock=false;st.upTo=0;}
+ localUser=id;try{localStorage.setItem("vega_last_user",id);}catch(e){}
+ $("logout").hidden=false;
+ log("visite");ensureCal();gotoToday();}
+if(!sb){
+ $("aPass").hidden=true;$("aMail").type="text";$("aMail").placeholder="Votre identifiant";$("aUp").textContent="Créer mon profil";$("aForgot").hidden=true;
+ $("aIn").onclick=()=>{const id=$("aMail").value.trim().toLowerCase();if(!id)return msg("Saisissez votre identifiant.");if(!localStorage.getItem("vega_prof_"+id))return msg("Identifiant inconnu. Créez votre profil.");loginLocal(id);};
+ $("aUp").onclick=()=>{const id=$("aMail").value.trim().toLowerCase();if(id.length<3)return msg("Identifiant : 3 caractères minimum.");if(!$("aCons").checked)return msg("Veuillez accepter le traitement des données pour créer un profil.");if(localStorage.getItem("vega_prof_"+id))return msg("Cet identifiant existe déjà. Connectez-vous.");
+  st=FRESH();localUser=id;save();loginLocal(id);};
+ $("logout").onclick=()=>{localUser=null;try{localStorage.removeItem("vega_last_user");}catch(e){}st=FRESH();mode="play";$("logout").hidden=true;$("shareCal").hidden=true;show("va");header();};
+}
+if(sb){
+ $("aIn").onclick=async()=>{msg("");const r=await sb.auth.signInWithPassword({email:$("aMail").value.trim(),password:$("aPass").value});if(r.error)return msg("Identifiants incorrects ou adresse non confirmée.");user=r.data.user;afterLogin();};
+ $("aUp").onclick=async()=>{msg("");if(!$("aCons").checked)return msg("Veuillez accepter le traitement des données pour créer un compte.");if($("aPass").value.length<8)return msg("Mot de passe : 8 caractères minimum.");
+  const r=await sb.auth.signUp({email:$("aMail").value.trim(),password:$("aPass").value,options:{emailRedirectTo:location.href.split("#")[0]}});
+  msg(r.error?"Création impossible : "+r.error.message:"Un e-mail de confirmation vous a été envoyé. Cliquez sur le lien, puis connectez-vous.");};
+ $("aForgot").onclick=async()=>{const m=$("aMail").value.trim();if(!m)return msg("Saisissez votre adresse e-mail.");await sb.auth.resetPasswordForEmail(m,{redirectTo:location.href.split("#")[0]});msg("Si un compte existe, un e-mail de réinitialisation a été envoyé.");};
+ $("logout").onclick=async()=>{await sb.auth.signOut();user=null;mode="play";st=FRESH();try{localStorage.removeItem(KEY);}catch(e){}$("logout").hidden=true;$("shareCal").hidden=true;show("va");header();};
+}
+$("dGrid").onclick=()=>{showGrid();};
+$("back").onclick=()=>{cur=null;show("vg");buildGrid();};
+$("resBack").onclick=()=>{showGrid();};
+$("prev").onclick=()=>{if(cur>1)openCase(cur-1);};$("next").onclick=()=>{if(cur<MAXD)openCase(cur+1);};
+$("vYes").onclick=()=>{mode="play";$("vb").hidden=true;header();buildGrid();if(cur)render(cal.find(x=>x.d===cur));};
+document.addEventListener("keydown",e=>{
+ if(!$("wheelWrap").hidden){if(e.key==="Escape"&&!wheelSpinning)closeWheel();return;}
+ if(!$("pinWrap").hidden){if(e.key==="Escape")closePin();return;}
+ if(!$("vshare").hidden&&e.key==="Escape"){$("shBack").click();return;}
+ if(!$("vlot").hidden&&e.key==="Escape"){$("lotBack").click();return;}
+ if($("vc").hidden)return;
+ if(e.key==="ArrowLeft"&&cur>1&&!isLocked(cur-1))openCase(cur-1);
+ if(e.key==="ArrowRight"&&cur<MAXD&&!isLocked(cur+1))openCase(cur+1);
+ if(e.key==="Escape")$("back").click();
+ if(e.key==="s"&&!/input|textarea/i.test(document.activeElement.tagName))openShare(cur||TODAY);
+});
+
+/* ---------- QR code ---------- */
+function showQR(){
+ const u=location.origin+location.pathname+"?utm_source=affiche&utm_medium=qr&utm_campaign=avent-2026";
+ show("vqr");$("hero").hidden=true;$("cover").hidden=true;const box=$("qrBox");box.innerHTML="";$("qrUrl").textContent=u;
+ if(window.QRCode&&location.protocol.startsWith("http")){new QRCode(box,{text:u,width:240,height:240,correctLevel:QRCode.CorrectLevel.M});}
+ else box.textContent=location.protocol.startsWith("http")?"Le générateur de QR code n’a pas pu se charger.":"Ouvrez cette page depuis son adresse en ligne pour générer le QR code.";
+}
+$("pQr").onclick=()=>{if(isAdmin){$("panel").hidden=true;showQR();}};
+$("qrPrint").onclick=()=>window.print();
+$("qrBack").onclick=()=>{location.hash="";location.reload();};
+
+/* ---------- profil ---------- */
+function renderProfile(){
+ const ans=cal.filter(it=>st.answers[akey(it.d)]!=null);
+ const quiz=ans.filter(it=>it.k==="quiz");
+ const good=quiz.filter(it=>st.answers[akey(it.d)]===it.a);
+ const nn=st.opened.length;
+ $("pfId").innerHTML="";
+ [["Identifiant",(sb&&user?user.email:localUser)||"—"],["E-mail de contact",st.mail||"—"]].forEach(r=>{const d=el("div");d.append(el("b","",r[0]+" : "),document.createTextNode(r[1]));$("pfId").append(d);});
+ const S=$("pfStats");S.innerHTML="";
+ const stat=(v,l)=>{const d=el("div","stat");d.append(el("b","",v),el("span","",l));S.append(d);};
+ stat(nn+" / "+MAXD,"Cases ouvertes");
+ stat(String(ans.length),"Réponses données");
+ stat(quiz.length?Math.round(good.length/quiz.length*100)+" %":"—","Bonnes réponses ("+good.length+" sur "+quiz.length+")");
+ stat(nn>=18?"Éligible":nn+" / 18","Tirage au sort (18 cases minimum)");
+ const sh=(st.shares||0)+HITS(st.seed),SB=$("pfShare");
+ SB.innerHTML="<b>Partages envoyés : "+sh+" / 10</b><div class=\"sb\"><u style=\"width:"+Math.min(100,sh*10)+"%\"></u></div><span>"+(sh>=10?"Objectif atteint, merci !":("Encore "+(10-sh)+" partage"+(10-sh>1?"s":"")+" pour atteindre l’objectif."))+" · Partages reçus : "+HITS(st.seed)+"</span>";
+ const sb2=el("button","cta g","Partager une question");sb2.style.marginTop="10px";sb2.onclick=()=>openShare(TODAY);SB.append(sb2);
+ const T=$("pfThemes");T.innerHTML="";const by={};
+ quiz.forEach(it=>{const o=by[it.t]||(by[it.t]={g:0,n:0});o.n++;if(st.answers[akey(it.d)]===it.a)o.g++;});
+ const ks=Object.keys(by);
+ const BG=$("pfBadges");BG.innerHTML="";
+ BADGES.forEach(b=>{const on=!!b.t(st,good.length,ks.length);const d=el("div","badgeitem"+(on?" on":""));d.append(el("span","bi",b.ic),el("span","bl",b.l));BG.append(d);});
+ const TL=$("pfTimeline");TL.innerHTML="";
+ for(let d=1;d<=MAXD;d++){TL.append(el("span","tld"+(st.opened.includes(d)?" on":""),String(d).padStart(2,"0")));}
+ if(!ks.length)T.append(el("p","hint","Répondez à des questions pour voir votre réussite par thème."));
+ ks.forEach(k=>{const o=by[k],r=el("div","pr");const b=el("i");const u=el("u");u.style.width=Math.round(o.g/o.n*100)+"%";b.append(u);r.append(el("span","",k),b,el("span","hint",o.g+"/"+o.n));T.append(r);});
+ $("pfBilan").value=st.bilan||"";
+}
+$("pfBilanOk").onclick=()=>{st.bilan=$("pfBilan").value;save();toast("Bilan enregistré");};
+$("profBtn").onclick=()=>{show("vp");renderProfile();window.scrollTo({top:0,behavior:"smooth"});};
+$("pfBack").onclick=()=>{show("vg");buildGrid();};
+$("pfReset").onclick=()=>{
+ if(!confirm("Effacer tes réponses et tes cases ouvertes ? Ton profil est conservé."))return;
+ st.answers={};st.opened=[];st.miles=[];save();renderProfile();header();toast("Réponses réinitialisées");
+};
+$("pfExp").onclick=()=>{const o={identifiant:(sb&&user?user.email:localUser)||null,email_contact:st.mail||null,cases_ouvertes:st.opened,reponses:st.answers,bilan:st.bilan||"",partages:st.shares||0,avis:st.fb||null,badges:BADGES.filter(b=>b.t(st,0,0)).map(b=>b.l)};
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(o,null,2)],{type:"application/json"}));a.download="mes-donnees-vega-part.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);};
+$("pfDel").onclick=async()=>{
+ if(!confirm("Supprimer définitivement votre profil et toutes vos réponses ?"))return;
+ if(sb){try{await sb.from("participants").delete().eq("user_key",uKey());}catch(e){}}
+ if(sb&&user){await sb.from("progress").delete().eq("user_id",user.id);await sb.auth.signOut();user=null;}
+ if(localUser){try{localStorage.removeItem("vega_prof_"+localUser);localStorage.removeItem("vega_last_user");}catch(e){}localUser=null;}
+ st=FRESH();try{localStorage.removeItem(KEY);}catch(e){}
+ $("logout").hidden=true;show("va");header();toast("Profil supprimé");};
+
+/* === STUDIO (admin) === */
+const S_AI_URL="";
+const S_CONNECT_URL="";
+const S_PUBLISH_URL="";
+const GOOGLE_CLIENT_ID="";
+const YT_SCOPE="https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly";
+const SNETS=[["instagram","Instagram (story)"],["linkedin","LinkedIn (publication)"],["youtube","YouTube (Short)"],["facebook","Facebook"],["x","X (Twitter)"]];
+const stEl={};
+function ytToken(){try{const o=JSON.parse(sessionStorage.getItem("vega_yt")||"null");return o&&o.exp>Date.now()?o.t:null;}catch(e){return null;}}
+async function ytStatus(){const t=ytToken();if(!t||!stEl.youtube)return;
+ try{const r=await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true",{headers:{Authorization:"Bearer "+t}});const d=await r.json();const c=d.items&&d.items[0];
+  stEl.youtube.textContent=c?"Connecté : "+c.snippet.title:"Connecté (aucune chaîne trouvée)";stEl.youtube.style.color="var(--ok)";}catch(e){}}
+function connect(id){
+ if(id==="youtube"){
+  if(!GOOGLE_CLIENT_ID)return $("sStat").textContent="Pour lier une chaîne YouTube, renseignez GOOGLE_CLIENT_ID dans le script.";
+  location.href="https://accounts.google.com/o/oauth2/v2/auth?"+new URLSearchParams({client_id:GOOGLE_CLIENT_ID,redirect_uri:location.origin+location.pathname,response_type:"token",scope:YT_SCOPE,include_granted_scopes:"true",prompt:"select_account",state:"yt-connect"});
+  return;}
+ if(!S_CONNECT_URL)return $("sStat").textContent="Cette connexion nécessite le service en ligne (S_CONNECT_URL vide).";
+ location.href=S_CONNECT_URL+"?network="+id;
+}
+let studioBuilt=false;
+function studioInit(){
+ if(studioBuilt){ytStatus();return;}studioBuilt=true;
+ const box=$("sNets");box.innerHTML="";
+ SNETS.forEach(([id,label])=>{
+  const row=el("div","net"),l=el("label");const cb=document.createElement("input");cb.type="checkbox";cb.value=id;cb.id="sn_"+id;
+  cb.checked=["instagram","linkedin"].includes(id);cb.onchange=buildComposers;
+  l.append(cb,document.createTextNode(label));
+  const right=el("span");const stt=el("span","st","Prêt");stEl[id]=stt;
+  if(id==="youtube"){const b=el("button","cta g sm","Connecter");b.onclick=()=>connect(id);right.append(stt,b);}
+  else right.append(stt);
+  row.append(l,right);box.append(row);});
+ if(ytToken()){$("sn_youtube").checked=true;}
+ ytStatus();buildComposers();countUpd();
+}
+const ssel=()=>SNETS.map(n=>n[0]).filter(id=>$("sn_"+id)&&$("sn_"+id).checked);
+const calUrl=()=>location.href.split("#")[0];
+function signedText(){
+ const t=$("sTitle").value.trim(),d=$("sDesc").value.trim();
+ let out=t+(d?"\n\n"+d:"");
+ if($("sSign").checked){
+  out+="\n\n—\n🎄 Calendrier de l’Avent VEGA Part · un casque Shokz à gagner · 25 questions entre futurs pros de santé\n👉 "+calUrl();
+  const hh=$("sHash").value.trim();if(hh)out+="\n"+hh;
+ }
+ return out;
+}
+function countUpd(){
+ const tot=signedText().length;
+ const lim2={instagram:2200,linkedin:3000,x:280};
+ const warn=ssel().some(id=>tot>lim2[id]);
+ $("sCount").textContent=tot+" caractères au total"+(warn?" · trop long pour un réseau coché":"");
+ $("sCount").className="cnt"+(warn?" warn":"");
+ $("sSigPrev").textContent=$("sSign").checked?("—\n🎄 Calendrier de l’Avent VEGA Part · un casque Shokz à gagner\n👉 "+calUrl()+"\n"+$("sHash").value.trim()):"Signature désactivée";
+}
+["sTitle","sDesc","sHash"].forEach(id=>$(id).addEventListener("input",countUpd));
+$("sSign").addEventListener("change",countUpd);
+function copyTxt(t,okMsg){ (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{$("sStat").textContent=okMsg||"Texte copié.";},()=>{$("sStat").textContent="Copie impossible.";}); }
+function buildComposers(){
+ const box=$("sComp");box.innerHTML="";
+ const nets=ssel();
+ if(!nets.length){box.append(el("p","hint","Coche au moins un réseau en haut."));return;}
+ const t=encodeURIComponent(signedText());
+ const u=encodeURIComponent(calUrl());
+ nets.forEach(id=>{
+  let label="",go=null;
+  if(id==="linkedin"){label="Ouvrir LinkedIn";go=()=>{copyTxt(signedText(),"Texte copié. Colle-le dans la fenêtre LinkedIn.");window.open("https://www.linkedin.com/feed/?shareActive=true","_blank","noopener");};}
+  if(id==="instagram"){label="Ouvrir Instagram";go=()=>{copyTxt(signedText(),"Texte copié. Télécharge l’image, puis colle en story ou en post.");window.open("https://www.instagram.com/","_blank","noopener");};}
+  if(id==="youtube"){label="Ouvrir YouTube Studio";go=()=>{copyTxt(signedText(),"Texte copié pour le Short.");window.open("https://studio.youtube.com/","_blank","noopener");};}
+  if(id==="facebook"){label="Partager sur Facebook";go=()=>window.open("https://www.facebook.com/sharer/sharer.php?u="+u+"&quote="+t,"_blank","noopener");}
+  if(id==="x"){label="Publier sur X";go=()=>window.open("https://twitter.com/intent/tweet?text="+t,"_blank","noopener");}
+  const b=el("button","",label);b.onclick=go;box.append(b);
+ });
+}
+$("sMedia").onchange=e=>{const f=e.target.files[0];$("sPrev").hidden=$("sPrevV").hidden=true;if(!f)return;const u=URL.createObjectURL(f);if(f.type.startsWith("video")){$("sPrevV").src=u;$("sPrevV").hidden=false;}else{$("sPrev").src=u;$("sPrev").hidden=false;}};
+$("sAi").onclick=async()=>{
+ const brief=$("sBrief").value.trim();if(!brief){$("sAiStat").textContent="Décrivez d’abord le sujet.";return;}
+ const answers={objectif:$("sObj").value,ton:$("sTone").value,appel_action:$("sCta").value.trim(),point_cle:$("sKey").value.trim()};
+ const extra=[...$("sExtra").querySelectorAll("input")].map(i=>({question:i.dataset.q,reponse:i.value.trim()}));
+ $("sAi").disabled=true;$("sAiStat").textContent="Rédaction en cours…";
+ let r=null;
+ if(S_AI_URL){try{const x=await fetch(S_AI_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({brief,answers,extra,networks:ssel()})});r=await x.json();}catch(e){r=null;}}
+ if(r&&Array.isArray(r.questions)&&r.questions.length&&!r.title){
+  $("sExtra").innerHTML="";r.questions.slice(0,4).forEach(q=>{const w=el("label","hint",String(q));const i=document.createElement("input");i.className="fld";i.dataset.q=String(q);i.style.marginTop="4px";w.append(i);$("sExtra").append(w);});
+  $("sAiStat").textContent="L’IA a besoin de précisions : répondez, puis relancez.";}
+ else if(r&&r.title){$("sExtra").innerHTML="";$("sTitle").value=String(r.title).slice(0,100);$("sDesc").value=String(r.description||"");$("sAiStat").textContent="Proposition générée. Relisez-la avant de publier.";}
+ else{
+  const k=answers.point_cle||brief;const t=k.charAt(0).toUpperCase()+k.slice(1);
+  $("sTitle").value=t.length>70?t.slice(0,67)+"…":t;
+  $("sDesc").value=[brief,answers.point_cle&&answers.point_cle!==brief?answers.point_cle:"",answers.appel_action,"Un casque Shokz à gagner, 18 cases minimum. VEGA, le logiciel des professionnels de santé libéraux."].filter(Boolean).join("\n\n");
+  $("sAiStat").textContent=S_AI_URL?"IA indisponible : suggestion simple.":"IA non branchée : suggestion simple à partir de vos réponses.";}
+ $("sAi").disabled=false;countUpd();};
+
+let cardCv=null;
+function wrapTxt(x,txt,px,py,maxW,lh,maxLines){
+ const words=String(txt||"").split(/\s+/);let line="",y=py,count=0;
+ for(const w of words){
+  const test=line?line+" "+w:w;
+  if(x.measureText(test).width>maxW&&line){x.fillText(line,px,y);line=w;y+=lh;count++;if(count>=maxLines-1){break;}}
+  else line=test;
+ }
+ if(line){x.fillText(line,px,y);}
+}
+function rrect(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath();x.fill();}
+$("sCard").onclick=()=>{
+ const c=document.createElement("canvas");c.width=1080;c.height=1350;const x=c.getContext("2d");
+ const g=x.createLinearGradient(0,0,1080,1350);g.addColorStop(0,"#0A2340");g.addColorStop(1,"#0D4A6E");
+ x.fillStyle=g;x.fillRect(0,0,1080,1350);
+ x.fillStyle="rgba(227,181,101,.10)";x.font="700 640px system-ui,sans-serif";x.fillText("25",540,1250);
+ x.fillStyle="#E3B565";rrect(x,80,88,96,96,22);
+ x.fillStyle="#0A2340";x.font="700 62px system-ui,sans-serif";x.fillText("V",110,160);
+ x.fillStyle="#F6F1E9";x.font="700 32px system-ui,sans-serif";x.fillText("VEGA PART",202,154);
+ x.fillStyle="#E3B565";x.font="700 26px system-ui,sans-serif";x.fillText("CALENDRIER DE L’AVENT 2026",80,290);
+ x.fillStyle="#F0D9A8";x.font="700 30px system-ui,sans-serif";x.fillText("🎁 CASQUE SHOKZ À GAGNER",80,340);
+ x.fillStyle="#ffffff";x.font="700 64px system-ui,sans-serif";
+ wrapTxt(x,$("sTitle").value||"Titre de la story",80,430,920,76,4);
+ x.fillStyle="#D8E2EC";x.font="400 33px system-ui,sans-serif";
+ wrapTxt(x,$("sDesc").value,80,750,920,46,6);
+ x.fillStyle="rgba(255,255,255,.8)";x.fillRect(80,1180,920,2);
+ x.fillStyle="#ffffff";x.font="700 30px system-ui,sans-serif";x.fillText("vega-logiciel.fr",80,1240);
+ x.fillStyle="#BCC9D9";x.font="400 25px system-ui,sans-serif";x.fillText("VEGA Part · Epsilog · CompuGroup Medical",80,1284);
+ cardCv=c;const box=$("sCardBox");box.innerHTML="";box.append(c);
+ $("sDl").disabled=false;$("sStat").textContent="Visuel généré. Télécharge-le, puis publie.";
+};
+$("sDl").onclick=()=>{if(!cardCv)return;cardCv.toBlob(b=>{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="vega-part-story.png";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);},"image/png");};
+$("sCopy").onclick=()=>copyTxt(signedText(),"Texte signé copié.");
+$("sPub").onclick=async()=>{
+ const nn=ssel();if(!nn.length)return $("sStat").textContent="Choisissez au moins un réseau.";
+ if(!$("sTitle").value.trim())return $("sStat").textContent="Ajoutez un titre.";
+ if(S_PUBLISH_URL){
+  const fd=new FormData();fd.append("title",$("sTitle").value);fd.append("description",signedText());fd.append("networks",nn.join(","));fd.append("when",$("sWhen").value);if($("sMedia").files[0])fd.append("media",$("sMedia").files[0]);
+  $("sPub").disabled=true;$("sStat").textContent="Envoi…";
+  try{const x=await fetch(S_PUBLISH_URL,{method:"POST",body:fd,credentials:"include"});$("sStat").textContent=x.ok?($("sWhen").value?"Publication programmée.":"Publié."):"Échec de la publication ("+x.status+").";}catch(e){$("sStat").textContent="Service injoignable.";}
+  $("sPub").disabled=false;return;
+ }
+ copyTxt(signedText(),"Texte signé copié.");
+ const first=$("sComp").querySelector("button");
+ if(first)first.click();
+ if(navigator.share&&cardCv){cardCv.toBlob(async b=>{const f=new File([b],"vega-part-story.png",{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title:$("sTitle").value,text:signedText()});}catch(e){}}},"image/png");}
+ else toast("Texte copié : colle-le dans le réseau ouvert");
+};
+$("pStudio").onclick=()=>{if(!isAdmin)return;$("panel").hidden=true;show("vstudio");$("hero").hidden=true;studioInit();window.scrollTo({top:0,behavior:"smooth"});};
+$("sBack").onclick=()=>location.reload();
+$("sOut").onclick=()=>location.reload();
+
+/* ---------- assistance ---------- */
+const ASSIST_URL="";
+const LIEN_BDK="https://www.bdkapp.com/";
+const LIEN_CGM="https://www.cgm.com/fra_fr";
+const LIEN_VEGA="https://www.vega-logiciel.fr/";
+const CONTACT="Pour un échange avec l’équipe :\n• Contact, partenariats et étudiants : 04 67 91 27 86 ou vega.partenariat@cgm.com\n• Assistance technique (clients) : 04 67 91 25 20 ou vega.support@cgm.com, du lundi au jeudi de 9h à 18h et le vendredi de 9h à 17h.";
+const KB=[
+{q:"Quel est le cadeau à gagner ?",k:["cadeau","lot","casque","shokz","gagner","gain","recompense"],a:"Le lot est un casque Shokz à conduction osseuse : tu écoutes sans te couper de l’environnement, utile pour réviser et t’entraîner. Tirage au sort le 31 décembre 2026 parmi les participants ayant ouvert au moins 18 cases."},
+{q:"Comment participer au tirage au sort ?",k:["tirage","gagner","lot","lots","participer","participation","concours","casque","shokz"],a:"Le tirage au sort est ouvert du 1er au 31 décembre 2026. Il faut ouvrir au moins 18 cases, puis cliquer sur « Participer au tirage » dans la case du 25. Le lot est un casque Shokz."},
+{q:"Comment fonctionne le calendrier ?",k:["calendrier","fonctionne","marche","regle","regles","case","cases"],a:"Une seule case s’ouvre par jour, du 1er au 25 décembre. Tu peux revenir sur les jours passés et relire tes réponses, mais tu ne peux jamais ouvrir les jours à venir."},
+{q:"Je n’arrive pas à me connecter",k:["connecter","connexion","identifiant","mot de passe","profil","compte","login","inscrire","inscription"],a:"Vérifie l’orthographe de ton identifiant. Si tu as créé ton profil sur un autre appareil ou un autre navigateur, reconnecte-toi depuis celui-ci. Si le problème persiste, écris-nous.\n\n"+CONTACT},
+{q:"Pourquoi une case est verrouillée ?",k:["verrouille","verrouillee","verrouiller","ouvrir","ouvre","bloque","ferme","avancer","suivante"],a:"Le calendrier s’ouvre jour après jour : la case du lendemain reste verrouillée jusqu’à sa date. Tu peux en revanche revenir sur toutes les journées déjà passées. Le lien « tout déverrouiller » demande un code à 8 chiffres."},
+{q:"Comment partager une question ?",k:["partager","partage","lien","envoyer","ami","pote","copain","camarade"],a:"Ouvre une case et clique sur « Partager cette question » : le lien copié permet à ton camarade de répondre directement et de voir la correction. Ton compteur de partages monte dans ton profil, avec un objectif de 10."},
+{q:"Comment laisser mon e-mail ?",k:["email","mail","e-mail","adresse","contacter","prevenu","prévenu","gagnant"],a:"À la fin du calendrier, un champ te permet de laisser ton adresse e-mail pour être prévenu si tu gagnes. Tu peux aussi nous écrire directement à vega.partenariat@cgm.com."},
+{q:"Mes réponses sont-elles conservées ?",k:["reponse","reponses","donnee","donnees","anonyme","sauvegarde","confidentialite","rgpd","stocke"],a:"Tes réponses sont rattachées à ton profil et servent au fonctionnement du calendrier et du tirage. Tu peux exporter, réinitialiser ou supprimer tes données depuis ton profil. Le détail du traitement est dans la politique de confidentialité de VEGA."},
+{q:"BDKapp, c’est quoi ?",k:["bdkapp","bdk","bilan","bilans","application","appli"],a:"BDKapp conneKt est l’application de bilans kinés la plus utilisée en France, et elle est gratuite. Bilans personnalisables, Auto’Éval, suivi de séances, fiches de synthèse lisibles, module d’images pour annoter et mesurer, jusqu’à 4 espaces de travail. Présentation et accès : "+LIEN_BDK},
+{q:"Qui est CGM ?",k:["cgm","compugroup","groupe","editeur","epsilog"],a:"CompuGroup Medical (CGM) est un acteur des solutions numériques de santé, présent depuis plus de 30 ans, avec plus de 70 000 utilisateurs en France et 15 solutions. Epsilog, l’éditeur de VEGA, fait partie du groupe. Site : "+LIEN_CGM},
+{q:"Qu’est-ce que VEGA ?",k:["vega","logiciel","societe","entreprise","teletransmission"],a:"VEGA est un logiciel de gestion et de télétransmission pour les professionnels de santé libéraux paramédicaux : kinésithérapeutes, infirmiers, orthophonistes, orthoptistes et podologues. Plus de 50 000 utilisateurs, plus de 30 ans d’expérience. Site : "+LIEN_VEGA},
+{q:"Y a-t-il des offres pour les étudiants ?",k:["etudiant","etudiante","etudiants","jeune","jeunes","diplome","diplomes","offre","offres","tarif etudiant","stage"],a:"Oui, VEGA propose des offres dédiées aux jeunes diplômés et aux étudiants en fin de cursus. Écris à <a href=\"mailto:vega.partenariat@cgm.com\">vega.partenariat@cgm.com</a> pour en discuter."},
+{q:"Qu’est-ce que le FAMI ?",k:["fami","aide","modernisation","financement"],a:"Le FAMI est une aide annuelle de 490 € de l’Assurance Maladie pour la modernisation du cabinet. VEGA répond aux prérequis techniques ; il faut aussi un taux de facturation sécurisée d’au moins 70 % et une messagerie sécurisée de santé personnelle."},
+{q:"Où sont hébergées mes données ?",k:["heberge","hebergement","hebergees","local","securite","cloud"],a:"Avec VEGA, les données patients sont hébergées localement sur l’environnement de travail de l’utilisateur, et non sur un cloud centralisé. Cela suppose de faire des sauvegardes régulières."},
+{q:"Contacter l’équipe",k:["contact","contacter","telephone","appeler","mail","hotline","support","assistance","probleme","bug","souci","panne"],a:CONTACT},
+{q:"Où trouver les liens utiles ?",k:["lien","liens","site","sites","adresse","ressources"],a:"Voici les liens utiles :\n• VEGA : <a href=\""+LIEN_VEGA+"\" target=\"_blank\" rel=\"noopener\">vega-logiciel.fr</a>\n• BDKapp : <a href=\""+LIEN_BDK+"\" target=\"_blank\" rel=\"noopener\">bdkapp.com</a>\n• CGM : <a href=\""+LIEN_CGM+"\" target=\"_blank\" rel=\"noopener\">cgm.com</a>\nEt pour toute demande : <a href=\"mailto:vega.partenariat@cgm.com\">vega.partenariat@cgm.com</a>."},
+{q:"Où suivre VEGA ?",k:["reseau","reseaux","youtube","linkedin","instagram","suivre","social"],a:"VEGA est présent sur YouTube (youtube.com/@vegatv3537), LinkedIn (linkedin.com/company/epsilog-vega) et Instagram (instagram.com/logiciel_vega)."}
+].map(e=>({...e,nk:e.k.map(NORM)}));
+const SUGGEST=["Quel est le cadeau à gagner ?","Comment fonctionne le calendrier ?","Pourquoi une case est verrouillée ?","Comment laisser mon e-mail ?","Contacter l’équipe"];
+function localAnswer(q){
+ const nq=NORM(q);let best=null,sc=0;
+ KB.forEach(e=>{let s=0;e.nk.forEach(w=>{if(nq.includes(w))s+=w.length;});if(s>sc){sc=s;best=e;}});
+ if(best&&sc>=3)return best.a;
+ return "Je n’ai pas la réponse exacte à cette question. Voici ce sur quoi je peux t’aider :\n"+
+  SUGGEST.slice(0,4).map(s=>"• "+s).join("\n")+
+  "\n\nLiens utiles : <a href=\""+LIEN_VEGA+"\" target=\"_blank\" rel=\"noopener\">vega-logiciel.fr</a> · <a href=\""+LIEN_BDK+"\" target=\"_blank\" rel=\"noopener\">bdkapp.com</a> · <a href=\""+LIEN_CGM+"\" target=\"_blank\" rel=\"noopener\">cgm.com</a>\n\n"+CONTACT;
+}
+const aiMsg=$("aiMsg"),hist=[];
+function bubble(t,c,html){const d=el("div","m "+c);if(html)d.innerHTML=t;else d.textContent=t;aiMsg.append(d);aiMsg.scrollTop=aiMsg.scrollHeight;return d;}
+async function ask(q){q=q.trim();if(!q)return;bubble(q,"u");hist.push({role:"user",content:q});let r;
+ if(ASSIST_URL){const w=bubble("…","b");try{const x=await fetch(ASSIST_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:hist.slice(-10)})});const d=await x.json();r=String(d.reply||"");}catch(e){r="";}if(!r)r=localAnswer(q);w.innerHTML=r;}
+ else{r=localAnswer(q);bubble(r,"b",true);}
+ hist.push({role:"assistant",content:r});}
+function aiInit(){if(aiMsg.children.length)return;
+ bubble("Bonjour et bienvenue sur le calendrier VEGA Part. Une question sur le calendrier, le cadeau, un souci technique, ou besoin d’infos sur VEGA, BDKapp ou CGM ? Je suis là.","b");
+ const c=el("div","chips");SUGGEST.forEach(s=>{const b=el("button","",s);b.type="button";b.onclick=()=>ask(s);c.append(b);});aiMsg.append(c);}
+function openAI(){$("aiBox").hidden=false;$("aiBtn").setAttribute("aria-expanded","true");$("aiNudge").hidden=true;aiInit();$("aiIn").focus();}
+$("aiBtn").onclick=()=>{if($("aiBox").hidden)openAI();else{$("aiBox").hidden=true;$("aiBtn").setAttribute("aria-expanded","false");}};
+$("aiNudge").onclick=openAI;
+$("aiX").onclick=()=>{$("aiBox").hidden=true;$("aiBtn").setAttribute("aria-expanded","false");};
+$("aiForm").onsubmit=e=>{e.preventDefault();const v=$("aiIn").value;$("aiIn").value="";ask(v);};
+setTimeout(()=>{if($("aiBox").hidden&&!aiMsg.children.length)$("aiNudge").hidden=false;},14000);
+
+/* ---------- lien partagé ---------- */
+if(/access_token=/.test(location.hash)&&/state=yt-connect/.test(location.hash)){
+ const q=new URLSearchParams(location.hash.slice(1));
+ try{sessionStorage.setItem("vega_yt",JSON.stringify({t:q.get("access_token"),exp:Date.now()+((+q.get("expires_in")||3600)-60)*1000}));}catch(e){}
+ history.replaceState(null,"",location.pathname+location.search);
+ if(isAdmin){show("vstudio");$("hero").hidden=true;studioInit();toast("Chaîne YouTube connectée");}
+}
+const h=location.hash.slice(1);
+if(h==="qr")showQR();
+if(h.startsWith("c=")){try{
+ const p=JSON.parse(decodeURIComponent(escape(atob(h.slice(2)))));
+ if(p&&Number.isFinite(p.s)){
+  mode="view";friend=p.a&&typeof p.a==="object"?p.a:{};sharerName=String(p.n||"un camarade");
+  st.path=p.p||"mix";st.seed=p.s;addHit(p.s);log("visite-lien",{d:p.d});
+  $("vbTxt").innerHTML="<b>"+esc(sharerName)+" t’a partagé cette question.</b><br>Réponds : tu verras la correction, et tu pourras lui envoyer un merci.";
+  $("vb").hidden=false;showGrid();if(p.d>=1&&p.d<=MAXD)openCase(p.d);
+ }
+}catch(e){}}
+paintSnd();paintAdminUI();paintFb();paintMailBlock();
+</script>
+<style>
+.cta:active:not(:disabled),.nb:active:not(:disabled),.pill:active,.opt:active:not(:disabled),.fbr button:active,.composers button:active,.soc2 a:active,.panel button:active{transform:scale(.985);transition:transform .12s ease}
+.door:active:not(.locked){transform:translateY(0) scale(.985)}
+.ripple{display:none}
+.tap{position:fixed;z-index:9999;pointer-events:none;border-radius:50%;background:var(--ink);width:12px;height:12px;margin:-6px 0 0 -6px;opacity:0;animation:tapDot .42s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes tapDot{0%{transform:scale(.6);opacity:.22}60%{opacity:.1}100%{transform:scale(3.2);opacity:0}}
+@keyframes popIn{0%{transform:scale(.992)}55%{transform:scale(1.012)}100%{transform:scale(1)}}
+.opt.pop{animation:popIn .24s ease}
+@keyframes popSoft{0%{transform:scale(1)}45%{transform:scale(1.03)}100%{transform:scale(1)}}
+.popsoft{animation:popSoft .26s ease}
+</style>
+<script>
+(function(){
+ const red=()=>matchMedia("(prefers-reduced-motion:reduce)").matches;
+ document.addEventListener("pointerdown",e=>{
+  if(red())return;
+  const t=e.target.closest(".opt,.cta,.nb,.pill,.door,.fbr button,.composers button,.soc2 a,.panel button,.prizeline,.mix");
+  if(!t||t.disabled)return;
+  const d=document.createElement("span");d.className="tap";
+  d.style.left=e.clientX+"px";d.style.top=e.clientY+"px";
+  document.body.append(d);setTimeout(()=>d.remove(),470);
+ },{passive:true});
+})();
+
+function verdict2(it,val){
+ const nk=NORM(val);
+ const hits=(it.keys||[]).filter(k=>{const n=NORM(k);return n.length>=3&&nk.includes(n);});
+ if(hits.length>=2)return{c:"",t:"<b>Bien vu, tu as tout bon.</b> "};
+ if(hits.length===1)return{c:"mid",t:"<b>Tu y es presque.</b> "};
+ return{c:"no",t:"<b>Ce n’était pas tout à fait ça.</b> "};
+}
+function helpFor(it){
+ if(it.h)return it.h;
+ const t=it.t||"";
+ if(it.k==="quiz"){
+  if(t==="Devinette")return "Chaque emoji évoque un mot du métier. Mets-les bout à bout : le premier montre l’outil ou le public, le dernier le cœur du métier. Une seule profession correspond à l’ensemble des trois.";
+  if(t==="Vrai / Faux")return "On te donne une affirmation à trancher. Repère les mots catégoriques (« uniquement », « obligatoirement », « toujours ») : ils signalent souvent une affirmation fausse. Une seule réponse est exacte.";
+  return "C’est un quiz sur « "+t+" » : une seule proposition est exacte. Lis les réponses, puis élimine celles qui désignent autre chose. Une erreur ne coûte rien.";
+ }
+ if(it.k==="boite"){
+  if(it.keys&&it.keys.length)return "Écris librement, en quelques mots, comme tu le dirais à un camarade. Ce qu’on attend tourne autour de : "+it.keys.slice(0,4).join(", ")+". Il n’y a pas de réponse unique.";
+  return "Écris librement, en quelques mots, comme tu le dirais à un camarade. Il n’y a pas de bonne réponse unique : on regarde surtout ce que tu as retenu.";
+ }
+ if(it.k==="sondage")return "Il n’y a pas de bonne réponse : c’est un sondage. Choisis simplement ce qui te ressemble le plus aujourd’hui, puis tu verras la répartition des autres réponses.";
+ if(it.k==="info")return "Cette case est une information, il n’y a rien à deviner. Lis-la tranquillement, ouvre le lien si le sujet t’intéresse, puis marque-la comme lue pour avancer.";
+ if(it.k==="noel")return "Case de Noël : aucun piège. Lis le message, clique sur le bouton pour la marquer comme lue, et profite de la pause.";
+ if(it.k==="final")return "Dernière case. Clique sur « Partager le quiz » pour envoyer un lien à un camarade, puis sur « Participer au tirage » pour t’inscrire au tirage du casque.";
+ return "Relis la question tranquillement : elle porte sur « "+t+" ». Tu peux répondre sans risque, la correction s’affiche juste après.";
+}
+
+function render(it){
+ const view=mode==="view",ci=$("ci");ci.innerHTML="";
+ const top=el("div","ct");const m=el("div");
+ m.append(el("span","chip",it.t),el("div","hint",it.d+" décembre"));
+ top.append(el("div","cd",String(it.d).padStart(2,"0")),m);
+ ci.append(top);
+
+ const tw=el("div","titlerow");
+ tw.append(el("h3","title",it.q));
+ const hb=el("button","helpbtn");
+ hb.type="button";
+ hb.innerHTML="<span aria-hidden=\"true\">?</span> J’ai pas compris";
+ hb.setAttribute("aria-expanded","false");
+ tw.append(hb);
+ ci.append(tw,el("p","intro",it.intro));
+
+ const helpBox=el("div","helpbox");
+ helpBox.hidden=true;
+ helpBox.innerHTML="<b>Pas de panique.</b> "+helpFor(it);
+ ci.append(helpBox);
+ hb.onclick=()=>{
+  const open=helpBox.hidden;
+  helpBox.hidden=!open;
+  hb.classList.toggle("on",open);
+  hb.setAttribute("aria-expanded",String(open));
+  if(open)beep("tick");
+ };
+
+ $("prev").disabled=it.d===1||isLocked(it.d-1);
+ const nextLocked=it.d===MAXD||isLocked(it.d+1);
+ $("next").disabled=nextLocked;
+ $("nextUnlock").hidden=!(nextLocked&&it.d<MAXD);
+ const saved=view?friend[it.d]:st.answers[akey(it.d)];
+ const put=v=>{
+  if(it.k==="quiz"){const good=v===it.a;beep(good?"ok":"bad");if(good)confetti(18);}
+  else beep("tick");
+  if(view){friend[it.d]=v;render(it);return;}
+  st.answers[akey(it.d)]=v;save();render(it);};
+ const z=el("div");ci.append(z);
+ const none=()=>{if(view&&saved==null)z.append(el("p","hint","Pas encore répondu."));};
+
+ if(it.k==="noel"){
+  const nb=el("div","noel");
+  nb.innerHTML="<div class='big'>🎄 ✨ 🎁</div><h4>Joyeux Noël !</h4><p>"+it.body+"</p><div class='noelsign'>Avec toute l’équipe VEGA Part</div>";
+  z.append(nb);
+  if(!view){
+   const b=el("button","cta",saved?"Joyeux Noël !":"Joyeux Noël");
+   b.disabled=!!saved;
+   b.onclick=()=>{st.answers[akey(it.d)]=1;save();beep("ok");confetti(140);render(it);toast("Joyeux Noël à toi aussi !");};
+   z.append(b);
+  }
+  if(saved)z.append(el("p","hint","Case de Noël ouverte. Rendez-vous demain pour la dernière case."));
+ }
+ if(it.k==="sondage"||it.k==="quiz"){
+  if(it.k==="sondage"&&saved==null)z.append(el("p","hint","Sondage : il n’y a pas de bonne réponse."));
+  const w=el("div","opts");
+  it.o.forEach((o,i)=>{
+   const b=el("button","opt");
+   if(saved!=null){
+    b.disabled=true;
+    if(it.k==="sondage"){
+     const f=el("span","f");f.style.width=((it.pc&&it.pc[i])||0)+"%";
+     b.append(f,el("span","",o),el("span","hint",((it.pc&&it.pc[i])||0)+"%"));
+     if(saved===i)b.classList.add("picked");
+    }else{
+     b.append(el("span","",o));
+     if(i===it.a){b.classList.add("ok","pop");}
+     else if(saved===i){b.classList.add("bad","pop");}
+    }
+   }else{b.append(el("span","",o));b.onclick=()=>put(i);}
+   w.append(b);});
+  z.append(w);
+  if(saved!=null&&it.k==="quiz"){
+   const r=el("div","reveal"+(saved===it.a?"":" no"));
+   r.innerHTML=(saved===it.a?"<b>Bonne réponse.</b> ":"<b>Pas cette fois : la bonne réponse était « "+esc(it.o[it.a])+" ».</b> ")+it.e;
+   z.append(r);
+  }
+  if(saved!=null&&it.k==="sondage")z.append(el("p","hint","Merci, ta réponse est enregistrée."));
+  none();
+ }
+ if(it.k==="boite"){
+  if(saved!=null){
+   const b=el("div","bubble");
+   b.append(el("small","hint",view?"Réponse partagée\n":"Ta réponse\n"),document.createTextNode(String(saved)));
+   z.append(b);
+   if(it.corr&&it.keys){
+    const v=verdict2(it,String(saved));
+    const fb=el("div","reveal"+(v.c?" "+v.c:""));
+    fb.innerHTML=v.t+it.corr;z.append(fb);
+   }else if(it.corr){
+    const fb=el("div","reveal");fb.innerHTML="<b>Merci, c’est noté.</b> "+it.corr;z.append(fb);
+   }else{
+    const fb=el("div","reveal");fb.innerHTML="<b>Merci, c’est noté.</b>";z.append(fb);
+   }
+  }else{
+   const ta=el("textarea");ta.placeholder=it.ph||"Ta réponse…";ta.value="";
+   const b=el("button","cta","Envoyer ma réponse");
+   b.onclick=()=>{if(!ta.value.trim()){ta.focus();return;}put(ta.value.trim());};
+   z.append(ta,b);
+  }
+ }
+ if(it.k==="info"){z.append(el("p","intro",it.body));
+  if(it.link){const a=el("a","cta g",it.linkLabel||"En savoir plus");a.href=it.link;a.target="_blank";a.rel="noopener";a.style.display="inline-block";a.style.textDecoration="none";z.append(a);}
+  if(it.mail){const a=el("a","cta g","Écrire à "+it.mail);a.href="mailto:"+it.mail+"?subject=Calendrier%20de%20l%27Avent%20VEGA%20Part";a.style.display="inline-block";a.style.textDecoration="none";a.style.marginLeft="8px";z.append(a);}
+  if(!view){const b=el("button","cta g",saved?"Lu":"Marquer comme lu");b.disabled=!!saved;b.onclick=()=>{st.answers[akey(it.d)]=1;save();beep("tick");render(it);};z.append(b);}}
+ if(it.k==="final"){
+  z.append(el("p","intro",it.body));
+  z.append(el("p","hint","Tu peux aussi nous suivre sur nos réseaux :"));
+  z.append(socBlock());
+  const w=el("div","srow");
+  const sh=el("button","cta","Partager le quiz");sh.onclick=()=>doShare(it.d);
+  const tb=el("button","cta g",saved?"Participation enregistrée":"Participer au tirage");tb.disabled=!!saved;
+  tb.onclick=()=>{
+   if(view){friend[it.d]=1;render(it);}
+   else{st.answers[akey(it.d)]=1;save();render(it);}
+   const mk=el("div","merci");
+   mk.innerHTML="<b>Merci d’avoir participé et d’avoir joué le jeu !</b>Tu es inscrit au tirage au sort du 31 décembre. On t’emmène voir nos réseaux…";
+   $("ci").append(mk);
+   setTimeout(()=>{show("vres");paintMailBlock();window.scrollTo({top:0,behavior:"smooth"});},5000);
+  };
+  w.append(sh,tb);z.append(w);
+  if(saved)z.append(el("p","hint","Participation enregistrée. Un tirage au sort aura lieu le 31 décembre."));
+ }
+ if(view&&saved!=null&&sharerName){
+  const mk=el("div","merci");
+  mk.innerHTML="<b>Merci d’avoir répondu !</b>Un petit merci à "+esc(sharerName)+" qui t’a envoyé ce lien ?";
+  const b1=el("button","cta g","Remercier "+sharerName);b1.style.marginTop="10px";
+  b1.onclick=()=>{b1.textContent="Merci envoyé à "+sharerName+" !";b1.disabled=true;};
+  const b2=el("button","cta g","Partager à mon tour");b2.style.marginTop="10px";b2.style.marginLeft="8px";b2.onclick=()=>doShare(it.d);
+  mk.append(b1,b2);z.append(mk);
+ }
+}
+</script>
+</body>
+</html>
